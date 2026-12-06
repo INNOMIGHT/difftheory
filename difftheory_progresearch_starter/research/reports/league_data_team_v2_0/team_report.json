@@ -1,0 +1,1094 @@
+{
+  "experiment": "V2_0_SELECTION_TEAM_CONTEXT_ASSOCIATIONS_NOT_CAUSAL_FAIRNESS",
+  "source_skill_report_sha256": "2b2063894a577c2e92199c2b19f218210caede9a3a882596dd5be801ff0c313e",
+  "source_model_report_sha256": "66ba510de945791bf6259cb66ef834b1cf87d70d722070de2735e231d19d1800",
+  "selection_matches": 28987,
+  "selection_known_profiles": 222953,
+  "criterion_eligible_profiles": 222953,
+  "all_ten_have_history_matches": 5056,
+  "score_units": "raw additive component divided by training score scale",
+  "imbalance_bins": {
+    "all_selection_matches": [
+      {
+        "lower": 0,
+        "upper": 0.25,
+        "n": 11074,
+        "mean_absolute_gap": 0.12277711841337395,
+        "blue_win_rate": 0.4910601408705075,
+        "stronger_side_accuracy_half_ties": 0.5099331768105472,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 11074,
+            "log_loss": 0.6931471805599454,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 11074,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4910601408705075
+          },
+          "train_prevalence": {
+            "n": 11074,
+            "log_loss": 0.6931047933000029,
+            "brier": 0.2499788064143023,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5089398591294925,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.4910601408705075
+          },
+          "coverage_role": {
+            "n": 11074,
+            "log_loss": 0.6926835230193424,
+            "brier": 0.24976822237049667,
+            "roc_auc": 0.5184649410047478,
+            "accuracy_ties_half": 0.511829510565288,
+            "ties": 0,
+            "mean_probability": 0.49874393440631465,
+            "observed_blue_win_rate": 0.4910601408705075
+          },
+          "coverage_role_performance": {
+            "n": 11074,
+            "log_loss": 0.6923612723367222,
+            "brier": 0.24960720071448725,
+            "roc_auc": 0.5237349098985636,
+            "accuracy_ties_half": 0.515802781289507,
+            "ties": 0,
+            "mean_probability": 0.4999314537315535,
+            "observed_blue_win_rate": 0.4910601408705075
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 11074,
+            "log_loss": 0.6922813286796783,
+            "brier": 0.2495661202971507,
+            "roc_auc": 0.5256876928148813,
+            "accuracy_ties_half": 0.5186924327253025,
+            "ties": 0,
+            "mean_probability": 0.49638984491521354,
+            "observed_blue_win_rate": 0.4910601408705075
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5111759901443843,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5062107949914165,
+        "small_group_warning": false
+      },
+      {
+        "lower": 0.25,
+        "upper": 0.5,
+        "n": 8422,
+        "mean_absolute_gap": 0.36709299998233513,
+        "blue_win_rate": 0.4996437900736167,
+        "stronger_side_accuracy_half_ties": 0.522322488720019,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 8422,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 8422,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4996437900736167
+          },
+          "train_prevalence": {
+            "n": 8422,
+            "log_loss": 0.693148620561777,
+            "brier": 0.25000071999758167,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5003562099263833,
+            "ties": 0,
+            "mean_probability": 0.498723527560314,
+            "observed_blue_win_rate": 0.4996437900736167
+          },
+          "coverage_role": {
+            "n": 8422,
+            "log_loss": 0.6931665040864783,
+            "brier": 0.25000964516455976,
+            "roc_auc": 0.5046562494924577,
+            "accuracy_ties_half": 0.5060555687485158,
+            "ties": 0,
+            "mean_probability": 0.49887341600439883,
+            "observed_blue_win_rate": 0.4996437900736167
+          },
+          "coverage_role_performance": {
+            "n": 8422,
+            "log_loss": 0.6922740998074322,
+            "brier": 0.2495636015686444,
+            "roc_auc": 0.5263203543863385,
+            "accuracy_ties_half": 0.5225599620042746,
+            "ties": 0,
+            "mean_probability": 0.49924659385164205,
+            "observed_blue_win_rate": 0.4996437900736167
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 8422,
+            "log_loss": 0.6915151475999961,
+            "brier": 0.24918577182732604,
+            "roc_auc": 0.5324883186319006,
+            "accuracy_ties_half": 0.5268344811208739,
+            "ties": 0,
+            "mean_probability": 0.4957171262824069,
+            "observed_blue_win_rate": 0.4996437900736167
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5331631689661909,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.518384515871435,
+        "small_group_warning": false
+      },
+      {
+        "lower": 0.5,
+        "upper": 1,
+        "n": 7777,
+        "mean_absolute_gap": 0.6923352765065652,
+        "blue_win_rate": 0.49967853928249967,
+        "stronger_side_accuracy_half_ties": 0.5526552655265526,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 7777,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 7777,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.49967853928249967
+          },
+          "train_prevalence": {
+            "n": 7777,
+            "log_loss": 0.6931487979877922,
+            "brier": 0.25000080871039654,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5003214607175003,
+            "ties": 0,
+            "mean_probability": 0.4987235275603138,
+            "observed_blue_win_rate": 0.49967853928249967
+          },
+          "coverage_role": {
+            "n": 7777,
+            "log_loss": 0.693225900836921,
+            "brier": 0.25003932420341746,
+            "roc_auc": 0.5034571115919618,
+            "accuracy_ties_half": 0.5075221807895075,
+            "ties": 0,
+            "mean_probability": 0.49875173050253585,
+            "observed_blue_win_rate": 0.49967853928249967
+          },
+          "coverage_role_performance": {
+            "n": 7777,
+            "log_loss": 0.6875814507279865,
+            "brier": 0.24722095561104956,
+            "roc_auc": 0.5588836584366076,
+            "accuracy_ties_half": 0.5526552655265526,
+            "ties": 0,
+            "mean_probability": 0.4974737585791386,
+            "observed_blue_win_rate": 0.49967853928249967
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 7777,
+            "log_loss": 0.6868988486328457,
+            "brier": 0.24688878797104985,
+            "roc_auc": 0.5665491832042298,
+            "accuracy_ties_half": 0.5440401182975441,
+            "ties": 0,
+            "mean_probability": 0.49455392354791566,
+            "observed_blue_win_rate": 0.49967853928249967
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5623653972771228,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5313258390338422,
+        "small_group_warning": false
+      },
+      {
+        "lower": 1,
+        "upper": null,
+        "n": 1714,
+        "mean_absolute_gap": 1.2513599608567105,
+        "blue_win_rate": 0.47374562427071176,
+        "stronger_side_accuracy_half_ties": 0.602683780630105,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 1714,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 1714,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.47374562427071176
+          },
+          "train_prevalence": {
+            "n": 1714,
+            "log_loss": 0.6930163870949547,
+            "brier": 0.24993460340781,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5262543757292882,
+            "ties": 0,
+            "mean_probability": 0.49872352756031385,
+            "observed_blue_win_rate": 0.47374562427071176
+          },
+          "coverage_role": {
+            "n": 1714,
+            "log_loss": 0.6929843726883136,
+            "brier": 0.2499186565286752,
+            "roc_auc": 0.5053070352691884,
+            "accuracy_ties_half": 0.5140023337222871,
+            "ties": 0,
+            "mean_probability": 0.4988075809508999,
+            "observed_blue_win_rate": 0.47374562427071176
+          },
+          "coverage_role_performance": {
+            "n": 1714,
+            "log_loss": 0.6685430447075118,
+            "brier": 0.2378958711780386,
+            "roc_auc": 0.6210064115867312,
+            "accuracy_ties_half": 0.602683780630105,
+            "ties": 0,
+            "mean_probability": 0.48837097560712533,
+            "observed_blue_win_rate": 0.47374562427071176
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 1714,
+            "log_loss": 0.6758739720981451,
+            "brier": 0.24141900212846026,
+            "roc_auc": 0.6156829923650782,
+            "accuracy_ties_half": 0.5997666277712952,
+            "ties": 0,
+            "mean_probability": 0.48866434541749537,
+            "observed_blue_win_rate": 0.47374562427071176
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.6109833227035595,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5468463645976953,
+        "small_group_warning": false
+      }
+    ],
+    "all_ten_have_history": [
+      {
+        "lower": 0,
+        "upper": 0.25,
+        "n": 1624,
+        "mean_absolute_gap": 0.12423153942633729,
+        "blue_win_rate": 0.48091133004926107,
+        "stronger_side_accuracy_half_ties": 0.5110837438423645,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 1624,
+            "log_loss": 0.6931471805599452,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 1624,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.48091133004926107
+          },
+          "train_prevalence": {
+            "n": 1624,
+            "log_loss": 0.6930529744781901,
+            "brier": 0.2499528970596845,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5190886699507389,
+            "ties": 0,
+            "mean_probability": 0.4987235275603139,
+            "observed_blue_win_rate": 0.48091133004926107
+          },
+          "coverage_role": {
+            "n": 1624,
+            "log_loss": 0.6932761304542494,
+            "brier": 0.25006448696388484,
+            "roc_auc": 0.49675037174410636,
+            "accuracy_ties_half": 0.4932266009852217,
+            "ties": 0,
+            "mean_probability": 0.49963018512064966,
+            "observed_blue_win_rate": 0.48091133004926107
+          },
+          "coverage_role_performance": {
+            "n": 1624,
+            "log_loss": 0.6932038381055443,
+            "brier": 0.25002800955898236,
+            "roc_auc": 0.5105083211443795,
+            "accuracy_ties_half": 0.4987684729064039,
+            "ties": 0,
+            "mean_probability": 0.500359371385899,
+            "observed_blue_win_rate": 0.48091133004926107
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 1624,
+            "log_loss": 0.6921380771695985,
+            "brier": 0.2494927348586805,
+            "roc_auc": 0.525001404957297,
+            "accuracy_ties_half": 0.520935960591133,
+            "ties": 0,
+            "mean_probability": 0.4878185642775721,
+            "observed_blue_win_rate": 0.48091133004926107
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5113673240864417,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5057382228707401,
+        "small_group_warning": false
+      },
+      {
+        "lower": 0.25,
+        "upper": 0.5,
+        "n": 1334,
+        "mean_absolute_gap": 0.3694592940583984,
+        "blue_win_rate": 0.4955022488755622,
+        "stronger_side_accuracy_half_ties": 0.5059970014992504,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 1334,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 1334,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4955022488755622
+          },
+          "train_prevalence": {
+            "n": 1334,
+            "log_loss": 0.6931274742630478,
+            "brier": 0.24999014687118742,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5044977511244377,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.4955022488755622
+          },
+          "coverage_role": {
+            "n": 1334,
+            "log_loss": 0.6947814494698769,
+            "brier": 0.2508169410435115,
+            "roc_auc": 0.4496788826870899,
+            "accuracy_ties_half": 0.48425787106446777,
+            "ties": 0,
+            "mean_probability": 0.49954916971171315,
+            "observed_blue_win_rate": 0.4955022488755622
+          },
+          "coverage_role_performance": {
+            "n": 1334,
+            "log_loss": 0.6959274567268042,
+            "brier": 0.2513850210388731,
+            "roc_auc": 0.48932793529547963,
+            "accuracy_ties_half": 0.5059970014992504,
+            "ties": 0,
+            "mean_probability": 0.4997492764799641,
+            "observed_blue_win_rate": 0.4955022488755622
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 1334,
+            "log_loss": 0.695850259775563,
+            "brier": 0.2513453311432578,
+            "roc_auc": 0.49243233157919586,
+            "accuracy_ties_half": 0.49400299850074963,
+            "ties": 0,
+            "mean_probability": 0.4865900929083339,
+            "observed_blue_win_rate": 0.4955022488755622
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5336276429441429,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5147808139440447,
+        "small_group_warning": false
+      },
+      {
+        "lower": 0.5,
+        "upper": 1,
+        "n": 1606,
+        "mean_absolute_gap": 0.7068293209065447,
+        "blue_win_rate": 0.50186799501868,
+        "stronger_side_accuracy_half_ties": 0.5541718555417185,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 1606,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 1606,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.50186799501868
+          },
+          "train_prevalence": {
+            "n": 1606,
+            "log_loss": 0.6931599771316996,
+            "brier": 0.2500063982702069,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.49813200498132004,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.50186799501868
+          },
+          "coverage_role": {
+            "n": 1606,
+            "log_loss": 0.6935523516848687,
+            "brier": 0.25020255202177194,
+            "roc_auc": 0.4895580024813896,
+            "accuracy_ties_half": 0.4900373599003736,
+            "ties": 0,
+            "mean_probability": 0.4997618880569473,
+            "observed_blue_win_rate": 0.50186799501868
+          },
+          "coverage_role_performance": {
+            "n": 1606,
+            "log_loss": 0.6871534831152164,
+            "brier": 0.24700526317418106,
+            "roc_auc": 0.5630164392059553,
+            "accuracy_ties_half": 0.5541718555417185,
+            "ties": 0,
+            "mean_probability": 0.4976623469112573,
+            "observed_blue_win_rate": 0.50186799501868
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 1606,
+            "log_loss": 0.6881511245415994,
+            "brier": 0.2475002989609578,
+            "roc_auc": 0.5663275434243176,
+            "accuracy_ties_half": 0.5386052303860523,
+            "ties": 0,
+            "mean_probability": 0.486407932381532,
+            "observed_blue_win_rate": 0.50186799501868
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.56396544846052,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5284344733493468,
+        "small_group_warning": false
+      },
+      {
+        "lower": 1,
+        "upper": null,
+        "n": 492,
+        "mean_absolute_gap": 1.2747071072892953,
+        "blue_win_rate": 0.43089430894308944,
+        "stronger_side_accuracy_half_ties": 0.6077235772357723,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 492,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 492,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.43089430894308944
+          },
+          "train_prevalence": {
+            "n": 492,
+            "log_loss": 0.6927975925275407,
+            "brier": 0.24982520636177002,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5691056910569106,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.43089430894308944
+          },
+          "coverage_role": {
+            "n": 492,
+            "log_loss": 0.6941876117617349,
+            "brier": 0.25052022744478747,
+            "roc_auc": 0.461421832884097,
+            "accuracy_ties_half": 0.4817073170731707,
+            "ties": 0,
+            "mean_probability": 0.49935575884419053,
+            "observed_blue_win_rate": 0.43089430894308944
+          },
+          "coverage_role_performance": {
+            "n": 492,
+            "log_loss": 0.6666186611469367,
+            "brier": 0.23693870977933848,
+            "roc_auc": 0.6275606469002695,
+            "accuracy_ties_half": 0.6077235772357723,
+            "ties": 0,
+            "mean_probability": 0.4910742253943442,
+            "observed_blue_win_rate": 0.43089430894308944
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 492,
+            "log_loss": 0.6761525572288816,
+            "brier": 0.24156086311778954,
+            "roc_auc": 0.6042958221024259,
+            "accuracy_ties_half": 0.5995934959349594,
+            "ties": 0,
+            "mean_probability": 0.48350889428050253,
+            "observed_blue_win_rate": 0.43089430894308944
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.6136620332576083,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5433017414150298,
+        "small_group_warning": false
+      }
+    ],
+    "at_least_one_unknown": [
+      {
+        "lower": 0,
+        "upper": 0.25,
+        "n": 9450,
+        "mean_absolute_gap": 0.12252717346892394,
+        "blue_win_rate": 0.4928042328042328,
+        "stronger_side_accuracy_half_ties": 0.5097354497354497,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 9450,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 9450,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4928042328042328
+          },
+          "train_prevalence": {
+            "n": 9450,
+            "log_loss": 0.6931136984604923,
+            "brier": 0.24998325898487367,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5071957671957672,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.4928042328042328
+          },
+          "coverage_role": {
+            "n": 9450,
+            "log_loss": 0.6925816823342326,
+            "brier": 0.24971730875148476,
+            "roc_auc": 0.5222419460489249,
+            "accuracy_ties_half": 0.515026455026455,
+            "ties": 0,
+            "mean_probability": 0.4985916305798512,
+            "observed_blue_win_rate": 0.4928042328042328
+          },
+          "coverage_role_performance": {
+            "n": 9450,
+            "log_loss": 0.6922164758490432,
+            "brier": 0.24953488393528517,
+            "roc_auc": 0.5260422684448605,
+            "accuracy_ties_half": 0.5187301587301587,
+            "ties": 0,
+            "mean_probability": 0.4998579152902141,
+            "observed_blue_win_rate": 0.4928042328042328
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 9450,
+            "log_loss": 0.692305946716966,
+            "brier": 0.24957873172065076,
+            "roc_auc": 0.5256054152768507,
+            "accuracy_ties_half": 0.5183068783068783,
+            "ties": 0,
+            "mean_probability": 0.4978628353655341,
+            "observed_blue_win_rate": 0.4928042328042328
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5111431090521196,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5062920073854883,
+        "small_group_warning": false
+      },
+      {
+        "lower": 0.25,
+        "upper": 0.5,
+        "n": 7088,
+        "mean_absolute_gap": 0.36664765061756815,
+        "blue_win_rate": 0.5004232505643341,
+        "stronger_side_accuracy_half_ties": 0.5253950338600452,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 7088,
+            "log_loss": 0.6931471805599454,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 7088,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.5004232505643341
+          },
+          "train_prevalence": {
+            "n": 7088,
+            "log_loss": 0.6931526004097601,
+            "brier": 0.2500027099172501,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.49957674943566593,
+            "ties": 0,
+            "mean_probability": 0.4987235275603139,
+            "observed_blue_win_rate": 0.5004232505643341
+          },
+          "coverage_role": {
+            "n": 7088,
+            "log_loss": 0.6928625626161828,
+            "brier": 0.24985770770652907,
+            "roc_auc": 0.5145779907797234,
+            "accuracy_ties_half": 0.510158013544018,
+            "ties": 0,
+            "mean_probability": 0.49874623549571406,
+            "observed_blue_win_rate": 0.5004232505643341
+          },
+          "coverage_role_performance": {
+            "n": 7088,
+            "log_loss": 0.6915865182427535,
+            "brier": 0.24922080055661205,
+            "roc_auc": 0.5331253915727376,
+            "accuracy_ties_half": 0.5256772009029346,
+            "ties": 0,
+            "mean_probability": 0.4991519862576549,
+            "observed_blue_win_rate": 0.5004232505643341
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 7088,
+            "log_loss": 0.6906992560026194,
+            "brier": 0.24877933106442357,
+            "roc_auc": 0.539752619581308,
+            "accuracy_ties_half": 0.5330135440180587,
+            "ties": 0,
+            "mean_probability": 0.4974348834100894,
+            "observed_blue_win_rate": 0.5004232505643341
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5330757524472027,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5190627520976112,
+        "small_group_warning": false
+      },
+      {
+        "lower": 0.5,
+        "upper": 1,
+        "n": 6171,
+        "mean_absolute_gap": 0.6885632079104921,
+        "blue_win_rate": 0.49910873440285203,
+        "stronger_side_accuracy_half_ties": 0.5522605736509479,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 6171,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 6171,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.49910873440285203
+          },
+          "train_prevalence": {
+            "n": 6171,
+            "log_loss": 0.693145888620572,
+            "brier": 0.24999935402994683,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5008912655971479,
+            "ties": 0,
+            "mean_probability": 0.49872352756031385,
+            "observed_blue_win_rate": 0.49910873440285203
+          },
+          "coverage_role": {
+            "n": 6171,
+            "log_loss": 0.6931409421492198,
+            "brier": 0.24999684423643043,
+            "roc_auc": 0.5070786783581995,
+            "accuracy_ties_half": 0.512072597634095,
+            "ties": 0,
+            "mean_probability": 0.49848883744915967,
+            "observed_blue_win_rate": 0.49910873440285203
+          },
+          "coverage_role_performance": {
+            "n": 6171,
+            "log_loss": 0.6876928291084935,
+            "brier": 0.24727708947162494,
+            "roc_auc": 0.5576051334624612,
+            "accuracy_ties_half": 0.5522605736509479,
+            "ties": 0,
+            "mean_probability": 0.49742467854974587,
+            "observed_blue_win_rate": 0.49910873440285203
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 6171,
+            "log_loss": 0.6865729443856478,
+            "brier": 0.24672964250843568,
+            "roc_auc": 0.567099602112543,
+            "accuracy_ties_half": 0.5454545454545454,
+            "ties": 0,
+            "mean_probability": 0.4966739141188462,
+            "observed_blue_win_rate": 0.49910873440285203
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.561948984669679,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5320783156647447,
+        "small_group_warning": false
+      },
+      {
+        "lower": 1,
+        "upper": null,
+        "n": 1222,
+        "mean_absolute_gap": 1.2419599640933456,
+        "blue_win_rate": 0.4909983633387889,
+        "stronger_side_accuracy_half_ties": 0.6006546644844517,
+        "zero_gap_matches": 0,
+        "metrics": {
+          "neutral": {
+            "n": 1222,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 1222,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4909983633387889
+          },
+          "train_prevalence": {
+            "n": 1222,
+            "log_loss": 0.6931044778700511,
+            "brier": 0.24997864869966907,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5090016366612111,
+            "ties": 0,
+            "mean_probability": 0.498723527560314,
+            "observed_blue_win_rate": 0.4909983633387889
+          },
+          "coverage_role": {
+            "n": 1222,
+            "log_loss": 0.6924999261873944,
+            "brier": 0.24967645285377568,
+            "roc_auc": 0.5257717041800642,
+            "accuracy_ties_half": 0.5270049099836334,
+            "ties": 0,
+            "mean_probability": 0.4985868743031921,
+            "observed_blue_win_rate": 0.4909983633387889
+          },
+          "coverage_role_performance": {
+            "n": 1222,
+            "log_loss": 0.6693178374340281,
+            "brier": 0.2382812422158131,
+            "roc_auc": 0.6194989281886388,
+            "accuracy_ties_half": 0.6006546644844517,
+            "ties": 0,
+            "mean_probability": 0.48728259680572467,
+            "observed_blue_win_rate": 0.4909983633387889
+          },
+          "v1_7_full_w50_histgb": {
+            "n": 1222,
+            "log_loss": 0.6757618085266867,
+            "brier": 0.24136188624732277,
+            "roc_auc": 0.6191425509110396,
+            "accuracy_ties_half": 0.599836333878887,
+            "ties": 0,
+            "mean_probability": 0.4907400262353353,
+            "observed_blue_win_rate": 0.4909983633387889
+          }
+        },
+        "coverage_role_performance_mean_probability_for_higher_rated_side": 0.6099048238552846,
+        "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5482734960263953,
+        "small_group_warning": false
+      }
+    ]
+  },
+  "individual_criterion_benchmarks": {
+    "performance_logit_component": {
+      "gold_pm": {
+        "n": 222953,
+        "spearman": 0.17156662060791344
+      },
+      "xp_pm": {
+        "n": 222953,
+        "spearman": 0.09706755439143104
+      },
+      "damage_pm": {
+        "n": 222953,
+        "spearman": 0.13724374504117506
+      },
+      "vision_pm": {
+        "n": 222953,
+        "spearman": 0.16916790318387584
+      },
+      "survival_pm": {
+        "n": 222953,
+        "spearman": 0.029511704385864403
+      },
+      "equal_weight_composite": {
+        "n": 222953,
+        "spearman": 0.1781721909639899
+      }
+    },
+    "elo": {
+      "gold_pm": {
+        "n": 222953,
+        "spearman": 0.014051184004088127
+      },
+      "xp_pm": {
+        "n": 222953,
+        "spearman": 0.00267679407230955
+      },
+      "damage_pm": {
+        "n": 222953,
+        "spearman": -0.0023617235145522194
+      },
+      "vision_pm": {
+        "n": 222953,
+        "spearman": 0.0545616365352253
+      },
+      "survival_pm": {
+        "n": 222953,
+        "spearman": 0.00325508676632869
+      },
+      "equal_weight_composite": {
+        "n": 222953,
+        "spearman": 0.02050459022852601
+      }
+    },
+    "historical_win_proxy": {
+      "gold_pm": {
+        "n": 222953,
+        "spearman": 0.008681492791683891
+      },
+      "xp_pm": {
+        "n": 222953,
+        "spearman": 0.0027021055379918262
+      },
+      "damage_pm": {
+        "n": 222953,
+        "spearman": 0.0006324178830076746
+      },
+      "vision_pm": {
+        "n": 222953,
+        "spearman": 0.030022834107037794
+      },
+      "survival_pm": {
+        "n": 222953,
+        "spearman": 0.0014407033257423148
+      },
+      "equal_weight_composite": {
+        "n": 222953,
+        "spearman": 0.011940040863940416
+      }
+    }
+  },
+  "team_context_associations": {
+    "win": {
+      "pooled": {
+        "n": 222953,
+        "players": 133395,
+        "coefficients": {
+          "own_score": 0.01612895754118945,
+          "ally_mean_score": 0.061930918636967765,
+          "opponent_mean_score": -0.08017834296360479,
+          "own_log_history": 0.000929034300529198,
+          "ally_known_fraction": 0.02192233287861845,
+          "opponent_known_fraction": -0.03459497259991538,
+          "blue_side": -0.009174333587553029
+        },
+        "r_squared_descriptive": 0.007535475068247921,
+        "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+      },
+      "within_player_min_5": {
+        "n": 51392,
+        "players": 4304,
+        "coefficients": {
+          "own_score": -0.007228948748910765,
+          "ally_mean_score": 0.048120971444342124,
+          "opponent_mean_score": -0.08859147361261817,
+          "own_log_history": -0.044383483069986775,
+          "ally_known_fraction": 0.02747918963341862,
+          "opponent_known_fraction": -0.012231039478961417,
+          "blue_side": -0.02071913274981067
+        },
+        "r_squared_descriptive": 0.007141192213905967,
+        "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+      }
+    },
+    "realized_composite": {
+      "pooled": {
+        "n": 222953,
+        "players": 133395,
+        "coefficients": {
+          "own_score": 0.12190162383193578,
+          "ally_mean_score": 0.04395927282562341,
+          "opponent_mean_score": -0.007178679618992509,
+          "own_log_history": 0.0010276791115482015,
+          "ally_known_fraction": 0.0032748976750684743,
+          "opponent_known_fraction": -0.00023007015162372594,
+          "blue_side": -0.012565906896409122
+        },
+        "r_squared_descriptive": 0.04107771961739659,
+        "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+      },
+      "within_player_min_5": {
+        "n": 51392,
+        "players": 4304,
+        "coefficients": {
+          "own_score": -0.17190039489951095,
+          "ally_mean_score": -0.01051430282989256,
+          "opponent_mean_score": -0.06967509227747189,
+          "own_log_history": -0.02651396255141743,
+          "ally_known_fraction": -0.004199534526944077,
+          "opponent_known_fraction": 0.03573430944663217,
+          "blue_side": -0.01545618492337004
+        },
+        "r_squared_descriptive": 0.015620197416157944,
+        "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+      }
+    }
+  },
+  "own_context_cells": [
+    {
+      "own_range": [
+        null,
+        -0.5
+      ],
+      "context_range": [
+        null,
+        -0.25
+      ],
+      "n": 21748,
+      "mean_win": 0.4352584145668567,
+      "mean_realized_composite": -0.18188878476559878,
+      "mean_ally_known_fraction": 0.8008322604377414,
+      "mean_opponent_known_fraction": 0.7531359205444179,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        null,
+        -0.5
+      ],
+      "context_range": [
+        -0.25,
+        0.25
+      ],
+      "n": 23748,
+      "mean_win": 0.48745157486946267,
+      "mean_realized_composite": -0.1431285471844043,
+      "mean_ally_known_fraction": 0.7396938689573859,
+      "mean_opponent_known_fraction": 0.7376452753916118,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        null,
+        -0.5
+      ],
+      "context_range": [
+        0.25,
+        null
+      ],
+      "n": 22168,
+      "mean_win": 0.5329754601226994,
+      "mean_realized_composite": -0.14512714739784924,
+      "mean_ally_known_fraction": 0.7625744316131361,
+      "mean_opponent_known_fraction": 0.781910862504511,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        -0.5,
+        0.5
+      ],
+      "context_range": [
+        null,
+        -0.25
+      ],
+      "n": 29084,
+      "mean_win": 0.4628661807179205,
+      "mean_realized_composite": -0.01501162623628389,
+      "mean_ally_known_fraction": 0.8019013890799065,
+      "mean_opponent_known_fraction": 0.7771764544079219,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        -0.5,
+        0.5
+      ],
+      "context_range": [
+        -0.25,
+        0.25
+      ],
+      "n": 33679,
+      "mean_win": 0.5031622079040352,
+      "mean_realized_composite": 0.008217950369598137,
+      "mean_ally_known_fraction": 0.7540010095311619,
+      "mean_opponent_known_fraction": 0.7534665518572404,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        -0.5,
+        0.5
+      ],
+      "context_range": [
+        0.25,
+        null
+      ],
+      "n": 29434,
+      "mean_win": 0.5426377658490181,
+      "mean_realized_composite": 0.020469259394267664,
+      "mean_ally_known_fraction": 0.7890619691513217,
+      "mean_opponent_known_fraction": 0.7932187266426581,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        0.5,
+        null
+      ],
+      "context_range": [
+        null,
+        -0.25
+      ],
+      "n": 20856,
+      "mean_win": 0.4796701189106252,
+      "mean_realized_composite": 0.12149135078669529,
+      "mean_ally_known_fraction": 0.8447569044879172,
+      "mean_opponent_known_fraction": 0.8258630609896431,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        0.5,
+        null
+      ],
+      "context_range": [
+        -0.25,
+        0.25
+      ],
+      "n": 22416,
+      "mean_win": 0.5172644539614561,
+      "mean_realized_composite": 0.13553673026614735,
+      "mean_ally_known_fraction": 0.8012134189864383,
+      "mean_opponent_known_fraction": 0.7955299785867237,
+      "small_group_warning": false
+    },
+    {
+      "own_range": [
+        0.5,
+        null
+      ],
+      "context_range": [
+        0.25,
+        null
+      ],
+      "n": 19820,
+      "mean_win": 0.5512108980827447,
+      "mean_realized_composite": 0.14040177920793898,
+      "mean_ally_known_fraction": 0.8376639757820383,
+      "mean_opponent_known_fraction": 0.8371947527749746,
+      "small_group_warning": false
+    }
+  ],
+  "predictive_models_fitted": 0,
+  "descriptive_regressions_attempted": 4,
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "calibration_or_test_outcomes_read": false,
+  "causal_team_influence_established": false,
+  "matchmaking_fairness_validated": false,
+  "limitations": [
+    "All analyses reuse selection data; not confirmatory.",
+    "Team strength uses raw additive scores, not the nonlinear 1\u201310 display rating. Unknown profiles contribute zero, not measured average skill.",
+    "Team context means include unknown neutral placeholders; coverage is explicitly described and adjusted in descriptive regressions.",
+    "Pooled and within-player linear associations are descriptive; repeated players and matches, selection, time, roles and unmeasured teammate/opponent strength can confound associations. Within-player centering does not establish causal influence.",
+    "Realized role-relative composite is a team-affected performance proxy, not ground truth skill; comparisons use identical known focal samples for each criterion.",
+    "Imbalance bins are analyst-defined model-score differences, not verified MMR gaps or fairness thresholds. Observed stronger-side win rates are not independent measures of matchmaking fairness.",
+    "No raw identities or match-level outcomes are exported in report."
+  ]
+}

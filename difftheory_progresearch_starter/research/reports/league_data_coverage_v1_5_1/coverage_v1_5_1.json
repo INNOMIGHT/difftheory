@@ -1,0 +1,378 @@
+{
+  "experiment": "V1_5_1_CONSERVATIVE_COPY_RECOVERY_PARTIAL_COVERAGE",
+  "duckdb_version": "2.0.1",
+  "original_manifest_verified": true,
+  "input_files": [
+    {
+      "path": "default/train/0000.parquet",
+      "size_bytes": 131775174,
+      "sha256": "b7d16c3e3cdbcf0d6043257f5d4904240686e7be373a986f0e408932c15c6bc6"
+    },
+    {
+      "path": "default/train/0001.parquet",
+      "size_bytes": 131923486,
+      "sha256": "7e42d322a43cedd122e9e507ddc0c77926616acab57e25f0dae92f76a38c05af"
+    },
+    {
+      "path": "default/train/0002.parquet",
+      "size_bytes": 132080227,
+      "sha256": "927666dcd50afaf2bce589607631485ff863668489691d64dbab1bbed24cc619"
+    },
+    {
+      "path": "default/train/0003.parquet",
+      "size_bytes": 132140872,
+      "sha256": "ced2bd19f27b8369decf97dc2fb9dd9f62ca8a5c93186c92bd08047b994e62bc"
+    },
+    {
+      "path": "default/train/0004.parquet",
+      "size_bytes": 132124509,
+      "sha256": "d2dd69760e06dfdcf4db7c32b377f2eef4378c9c65ffc970c391f9031a9bb560"
+    },
+    {
+      "path": "default/train/0005.parquet",
+      "size_bytes": 132024391,
+      "sha256": "890212efcb8b0ca7109a49246aa5b3b47e75fdb6819c2480be469e84543846ee"
+    },
+    {
+      "path": "default/train/0006.parquet",
+      "size_bytes": 132055259,
+      "sha256": "c11c8931907e7492552774e19a928702cd0c084ab039c5d3ccb31806303c67ca"
+    },
+    {
+      "path": "default/train/0007.parquet",
+      "size_bytes": 131936394,
+      "sha256": "1b7c4396b1d0f87d02881c02920719d0b4d1374fa1791564e21afd7578edf346"
+    },
+    {
+      "path": "default/train/0008.parquet",
+      "size_bytes": 132053829,
+      "sha256": "57c950b0bdc5a2211b586bb3cd96122ab5087c3fea305fe6c6bebd29857915b0"
+    },
+    {
+      "path": "default/train/0009.parquet",
+      "size_bytes": 131701889,
+      "sha256": "19b501334d7ca3e1f8e574e94225fa5d64f5b2989ff281d2b52f4fa7ef26956f"
+    },
+    {
+      "path": "default/train/0010.parquet",
+      "size_bytes": 131083745,
+      "sha256": "edcb918ceba1c8c40952d3a823a6795a4241fce940de9f60d7bd94f0a606b3a0"
+    },
+    {
+      "path": "default/train/0011.parquet",
+      "size_bytes": 122647038,
+      "sha256": "dd7647beb0903851e464e8df19623745ca2dc05eb98d016d56bbd6c11089e9fb"
+    }
+  ],
+  "fixed_split_cutoffs": {
+    "train_cutoff_ms": 1711820903471,
+    "test_cutoff_ms": 1712321827426
+  },
+  "model_fields_compared_exactly": [
+    "championId",
+    "kills",
+    "deaths",
+    "assists",
+    "goldEarned",
+    "totalMinionsKilled",
+    "neutralMinionsKilled",
+    "champExperience",
+    "totalDamageDealtToChampions",
+    "visionScore",
+    "wardsPlaced",
+    "wardsKilled",
+    "timeCCingOthers",
+    "totalHeal",
+    "totalDamageShieldedOnTeammates",
+    "turretTakedowns",
+    "dragonTakedowns",
+    "baronTakedowns",
+    "killParticipation"
+  ],
+  "duplicate_diagnostics": {
+    "groups": 288862,
+    "single_copy_accepted": 280089,
+    "repeated_copy_groups_recovered": 8512,
+    "redundant_rows_removed": 108830,
+    "rejected_groups": 261,
+    "rejected_oversized_groups": 7,
+    "conflicting_complete_copy_groups": 0,
+    "accepted_slots_with_different_ref_flags": 19395
+  },
+  "overlap_conflict_matches_excluded": 0,
+  "retained": {
+    "rows": 2886010,
+    "matches": 288601,
+    "players": 1022835,
+    "ever_flagged_players": 3100,
+    "row_flagged_observations": 299484,
+    "ever_flagged_observations": 310010,
+    "matches_with_flagged_row": 288601,
+    "single_copy_matches": 280089,
+    "recovered_matches": 8512
+  },
+  "coverage_by_period": [
+    {
+      "period": "train",
+      "matches": 200360,
+      "all_ten_ge_1": 16704,
+      "all_ten_ge_5": 4721,
+      "all_ten_ge_10": 2272,
+      "all_ten_ge_20": 720,
+      "all_ten_ge_50": 17,
+      "all_ten_ge_100": 0,
+      "all_ten_frozen_ge_1": 16704,
+      "all_ten_frozen_ge_5": 4721,
+      "all_ten_frozen_ge_10": 2272,
+      "all_ten_frozen_ge_20": 720,
+      "all_ten_frozen_ge_50": 17,
+      "all_ten_frozen_ge_100": 0,
+      "at_least_five_players_ge5": 16133,
+      "at_least_eight_players_ge5": 8329,
+      "at_least_five_players_ge20": 4577,
+      "at_least_five_players_frozen_ge5": 16133
+    },
+    {
+      "period": "validation",
+      "matches": 44033,
+      "all_ten_ge_1": 8162,
+      "all_ten_ge_5": 2447,
+      "all_ten_ge_10": 1553,
+      "all_ten_ge_20": 650,
+      "all_ten_ge_50": 59,
+      "all_ten_ge_100": 0,
+      "all_ten_frozen_ge_1": 5618,
+      "all_ten_frozen_ge_5": 1869,
+      "all_ten_frozen_ge_10": 994,
+      "all_ten_frozen_ge_20": 375,
+      "all_ten_frozen_ge_50": 17,
+      "all_ten_frozen_ge_100": 0,
+      "at_least_five_players_ge5": 8622,
+      "at_least_eight_players_ge5": 3841,
+      "at_least_five_players_ge20": 2576,
+      "at_least_five_players_frozen_ge5": 6625
+    },
+    {
+      "period": "test",
+      "matches": 44208,
+      "all_ten_ge_1": 9486,
+      "all_ten_ge_5": 2594,
+      "all_ten_ge_10": 1849,
+      "all_ten_ge_20": 938,
+      "all_ten_ge_50": 135,
+      "all_ten_ge_100": 0,
+      "all_ten_frozen_ge_1": 4359,
+      "all_ten_frozen_ge_5": 1331,
+      "all_ten_frozen_ge_10": 652,
+      "all_ten_frozen_ge_20": 210,
+      "all_ten_frozen_ge_50": 11,
+      "all_ten_frozen_ge_100": 0,
+      "at_least_five_players_ge5": 11193,
+      "at_least_eight_players_ge5": 4284,
+      "at_least_five_players_ge20": 2649,
+      "at_least_five_players_frozen_ge5": 5973
+    }
+  ],
+  "player_history_distribution": [
+    {
+      "period": "test",
+      "history_bucket": "0",
+      "player_match_rows": 87151
+    },
+    {
+      "period": "test",
+      "history_bucket": "1-4",
+      "player_match_rows": 192725
+    },
+    {
+      "period": "test",
+      "history_bucket": "5-9",
+      "player_match_rows": 63688
+    },
+    {
+      "period": "test",
+      "history_bucket": "10-19",
+      "player_match_rows": 25051
+    },
+    {
+      "period": "test",
+      "history_bucket": "20-49",
+      "player_match_rows": 14856
+    },
+    {
+      "period": "test",
+      "history_bucket": "50+",
+      "player_match_rows": 58609
+    },
+    {
+      "period": "train",
+      "history_bucket": "0",
+      "player_match_rows": 837568
+    },
+    {
+      "period": "train",
+      "history_bucket": "1-4",
+      "player_match_rows": 761872
+    },
+    {
+      "period": "train",
+      "history_bucket": "5-9",
+      "player_match_rows": 127350
+    },
+    {
+      "period": "train",
+      "history_bucket": "10-19",
+      "player_match_rows": 76125
+    },
+    {
+      "period": "train",
+      "history_bucket": "20-49",
+      "player_match_rows": 117029
+    },
+    {
+      "period": "train",
+      "history_bucket": "50+",
+      "player_match_rows": 83656
+    },
+    {
+      "period": "validation",
+      "history_bucket": "0",
+      "player_match_rows": 98116
+    },
+    {
+      "period": "validation",
+      "history_bucket": "1-4",
+      "player_match_rows": 197648
+    },
+    {
+      "period": "validation",
+      "history_bucket": "5-9",
+      "player_match_rows": 54812
+    },
+    {
+      "period": "validation",
+      "history_bucket": "10-19",
+      "player_match_rows": 21262
+    },
+    {
+      "period": "validation",
+      "history_bucket": "20-49",
+      "player_match_rows": 22692
+    },
+    {
+      "period": "validation",
+      "history_bucket": "50+",
+      "player_match_rows": 45800
+    }
+  ],
+  "reference_focal_coverage": {
+    "row_flagged": {
+      "by_period": [
+        {
+          "period": "train",
+          "focal_observations": 205317,
+          "distinct_matches": 200360,
+          "focal_players": 3010,
+          "focal_ge20": 152462,
+          "focal_ge50": 71545,
+          "focal_frozen_ge20": 152462,
+          "focal_ge20_two_teammates_three_opponents_ge5": 12348,
+          "focal_ge20_all_others_ge5": 6626,
+          "all_ten_ge20": 1453
+        },
+        {
+          "period": "validation",
+          "focal_observations": 46817,
+          "distinct_matches": 44033,
+          "focal_players": 2504,
+          "focal_ge20": 45425,
+          "focal_ge50": 36107,
+          "focal_frozen_ge20": 40523,
+          "focal_ge20_two_teammates_three_opponents_ge5": 7024,
+          "focal_ge20_all_others_ge5": 4201,
+          "all_ten_ge20": 1624
+        },
+        {
+          "period": "test",
+          "focal_observations": 47350,
+          "distinct_matches": 44208,
+          "focal_players": 2462,
+          "focal_ge20": 47306,
+          "focal_ge50": 46509,
+          "focal_frozen_ge20": 39582,
+          "focal_ge20_two_teammates_three_opponents_ge5": 8564,
+          "focal_ge20_all_others_ge5": 4687,
+          "all_ten_ge20": 2284
+        }
+      ],
+      "followup": {
+        "players_with_eligible_focal_history": 3100,
+        "with_20_targets": 3100,
+        "with_50_targets": 3100,
+        "with_100_targets": 38
+      }
+    },
+    "ever_flagged": {
+      "by_period": [
+        {
+          "period": "train",
+          "focal_observations": 215541,
+          "distinct_matches": 200360,
+          "focal_players": 3096,
+          "focal_ge20": 155057,
+          "focal_ge50": 72214,
+          "focal_frozen_ge20": 155057,
+          "focal_ge20_two_teammates_three_opponents_ge5": 14888,
+          "focal_ge20_all_others_ge5": 8558,
+          "all_ten_ge20": 1832
+        },
+        {
+          "period": "validation",
+          "focal_observations": 47119,
+          "distinct_matches": 44033,
+          "focal_players": 2506,
+          "focal_ge20": 45647,
+          "focal_ge50": 36287,
+          "focal_frozen_ge20": 40736,
+          "focal_ge20_two_teammates_three_opponents_ge5": 7238,
+          "focal_ge20_all_others_ge5": 4386,
+          "all_ten_ge20": 1698
+        },
+        {
+          "period": "test",
+          "focal_observations": 47350,
+          "distinct_matches": 44208,
+          "focal_players": 2462,
+          "focal_ge20": 47306,
+          "focal_ge50": 46509,
+          "focal_frozen_ge20": 39582,
+          "focal_ge20_two_teammates_three_opponents_ge5": 8564,
+          "focal_ge20_all_others_ge5": 4687,
+          "all_ten_ge20": 2284
+        }
+      ],
+      "followup": {
+        "players_with_eligible_focal_history": 3100,
+        "with_20_targets": 3100,
+        "with_50_targets": 3100,
+        "with_100_targets": 108
+      }
+    }
+  },
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "limitations": [
+    "Candidate keys are not verified official match IDs.",
+    "Only copies matching every retained gameplay field, slot, player, role and outcome and independently passing contiguous block checks are collapsed; conflicting groups excluded.",
+    "Other unretained fields are not compared and must not be added to this canonical file without re-audit.",
+    "Reference flags are OR-combined for repeated copies; ever-flagged is retrospective sampling metadata, not a predictor or confirmed cohort membership.",
+    "Earlier observed games are not necessarily complete consecutive histories; completion is estimated with one-second margin.",
+    "Focal observations may share matches and players. No skill validity or fairness established."
+  ],
+  "local_parquet": {
+    "name": "canonical_history_LOCAL_ONLY.parquet",
+    "rows": 2886010,
+    "size_bytes": 119185824,
+    "sha256": "fe6a54c67327bf04cc0dd0022d8d0d3dca53eed1c40127a4906084c53d60b53e"
+  }
+}

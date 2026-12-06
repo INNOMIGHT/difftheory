@@ -1,0 +1,76 @@
+{
+  "experiment": "NET_IMPACT_DB_INVENTORY_NOT_ABLATION",
+  "implementation_version": "1.1",
+  "source_model_report_sha256": "66ba510de945791bf6259cb66ef834b1cf87d70d722070de2735e231d19d1800",
+  "cache_inventory": {
+    "cache_directory_exists": true,
+    "json_files": 355,
+    "files_matching_db_match_id": 355,
+    "files_without_db_match_id": 0,
+    "cache_contents_validated": false
+  },
+  "database": {
+    "all": {
+      "matches": 6216,
+      "earliest_utc": "2024-11-22T15:22:54.199000+00:00",
+      "latest_utc": "2026-10-27T18:11:06.775000+00:00",
+      "with_all_ten_roster": 6216,
+      "with_exact_linkage_metadata": 6216,
+      "with_embedded_timeline_frames": 0,
+      "with_cache_filename": 355,
+      "with_cache_and_all_ten_roster": 355,
+      "cache_earliest_utc": "2026-04-08T19:27:50.233000+00:00",
+      "cache_latest_utc": "2026-09-09T05:21:46.422000+00:00",
+      "raw_start_differs_from_stored": 0
+    },
+    "420": {
+      "matches": 6216,
+      "earliest_utc": "2024-11-22T15:22:54.199000+00:00",
+      "latest_utc": "2026-10-27T18:11:06.775000+00:00",
+      "with_all_ten_roster": 6216,
+      "with_exact_linkage_metadata": 6216,
+      "with_embedded_timeline_frames": 0,
+      "with_cache_filename": 355,
+      "with_cache_and_all_ten_roster": 355,
+      "cache_earliest_utc": "2026-04-08T19:27:50.233000+00:00",
+      "cache_latest_utc": "2026-09-09T05:21:46.422000+00:00",
+      "raw_start_differs_from_stored": 0
+    }
+  },
+  "canonical_development": {
+    "earliest_utc": "2024-01-16T21:33:29.122000+00:00",
+    "latest_utc": "2024-04-03T14:41:59.412000+00:00",
+    "linkage": {
+      "train": {
+        "canonical_matches": 200161,
+        "exact_metadata_matches": 0,
+        "unique_roster_matches": 0,
+        "ambiguous_metadata_or_roster": 0,
+        "roster_mismatch": 0,
+        "linked_cache_candidates": 0,
+        "linked_embedded_frame_candidates": 0,
+        "non_ranked_queue_candidates": 0
+      },
+      "selection": {
+        "canonical_matches": 28987,
+        "exact_metadata_matches": 0,
+        "unique_roster_matches": 0,
+        "ambiguous_metadata_or_roster": 0,
+        "roster_mismatch": 0,
+        "linked_cache_candidates": 0,
+        "linked_embedded_frame_candidates": 0,
+        "non_ranked_queue_candidates": 0
+      }
+    }
+  },
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "models_fitted": 0,
+  "outcomes_loaded": false,
+  "limitations": [
+    "Exact raw metadata and slot/team/champion agreement in queue 420 is candidate linkage, not official match identity. No fuzzy matches accepted; timestamp/version convention differences may hide overlap.",
+    "Cache presence is filename-only, not validation of algorithm version, scores or content. Embedded timeline frames are counted only at payload.timeline.info.frames; absence there does not prove absence elsewhere.",
+    "Only training and model-selection canonical rows are queried, with no outcome columns. DB inventory reads match metadata across all local dates, not outcome values. No cache contents read.",
+    "No Net Impact scores or model metrics calculated."
+  ]
+}

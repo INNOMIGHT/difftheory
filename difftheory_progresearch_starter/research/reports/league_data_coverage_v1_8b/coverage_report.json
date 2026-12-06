@@ -1,0 +1,1267 @@
+{
+  "experiment": "V1_8B_SELECTION_COVERAGE_AND_PERMUTATION_NOT_SKILL",
+  "source_model_report_sha256": "66ba510de945791bf6259cb66ef834b1cf87d70d722070de2735e231d19d1800",
+  "source_diagnostics_report_sha256": "51d9367896dbc9f26b66be9f58f7fe1872d0ace704f0b5c78a191bb5da971f61",
+  "selection_matches": 28987,
+  "selected_model": "full_w50_histgb",
+  "selection_cold_player_observations": 66917,
+  "selection_cold_player_fraction": 0.2308517611343016,
+  "selection_matches_all_players_have_history": 5056,
+  "cold_count_distribution": {
+    "0": 5056,
+    "1": 5103,
+    "2": 6250,
+    "3": 5695,
+    "4": 3682,
+    "5": 2095,
+    "6": 781,
+    "7": 264,
+    "8": 57,
+    "9": 4,
+    "10": 0
+  },
+  "subgroups": {
+    "cold_start_count": [
+      {
+        "group": "0",
+        "n": 5056,
+        "fraction_of_selection": 0.17442301721461345,
+        "mean_cold_players": 0.0,
+        "metrics": {
+          "neutral": {
+            "n": 5056,
+            "log_loss": 0.6931471805599454,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 5056,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4865506329113924
+          },
+          "train_prevalence": {
+            "n": 5056,
+            "log_loss": 0.6930817681994751,
+            "brier": 0.24996729388904954,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5134493670886076,
+            "ties": 0,
+            "mean_probability": 0.498723527560314,
+            "observed_blue_win_rate": 0.4865506329113924
+          },
+          "coverage_w50_histgb": {
+            "n": 5056,
+            "log_loss": 0.693491764633058,
+            "brier": 0.2501683867499854,
+            "roc_auc": 0.5098426910694377,
+            "accuracy_ties_half": 0.5098892405063291,
+            "ties": 0,
+            "mean_probability": 0.48879479899882716,
+            "observed_blue_win_rate": 0.4865506329113924
+          },
+          "win_rate_w20_logistic": {
+            "n": 5056,
+            "log_loss": 0.6943695050949668,
+            "brier": 0.25061057990291247,
+            "roc_auc": 0.4812518007691633,
+            "accuracy_ties_half": 0.479628164556962,
+            "ties": 0,
+            "mean_probability": 0.4998088615911105,
+            "observed_blue_win_rate": 0.4865506329113924
+          },
+          "full_w50_histgb": {
+            "n": 5056,
+            "log_loss": 0.6902955395637752,
+            "brier": 0.2485767994345043,
+            "roc_auc": 0.5405149573452591,
+            "accuracy_ties_half": 0.5270965189873418,
+            "ties": 0,
+            "mean_probability": 0.4866269872858469,
+            "observed_blue_win_rate": 0.4865506329113924
+          },
+          "full_w20_logistic": {
+            "n": 5056,
+            "log_loss": 0.6919730077748185,
+            "brier": 0.24941416643931955,
+            "roc_auc": 0.5262702469089405,
+            "accuracy_ties_half": 0.520371835443038,
+            "ties": 0,
+            "mean_probability": 0.5001155790472049,
+            "observed_blue_win_rate": 0.4865506329113924
+          }
+        },
+        "selected_gain_over_coverage": 0.003196225069282743,
+        "selected_gain_over_neutral": 0.0028516409961701905
+      },
+      {
+        "group": "1-2",
+        "n": 11353,
+        "fraction_of_selection": 0.3916583295960258,
+        "mean_cold_players": 1.5505152823042367,
+        "metrics": {
+          "neutral": {
+            "n": 11353,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 11353,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4938782700607769
+          },
+          "train_prevalence": {
+            "n": 11353,
+            "log_loss": 0.6931191823882348,
+            "brier": 0.249986000942788,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5061217299392231,
+            "ties": 0,
+            "mean_probability": 0.49872352756031385,
+            "observed_blue_win_rate": 0.4938782700607769
+          },
+          "coverage_w50_histgb": {
+            "n": 11353,
+            "log_loss": 0.6931124055207573,
+            "brier": 0.24998253321171368,
+            "roc_auc": 0.5083639887264881,
+            "accuracy_ties_half": 0.5049766581520303,
+            "ties": 0,
+            "mean_probability": 0.4985906632768379,
+            "observed_blue_win_rate": 0.4938782700607769
+          },
+          "win_rate_w20_logistic": {
+            "n": 11353,
+            "log_loss": 0.6931577438874198,
+            "brier": 0.2500053411157257,
+            "roc_auc": 0.5029881597831163,
+            "accuracy_ties_half": 0.5001321236677531,
+            "ties": 0,
+            "mean_probability": 0.4977544657088666,
+            "observed_blue_win_rate": 0.4938782700607769
+          },
+          "full_w50_histgb": {
+            "n": 11353,
+            "log_loss": 0.6891584375366969,
+            "brier": 0.24801365308069234,
+            "roc_auc": 0.5501321908104154,
+            "accuracy_ties_half": 0.5380075750902845,
+            "ties": 0,
+            "mean_probability": 0.49550385406746683,
+            "observed_blue_win_rate": 0.4938782700607769
+          },
+          "full_w20_logistic": {
+            "n": 11353,
+            "log_loss": 0.6892179677350467,
+            "brier": 0.24804199247473782,
+            "roc_auc": 0.552872087380705,
+            "accuracy_ties_half": 0.5341319475028626,
+            "ties": 0,
+            "mean_probability": 0.49793268946900743,
+            "observed_blue_win_rate": 0.4938782700607769
+          }
+        },
+        "selected_gain_over_coverage": 0.003953967984060336,
+        "selected_gain_over_neutral": 0.0039887430232483645
+      },
+      {
+        "group": "3-4",
+        "n": 9377,
+        "fraction_of_selection": 0.3234898402732259,
+        "mean_cold_players": 3.392662898581636,
+        "metrics": {
+          "neutral": {
+            "n": 9377,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 9377,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.5012264050335928
+          },
+          "train_prevalence": {
+            "n": 9377,
+            "log_loss": 0.6931567012368486,
+            "brier": 0.25000476032633984,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.49877359496640716,
+            "ties": 0,
+            "mean_probability": 0.4987235275603139,
+            "observed_blue_win_rate": 0.5012264050335928
+          },
+          "coverage_w50_histgb": {
+            "n": 9377,
+            "log_loss": 0.6930959755655949,
+            "brier": 0.24997464429157787,
+            "roc_auc": 0.511130953193309,
+            "accuracy_ties_half": 0.5109310013863709,
+            "ties": 0,
+            "mean_probability": 0.4996656829942414,
+            "observed_blue_win_rate": 0.5012264050335928
+          },
+          "win_rate_w20_logistic": {
+            "n": 9377,
+            "log_loss": 0.6928418454700611,
+            "brier": 0.24984733457161,
+            "roc_auc": 0.5163716057301689,
+            "accuracy_ties_half": 0.513810387117415,
+            "ties": 0,
+            "mean_probability": 0.49823103999740675,
+            "observed_blue_win_rate": 0.5012264050335928
+          },
+          "full_w50_histgb": {
+            "n": 9377,
+            "log_loss": 0.6895404106858193,
+            "brier": 0.24820429335605274,
+            "roc_auc": 0.547833444788667,
+            "accuracy_ties_half": 0.5335395115708649,
+            "ties": 0,
+            "mean_probability": 0.49809402774552347,
+            "observed_blue_win_rate": 0.5012264050335928
+          },
+          "full_w20_logistic": {
+            "n": 9377,
+            "log_loss": 0.6893091998883824,
+            "brier": 0.24808886955756582,
+            "roc_auc": 0.5516954175935657,
+            "accuracy_ties_half": 0.5404713661085635,
+            "ties": 0,
+            "mean_probability": 0.4981518192396523,
+            "observed_blue_win_rate": 0.5012264050335928
+          }
+        },
+        "selected_gain_over_coverage": 0.0035555648797755968,
+        "selected_gain_over_neutral": 0.0036067698741260035
+      },
+      {
+        "group": "5-10",
+        "n": 3201,
+        "fraction_of_selection": 0.11042881291613482,
+        "mean_cold_players": 5.4673539518900345,
+        "metrics": {
+          "neutral": {
+            "n": 3201,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 3201,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.49265854420493593
+          },
+          "train_prevalence": {
+            "n": 3201,
+            "log_loss": 0.6931129545889488,
+            "brier": 0.2499828870499101,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5073414557950641,
+            "ties": 0,
+            "mean_probability": 0.4987235275603139,
+            "observed_blue_win_rate": 0.49265854420493593
+          },
+          "coverage_w50_histgb": {
+            "n": 3201,
+            "log_loss": 0.6915290555162715,
+            "brier": 0.24919528641478628,
+            "roc_auc": 0.5217994742777176,
+            "accuracy_ties_half": 0.5089034676663543,
+            "ties": 0,
+            "mean_probability": 0.4999525711951556,
+            "observed_blue_win_rate": 0.49265854420493593
+          },
+          "win_rate_w20_logistic": {
+            "n": 3201,
+            "log_loss": 0.6922636790921383,
+            "brier": 0.249558324389633,
+            "roc_auc": 0.5314258069352858,
+            "accuracy_ties_half": 0.5238987816307404,
+            "ties": 0,
+            "mean_probability": 0.49832015130081164,
+            "observed_blue_win_rate": 0.49265854420493593
+          },
+          "full_w50_histgb": {
+            "n": 3201,
+            "log_loss": 0.6906447736614466,
+            "brier": 0.24875635739886356,
+            "roc_auc": 0.537022343977934,
+            "accuracy_ties_half": 0.5198375507653858,
+            "ties": 0,
+            "mean_probability": 0.4995933553590334,
+            "observed_blue_win_rate": 0.49265854420493593
+          },
+          "full_w20_logistic": {
+            "n": 3201,
+            "log_loss": 0.6904651883919142,
+            "brier": 0.24866802735101187,
+            "roc_auc": 0.5400127213546955,
+            "accuracy_ties_half": 0.5245235863792564,
+            "ties": 0,
+            "mean_probability": 0.49799173646738887,
+            "observed_blue_win_rate": 0.49265854420493593
+          }
+        },
+        "selected_gain_over_coverage": 0.0008842818548249198,
+        "selected_gain_over_neutral": 0.002502406898498677
+      }
+    ],
+    "minimum_player_history": [
+      {
+        "group": "0",
+        "n": 23931,
+        "fraction_of_selection": 0.8255769827853866,
+        "mean_cold_players": 2.796247545025281,
+        "metrics": {
+          "neutral": {
+            "n": 23931,
+            "log_loss": 0.6931471805599454,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 23931,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.4965943754962183
+          },
+          "train_prevalence": {
+            "n": 23931,
+            "log_loss": 0.69313305055329,
+            "brier": 0.24999293501025124,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5034056245037817,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.4965943754962183
+          },
+          "coverage_w50_histgb": {
+            "n": 23931,
+            "log_loss": 0.692894179493683,
+            "brier": 0.2498741402736385,
+            "roc_auc": 0.5113971596213942,
+            "accuracy_ties_half": 0.5078350256988843,
+            "ties": 0,
+            "mean_probability": 0.49919406167793384,
+            "observed_blue_win_rate": 0.4965943754962183
+          },
+          "win_rate_w20_logistic": {
+            "n": 23931,
+            "log_loss": 0.6929143741632434,
+            "brier": 0.24988363588383422,
+            "roc_auc": 0.5118464195979636,
+            "accuracy_ties_half": 0.508670761773432,
+            "ties": 0,
+            "mean_probability": 0.49801686998296535,
+            "observed_blue_win_rate": 0.4965943754962183
+          },
+          "full_w50_histgb": {
+            "n": 23931,
+            "log_loss": 0.6895069195957267,
+            "brier": 0.24818769638788885,
+            "roc_auc": 0.547511629602189,
+            "accuracy_ties_half": 0.5338264176173164,
+            "ties": 0,
+            "mean_probability": 0.4970657842924237,
+            "observed_blue_win_rate": 0.4965943754962183
+          },
+          "full_w20_logistic": {
+            "n": 23931,
+            "log_loss": 0.6894205433576477,
+            "brier": 0.24814409869865786,
+            "roc_auc": 0.5505660407485693,
+            "accuracy_ties_half": 0.5353307425515023,
+            "ties": 0,
+            "mean_probability": 0.49802645025214043,
+            "observed_blue_win_rate": 0.4965943754962183
+          }
+        },
+        "selected_gain_over_coverage": 0.0033872598979562962,
+        "selected_gain_over_neutral": 0.0036402609642186556
+      },
+      {
+        "group": "1-4",
+        "n": 3515,
+        "fraction_of_selection": 0.12126125504536517,
+        "mean_cold_players": 0.0,
+        "metrics": {
+          "neutral": {
+            "n": 3515,
+            "log_loss": 0.6931471805599454,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 3515,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.5015647226173542
+          },
+          "train_prevalence": {
+            "n": 3515,
+            "log_loss": 0.6931584286528875,
+            "brier": 0.25000562403248283,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.4984352773826458,
+            "ties": 0,
+            "mean_probability": 0.4987235275603139,
+            "observed_blue_win_rate": 0.5015647226173542
+          },
+          "coverage_w50_histgb": {
+            "n": 3515,
+            "log_loss": 0.6933479624857034,
+            "brier": 0.250098630101131,
+            "roc_auc": 0.5105600082362722,
+            "accuracy_ties_half": 0.505547652916074,
+            "ties": 0,
+            "mean_probability": 0.4939341505141105,
+            "observed_blue_win_rate": 0.5015647226173542
+          },
+          "win_rate_w20_logistic": {
+            "n": 3515,
+            "log_loss": 0.6936340574217135,
+            "brier": 0.25024337277813985,
+            "roc_auc": 0.4935124787294385,
+            "accuracy_ties_half": 0.4879089615931721,
+            "ties": 0,
+            "mean_probability": 0.49848492353264334,
+            "observed_blue_win_rate": 0.5015647226173542
+          },
+          "full_w50_histgb": {
+            "n": 3515,
+            "log_loss": 0.6913191439463087,
+            "brier": 0.24908692724840015,
+            "roc_auc": 0.5370111008373543,
+            "accuracy_ties_half": 0.5229018492176387,
+            "ties": 0,
+            "mean_probability": 0.490415475702441,
+            "observed_blue_win_rate": 0.5015647226173542
+          },
+          "full_w20_logistic": {
+            "n": 3515,
+            "log_loss": 0.6911381368913545,
+            "brier": 0.24899810697309183,
+            "roc_auc": 0.5358737571128499,
+            "accuracy_ties_half": 0.5297297297297298,
+            "ties": 0,
+            "mean_probability": 0.4990616000987388,
+            "observed_blue_win_rate": 0.5015647226173542
+          }
+        },
+        "selected_gain_over_coverage": 0.002028818539394739,
+        "selected_gain_over_neutral": 0.0018280366136367299
+      },
+      {
+        "group": "5-19",
+        "n": 1146,
+        "fraction_of_selection": 0.03953496394935661,
+        "mean_cold_players": 0.0,
+        "metrics": {
+          "neutral": {
+            "n": 1146,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 1146,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.44851657940663175
+          },
+          "train_prevalence": {
+            "n": 1146,
+            "log_loss": 0.6928875700933037,
+            "brier": 0.24987019504691282,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5514834205933682,
+            "ties": 0,
+            "mean_probability": 0.498723527560314,
+            "observed_blue_win_rate": 0.44851657940663175
+          },
+          "coverage_w50_histgb": {
+            "n": 1146,
+            "log_loss": 0.6927255265338909,
+            "brier": 0.24978826337374704,
+            "roc_auc": 0.4944281633256169,
+            "accuracy_ties_half": 0.5218150087260035,
+            "ties": 0,
+            "mean_probability": 0.4800958528403903,
+            "observed_blue_win_rate": 0.44851657940663175
+          },
+          "win_rate_w20_logistic": {
+            "n": 1146,
+            "log_loss": 0.6961883862922613,
+            "brier": 0.2515192499851634,
+            "roc_auc": 0.4642294242230212,
+            "accuracy_ties_half": 0.450261780104712,
+            "ties": 0,
+            "mean_probability": 0.5031237500812371,
+            "observed_blue_win_rate": 0.44851657940663175
+          },
+          "full_w50_histgb": {
+            "n": 1146,
+            "log_loss": 0.6873779203582842,
+            "brier": 0.2471234297734273,
+            "roc_auc": 0.5445377530414224,
+            "accuracy_ties_half": 0.5392670157068062,
+            "ties": 0,
+            "mean_probability": 0.4792908056728681,
+            "observed_blue_win_rate": 0.44851657940663175
+          },
+          "full_w20_logistic": {
+            "n": 1146,
+            "log_loss": 0.6941736607748515,
+            "brier": 0.2505122464811405,
+            "roc_auc": 0.5049269196670444,
+            "accuracy_ties_half": 0.4860383944153578,
+            "ties": 0,
+            "mean_probability": 0.5027394824211094,
+            "observed_blue_win_rate": 0.44851657940663175
+          }
+        },
+        "selected_gain_over_coverage": 0.005347606175606701,
+        "selected_gain_over_neutral": 0.0057692602016611305
+      },
+      {
+        "group": "20+",
+        "n": 395,
+        "fraction_of_selection": 0.013626798219891675,
+        "mean_cold_players": 0.0,
+        "metrics": {
+          "neutral": {
+            "n": 395,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 395,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "train_prevalence": {
+            "n": 395,
+            "log_loss": 0.6929630075309382,
+            "brier": 0.2499079136837857,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5367088607594936,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "coverage_w50_histgb": {
+            "n": 395,
+            "log_loss": 0.6969944821257077,
+            "brier": 0.25189197158515714,
+            "roc_auc": 0.47656974945870706,
+            "accuracy_ties_half": 0.5139240506329114,
+            "ties": 0,
+            "mean_probability": 0.46829903120477057,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "win_rate_w20_logistic": {
+            "n": 395,
+            "log_loss": 0.6956370005870822,
+            "brier": 0.2512419650404213,
+            "roc_auc": 0.4843025054129292,
+            "accuracy_ties_half": 0.4911392405063291,
+            "ties": 0,
+            "mean_probability": 0.5019728617577613,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "full_w50_histgb": {
+            "n": 395,
+            "log_loss": 0.6896515451457687,
+            "brier": 0.24825391934779648,
+            "roc_auc": 0.519254562326013,
+            "accuracy_ties_half": 0.529113924050633,
+            "ties": 0,
+            "mean_probability": 0.47419844891659524,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "full_w20_logistic": {
+            "n": 395,
+            "log_loss": 0.6930176225022565,
+            "brier": 0.24993074693517708,
+            "roc_auc": 0.5264202495102588,
+            "accuracy_ties_half": 0.5367088607594936,
+            "ties": 0,
+            "mean_probability": 0.5018820163569873,
+            "observed_blue_win_rate": 0.46329113924050636
+          }
+        },
+        "selected_gain_over_coverage": 0.007342936979939041,
+        "selected_gain_over_neutral": 0.0034956354141766344
+      }
+    ],
+    "well_covered": [
+      {
+        "group": "all_players_at_least_5",
+        "n": 1541,
+        "fraction_of_selection": 0.05316176216924828,
+        "mean_cold_players": 0.0,
+        "metrics": {
+          "neutral": {
+            "n": 1541,
+            "log_loss": 0.6931471805599454,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 1541,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.45230369889682026
+          },
+          "train_prevalence": {
+            "n": 1541,
+            "log_loss": 0.6929069067499328,
+            "brier": 0.2498798633542229,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5476963011031798,
+            "ties": 0,
+            "mean_probability": 0.4987235275603139,
+            "observed_blue_win_rate": 0.45230369889682026
+          },
+          "coverage_w50_histgb": {
+            "n": 1541,
+            "log_loss": 0.6938197753715079,
+            "brier": 0.2503275007154128,
+            "roc_auc": 0.4891418537129336,
+            "accuracy_ties_half": 0.5197923426346528,
+            "ties": 0,
+            "mean_probability": 0.4770720082290536,
+            "observed_blue_win_rate": 0.45230369889682026
+          },
+          "win_rate_w20_logistic": {
+            "n": 1541,
+            "log_loss": 0.6960470512153335,
+            "brier": 0.25144817435039823,
+            "roc_auc": 0.47098941298863783,
+            "accuracy_ties_half": 0.4607397793640493,
+            "ties": 0,
+            "mean_probability": 0.5028287462604889,
+            "observed_blue_win_rate": 0.45230369889682026
+          },
+          "full_w50_histgb": {
+            "n": 1541,
+            "log_loss": 0.6879607119163998,
+            "brier": 0.24741320484278212,
+            "roc_auc": 0.5376920043245597,
+            "accuracy_ties_half": 0.536664503569111,
+            "ties": 0,
+            "mean_probability": 0.477985496835277,
+            "observed_blue_win_rate": 0.45230369889682026
+          },
+          "full_w20_logistic": {
+            "n": 1541,
+            "log_loss": 0.6938773368827846,
+            "brier": 0.25036319241192856,
+            "roc_auc": 0.5108776952001469,
+            "accuracy_ties_half": 0.4990266060999351,
+            "ties": 0,
+            "mean_probability": 0.5025196906655427,
+            "observed_blue_win_rate": 0.45230369889682026
+          }
+        },
+        "selected_gain_over_coverage": 0.0058590634551080045,
+        "selected_gain_over_neutral": 0.00518646864354555
+      },
+      {
+        "group": "all_players_at_least_20",
+        "n": 395,
+        "fraction_of_selection": 0.013626798219891675,
+        "mean_cold_players": 0.0,
+        "metrics": {
+          "neutral": {
+            "n": 395,
+            "log_loss": 0.6931471805599453,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 395,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "train_prevalence": {
+            "n": 395,
+            "log_loss": 0.6929630075309382,
+            "brier": 0.2499079136837857,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5367088607594936,
+            "ties": 0,
+            "mean_probability": 0.49872352756031396,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "coverage_w50_histgb": {
+            "n": 395,
+            "log_loss": 0.6969944821257077,
+            "brier": 0.25189197158515714,
+            "roc_auc": 0.47656974945870706,
+            "accuracy_ties_half": 0.5139240506329114,
+            "ties": 0,
+            "mean_probability": 0.46829903120477057,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "win_rate_w20_logistic": {
+            "n": 395,
+            "log_loss": 0.6956370005870822,
+            "brier": 0.2512419650404213,
+            "roc_auc": 0.4843025054129292,
+            "accuracy_ties_half": 0.4911392405063291,
+            "ties": 0,
+            "mean_probability": 0.5019728617577613,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "full_w50_histgb": {
+            "n": 395,
+            "log_loss": 0.6896515451457687,
+            "brier": 0.24825391934779648,
+            "roc_auc": 0.519254562326013,
+            "accuracy_ties_half": 0.529113924050633,
+            "ties": 0,
+            "mean_probability": 0.47419844891659524,
+            "observed_blue_win_rate": 0.46329113924050636
+          },
+          "full_w20_logistic": {
+            "n": 395,
+            "log_loss": 0.6930176225022565,
+            "brier": 0.24993074693517708,
+            "roc_auc": 0.5264202495102588,
+            "accuracy_ties_half": 0.5367088607594936,
+            "ties": 0,
+            "mean_probability": 0.5018820163569873,
+            "observed_blue_win_rate": 0.46329113924050636
+          }
+        },
+        "selected_gain_over_coverage": 0.007342936979939041,
+        "selected_gain_over_neutral": 0.0034956354141766344
+      },
+      {
+        "group": "all_players_at_least_50",
+        "n": 30,
+        "fraction_of_selection": 0.0010349467002449375,
+        "mean_cold_players": 0.0,
+        "metrics": {
+          "neutral": {
+            "n": 30,
+            "log_loss": 0.693147180559945,
+            "brier": 0.25,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.5,
+            "ties": 30,
+            "mean_probability": 0.5,
+            "observed_blue_win_rate": 0.23333333333333334
+          },
+          "train_prevalence": {
+            "n": 30,
+            "log_loss": 0.6917888657739756,
+            "brier": 0.2493208440807234,
+            "roc_auc": 0.5,
+            "accuracy_ties_half": 0.7666666666666667,
+            "ties": 0,
+            "mean_probability": 0.4987235275603139,
+            "observed_blue_win_rate": 0.23333333333333334
+          },
+          "coverage_w50_histgb": {
+            "n": 30,
+            "log_loss": 0.6647557467183023,
+            "brier": 0.2358594786511534,
+            "roc_auc": 0.6490683229813665,
+            "accuracy_ties_half": 0.6,
+            "ties": 0,
+            "mean_probability": 0.4820708441597476,
+            "observed_blue_win_rate": 0.23333333333333334
+          },
+          "win_rate_w20_logistic": {
+            "n": 30,
+            "log_loss": 0.6834441370737047,
+            "brier": 0.2451592710140724,
+            "roc_auc": 0.6273291925465838,
+            "accuracy_ties_half": 0.5333333333333333,
+            "ties": 0,
+            "mean_probability": 0.496192729473114,
+            "observed_blue_win_rate": 0.23333333333333334
+          },
+          "full_w50_histgb": {
+            "n": 30,
+            "log_loss": 0.6623431773493464,
+            "brier": 0.23469861551900248,
+            "roc_auc": 0.5838509316770186,
+            "accuracy_ties_half": 0.6666666666666666,
+            "ties": 0,
+            "mean_probability": 0.47338887141929853,
+            "observed_blue_win_rate": 0.23333333333333334
+          },
+          "full_w20_logistic": {
+            "n": 30,
+            "log_loss": 0.6837231222192561,
+            "brier": 0.24530088685556392,
+            "roc_auc": 0.5962732919254659,
+            "accuracy_ties_half": 0.5,
+            "ties": 0,
+            "mean_probability": 0.4973021348317464,
+            "observed_blue_win_rate": 0.23333333333333334
+          }
+        },
+        "selected_gain_over_coverage": 0.0024125693689558414,
+        "selected_gain_over_neutral": 0.030804003210598507,
+        "warning": "Small subgroup; no robust inference."
+      }
+    ]
+  },
+  "permutation": {
+    "repeats": 5,
+    "stratification": "UTC day x cold-player count bucket (0,1-2,3-4,5-10)",
+    "models": {
+      "full_w50_histgb": [
+        {
+          "group": "all_value_features",
+          "features": [
+            "diff_w50_win_mean",
+            "diff_w50_win_beta55",
+            "diff_w50_cs_pm_mean",
+            "diff_w50_gold_pm_mean",
+            "diff_w50_xp_pm_mean",
+            "diff_w50_kill_participation_mean",
+            "diff_w50_kills_pm_mean",
+            "diff_w50_deaths_pm_mean",
+            "diff_w50_assists_pm_mean",
+            "diff_w50_damage_pm_mean",
+            "diff_w50_vision_pm_mean",
+            "diff_w50_wards_placed_pm_mean",
+            "diff_w50_wards_killed_pm_mean",
+            "diff_w50_cc_pm_mean",
+            "diff_w50_heal_pm_mean",
+            "diff_w50_shield_pm_mean",
+            "diff_w50_turrets_pm_mean",
+            "diff_w50_dragons_pm_mean",
+            "diff_w50_barons_pm_mean",
+            "diff_w50_role_TOP_mean",
+            "diff_w50_role_JUNGLE_mean",
+            "diff_w50_role_MIDDLE_mean",
+            "diff_w50_role_BOTTOM_mean",
+            "diff_w50_role_UTILITY_mean"
+          ],
+          "mean_log_loss_increase": 0.005787814889109688,
+          "repeat_sd": 0.00031350759030153663,
+          "repeat_values": [
+            0.005762497318701154,
+            0.006291391159283233,
+            0.005739971432390245,
+            0.005720931844747201,
+            0.005424282690426607
+          ]
+        },
+        {
+          "group": "resource_acquisition",
+          "features": [
+            "diff_w50_cs_pm_mean",
+            "diff_w50_gold_pm_mean",
+            "diff_w50_xp_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.0028371632976420535,
+          "repeat_sd": 0.00038115521265236516,
+          "repeat_values": [
+            0.0026122554526738506,
+            0.0033045061554973776,
+            0.002814085837285263,
+            0.003106649961461483,
+            0.002348319081292294
+          ]
+        },
+        {
+          "group": "combat_participation",
+          "features": [
+            "diff_w50_kill_participation_mean",
+            "diff_w50_kills_pm_mean",
+            "diff_w50_deaths_pm_mean",
+            "diff_w50_assists_pm_mean",
+            "diff_w50_damage_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.002390485775740814,
+          "repeat_sd": 8.53349892383537e-05,
+          "repeat_values": [
+            0.0024251161482766737,
+            0.0025254095761675366,
+            0.0023337672462911963,
+            0.0023256532607855984,
+            0.002342482647183064
+          ]
+        },
+        {
+          "group": "vision",
+          "features": [
+            "diff_w50_vision_pm_mean",
+            "diff_w50_wards_placed_pm_mean",
+            "diff_w50_wards_killed_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.0013638573729765513,
+          "repeat_sd": 0.00016555379980824058,
+          "repeat_values": [
+            0.001410714248388123,
+            0.0012754075883284477,
+            0.0016048787160700684,
+            0.001160133124310181,
+            0.0013681531877859365
+          ]
+        },
+        {
+          "group": "utility",
+          "features": [
+            "diff_w50_cc_pm_mean",
+            "diff_w50_heal_pm_mean",
+            "diff_w50_shield_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.00044236991755302045,
+          "repeat_sd": 0.0001378520895912789,
+          "repeat_values": [
+            0.00045300042556495335,
+            0.0002705029801526315,
+            0.0005675266743576657,
+            0.0003378404726485096,
+            0.0005829790350413422
+          ]
+        },
+        {
+          "group": "historical_win_rate",
+          "features": [
+            "diff_w50_win_mean",
+            "diff_w50_win_beta55"
+          ],
+          "mean_log_loss_increase": 0.00028711539432872967,
+          "repeat_sd": 8.852327228216888e-05,
+          "repeat_values": [
+            0.00030109507080289255,
+            0.0003806804243807749,
+            0.00020488323214440385,
+            0.00036196095582763377,
+            0.00018695728848794335
+          ]
+        },
+        {
+          "group": "coverage_features",
+          "features": [
+            "diff_prior_observed_games",
+            "diff_w50_games",
+            "diff_known_w50_win_mean",
+            "diff_w50_win_n",
+            "diff_known_w50_cs_pm_mean",
+            "diff_w50_cs_pm_n",
+            "diff_known_w50_kill_participation_mean",
+            "diff_w50_kill_participation_n",
+            "diff_known_w50_kills_pm_mean",
+            "diff_w50_kills_pm_n",
+            "diff_known_w50_deaths_pm_mean",
+            "diff_w50_deaths_pm_n",
+            "diff_known_w50_assists_pm_mean",
+            "diff_w50_assists_pm_n",
+            "diff_known_w50_gold_pm_mean",
+            "diff_w50_gold_pm_n",
+            "diff_known_w50_xp_pm_mean",
+            "diff_w50_xp_pm_n",
+            "diff_known_w50_damage_pm_mean",
+            "diff_w50_damage_pm_n",
+            "diff_known_w50_vision_pm_mean",
+            "diff_w50_vision_pm_n",
+            "diff_known_w50_wards_placed_pm_mean",
+            "diff_w50_wards_placed_pm_n",
+            "diff_known_w50_wards_killed_pm_mean",
+            "diff_w50_wards_killed_pm_n",
+            "diff_known_w50_cc_pm_mean",
+            "diff_w50_cc_pm_n",
+            "diff_known_w50_heal_pm_mean",
+            "diff_w50_heal_pm_n",
+            "diff_known_w50_shield_pm_mean",
+            "diff_w50_shield_pm_n",
+            "diff_known_w50_turrets_pm_mean",
+            "diff_w50_turrets_pm_n",
+            "diff_known_w50_dragons_pm_mean",
+            "diff_w50_dragons_pm_n",
+            "diff_known_w50_barons_pm_mean",
+            "diff_w50_barons_pm_n",
+            "diff_known_w50_role_TOP_mean",
+            "diff_w50_role_TOP_n",
+            "diff_known_w50_role_JUNGLE_mean",
+            "diff_w50_role_JUNGLE_n",
+            "diff_known_w50_role_MIDDLE_mean",
+            "diff_w50_role_MIDDLE_n",
+            "diff_known_w50_role_BOTTOM_mean",
+            "diff_w50_role_BOTTOM_n",
+            "diff_known_w50_role_UTILITY_mean",
+            "diff_w50_role_UTILITY_n"
+          ],
+          "mean_log_loss_increase": 0.0002570110016715477,
+          "repeat_sd": 7.776890410224032e-05,
+          "repeat_values": [
+            0.0001815338187211024,
+            0.00018772475012784895,
+            0.000289286880346018,
+            0.0003694960568187966,
+            0.00025701350234397236
+          ]
+        },
+        {
+          "group": "role_history",
+          "features": [
+            "diff_w50_role_TOP_mean",
+            "diff_w50_role_JUNGLE_mean",
+            "diff_w50_role_MIDDLE_mean",
+            "diff_w50_role_BOTTOM_mean",
+            "diff_w50_role_UTILITY_mean"
+          ],
+          "mean_log_loss_increase": 0.00010864618118409109,
+          "repeat_sd": 8.0754012925402e-05,
+          "repeat_values": [
+            0.00016269786767397765,
+            1.5649707364229215e-05,
+            0.00015933365145537337,
+            2.5713991953169035e-05,
+            0.00017983568747370615
+          ]
+        },
+        {
+          "group": "objectives",
+          "features": [
+            "diff_w50_turrets_pm_mean",
+            "diff_w50_dragons_pm_mean",
+            "diff_w50_barons_pm_mean"
+          ],
+          "mean_log_loss_increase": 3.629159406173255e-05,
+          "repeat_sd": 3.637174887711331e-05,
+          "repeat_values": [
+            6.122425779853113e-05,
+            -1.1390888659645881e-05,
+            8.105222515852883e-05,
+            3.396396320809458e-05,
+            1.660841280315406e-05
+          ]
+        }
+      ],
+      "full_w20_logistic": [
+        {
+          "group": "all_value_features",
+          "features": [
+            "diff_w20_win_mean",
+            "diff_w20_win_beta55",
+            "diff_w20_cs_pm_mean",
+            "diff_w20_gold_pm_mean",
+            "diff_w20_xp_pm_mean",
+            "diff_w20_kill_participation_mean",
+            "diff_w20_kills_pm_mean",
+            "diff_w20_deaths_pm_mean",
+            "diff_w20_assists_pm_mean",
+            "diff_w20_damage_pm_mean",
+            "diff_w20_vision_pm_mean",
+            "diff_w20_wards_placed_pm_mean",
+            "diff_w20_wards_killed_pm_mean",
+            "diff_w20_cc_pm_mean",
+            "diff_w20_heal_pm_mean",
+            "diff_w20_shield_pm_mean",
+            "diff_w20_turrets_pm_mean",
+            "diff_w20_dragons_pm_mean",
+            "diff_w20_barons_pm_mean",
+            "diff_w20_role_TOP_mean",
+            "diff_w20_role_JUNGLE_mean",
+            "diff_w20_role_MIDDLE_mean",
+            "diff_w20_role_BOTTOM_mean",
+            "diff_w20_role_UTILITY_mean"
+          ],
+          "mean_log_loss_increase": 0.004855559365083017,
+          "repeat_sd": 0.0003018569469193721,
+          "repeat_values": [
+            0.005012170155757167,
+            0.004960227288986596,
+            0.005054665839140271,
+            0.004928160019200267,
+            0.004322573522330786
+          ]
+        },
+        {
+          "group": "resource_acquisition",
+          "features": [
+            "diff_w20_cs_pm_mean",
+            "diff_w20_gold_pm_mean",
+            "diff_w20_xp_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.004123231011536244,
+          "repeat_sd": 0.000447339062797111,
+          "repeat_values": [
+            0.004084343561204684,
+            0.004307616617901355,
+            0.004234303938611017,
+            0.0045948150838633905,
+            0.003395075856100771
+          ]
+        },
+        {
+          "group": "combat_participation",
+          "features": [
+            "diff_w20_kill_participation_mean",
+            "diff_w20_kills_pm_mean",
+            "diff_w20_deaths_pm_mean",
+            "diff_w20_assists_pm_mean",
+            "diff_w20_damage_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.002967636595459733,
+          "repeat_sd": 0.00013801145358317867,
+          "repeat_values": [
+            0.002930608756665176,
+            0.0031603200827654554,
+            0.0030490510479734834,
+            0.002887580296722647,
+            0.002810622793171902
+          ]
+        },
+        {
+          "group": "vision",
+          "features": [
+            "diff_w20_vision_pm_mean",
+            "diff_w20_wards_placed_pm_mean",
+            "diff_w20_wards_killed_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.0009599394165215713,
+          "repeat_sd": 0.000137935586390291,
+          "repeat_values": [
+            0.0009766281942167332,
+            0.0009559508521742588,
+            0.0010103127872786999,
+            0.0007396119135780754,
+            0.0011171933353600894
+          ]
+        },
+        {
+          "group": "role_history",
+          "features": [
+            "diff_w20_role_TOP_mean",
+            "diff_w20_role_JUNGLE_mean",
+            "diff_w20_role_MIDDLE_mean",
+            "diff_w20_role_BOTTOM_mean",
+            "diff_w20_role_UTILITY_mean"
+          ],
+          "mean_log_loss_increase": 0.000516540552189193,
+          "repeat_sd": 0.0001496025616743299,
+          "repeat_values": [
+            0.0005788393399791536,
+            0.00048613898740212935,
+            0.0004940832148514485,
+            0.00030667502201009444,
+            0.0007169661967031393
+          ]
+        },
+        {
+          "group": "utility",
+          "features": [
+            "diff_w20_cc_pm_mean",
+            "diff_w20_heal_pm_mean",
+            "diff_w20_shield_pm_mean"
+          ],
+          "mean_log_loss_increase": 0.0003214121604008913,
+          "repeat_sd": 7.000825310532543e-05,
+          "repeat_values": [
+            0.0003481181481255202,
+            0.0002483847504946013,
+            0.0003332518146156316,
+            0.00025857890355074353,
+            0.0004187271852179597
+          ]
+        },
+        {
+          "group": "coverage_features",
+          "features": [
+            "diff_prior_observed_games",
+            "diff_w20_games",
+            "diff_known_w20_win_mean",
+            "diff_w20_win_n",
+            "diff_known_w20_cs_pm_mean",
+            "diff_w20_cs_pm_n",
+            "diff_known_w20_kill_participation_mean",
+            "diff_w20_kill_participation_n",
+            "diff_known_w20_kills_pm_mean",
+            "diff_w20_kills_pm_n",
+            "diff_known_w20_deaths_pm_mean",
+            "diff_w20_deaths_pm_n",
+            "diff_known_w20_assists_pm_mean",
+            "diff_w20_assists_pm_n",
+            "diff_known_w20_gold_pm_mean",
+            "diff_w20_gold_pm_n",
+            "diff_known_w20_xp_pm_mean",
+            "diff_w20_xp_pm_n",
+            "diff_known_w20_damage_pm_mean",
+            "diff_w20_damage_pm_n",
+            "diff_known_w20_vision_pm_mean",
+            "diff_w20_vision_pm_n",
+            "diff_known_w20_wards_placed_pm_mean",
+            "diff_w20_wards_placed_pm_n",
+            "diff_known_w20_wards_killed_pm_mean",
+            "diff_w20_wards_killed_pm_n",
+            "diff_known_w20_cc_pm_mean",
+            "diff_w20_cc_pm_n",
+            "diff_known_w20_heal_pm_mean",
+            "diff_w20_heal_pm_n",
+            "diff_known_w20_shield_pm_mean",
+            "diff_w20_shield_pm_n",
+            "diff_known_w20_turrets_pm_mean",
+            "diff_w20_turrets_pm_n",
+            "diff_known_w20_dragons_pm_mean",
+            "diff_w20_dragons_pm_n",
+            "diff_known_w20_barons_pm_mean",
+            "diff_w20_barons_pm_n",
+            "diff_known_w20_role_TOP_mean",
+            "diff_w20_role_TOP_n",
+            "diff_known_w20_role_JUNGLE_mean",
+            "diff_w20_role_JUNGLE_n",
+            "diff_known_w20_role_MIDDLE_mean",
+            "diff_w20_role_MIDDLE_n",
+            "diff_known_w20_role_BOTTOM_mean",
+            "diff_w20_role_BOTTOM_n",
+            "diff_known_w20_role_UTILITY_mean",
+            "diff_w20_role_UTILITY_n"
+          ],
+          "mean_log_loss_increase": 0.00020133598060665392,
+          "repeat_sd": 8.390856968622817e-05,
+          "repeat_values": [
+            5.6560387597048845e-05,
+            0.0002580259222100256,
+            0.00022136634137204236,
+            0.0002605816136777017,
+            0.00021014563817645104
+          ]
+        },
+        {
+          "group": "historical_win_rate",
+          "features": [
+            "diff_w20_win_mean",
+            "diff_w20_win_beta55"
+          ],
+          "mean_log_loss_increase": 0.00019852120882366542,
+          "repeat_sd": 0.00011461364929722517,
+          "repeat_values": [
+            0.00031075392837154325,
+            9.068730955630322e-05,
+            0.00013066578022025155,
+            0.00033442026581842477,
+            0.0001260787601518043
+          ]
+        },
+        {
+          "group": "objectives",
+          "features": [
+            "diff_w20_turrets_pm_mean",
+            "diff_w20_dragons_pm_mean",
+            "diff_w20_barons_pm_mean"
+          ],
+          "mean_log_loss_increase": -9.557411330596288e-06,
+          "repeat_sd": 3.778399131856198e-05,
+          "repeat_values": [
+            -7.58568916348068e-07,
+            -4.160068146474849e-05,
+            2.4207561000078037e-05,
+            2.6479501045173492e-05,
+            -5.611486831713641e-05
+          ]
+        }
+      ]
+    }
+  },
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "models_fitted": 0,
+  "calibration_metrics_computed": false,
+  "test_metrics_computed": false,
+  "limitations": [
+    "All estimates are exploratory selection-only. Cold means no observed history, not new player.",
+    "Player coverage uses ten profile rows per match; no player identifiers loaded and no causal/team-specific inference.",
+    "Grouped permutation perturbs correlated features and may create implausible combinations with unpermuted features or missingness; not a causal or additive importance decomposition.",
+    "Repeat SD reflects permutation variability, not population uncertainty. No Net Impact ablation, individual skill validation or final evaluation."
+  ]
+}

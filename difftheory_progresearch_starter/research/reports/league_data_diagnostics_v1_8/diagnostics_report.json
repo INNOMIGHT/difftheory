@@ -1,0 +1,536 @@
+{
+  "experiment": "V1_8A_SELECTION_DIAGNOSTICS_NOT_FINAL_EVALUATION",
+  "source_model_report_sha256": "66ba510de945791bf6259cb66ef834b1cf87d70d722070de2735e231d19d1800",
+  "selection_matches": 28987,
+  "selected_model": "full_w50_histgb",
+  "comparisons": {
+    "full_w50_histgb_vs_neutral": {
+      "mean_log_loss_improvement": 0.0035027074899557664,
+      "fraction_lower_individual_loss": 0.5326525683927278,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 93,
+          "min_matches_per_block": 3,
+          "max_matches_per_block": 576,
+          "mean_improvement": 0.0035027074899557664,
+          "percentile_95": [
+            0.002517335180094668,
+            0.004469848254534251
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 32,
+          "min_matches_per_block": 43,
+          "max_matches_per_block": 1693,
+          "mean_improvement": 0.0035027074899557664,
+          "percentile_95": [
+            0.0025402502395630022,
+            0.004457118555902745
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 17,
+          "min_matches_per_block": 96,
+          "max_matches_per_block": 3182,
+          "mean_improvement": 0.0035027074899557664,
+          "percentile_95": [
+            0.0029357601215782595,
+            0.004122026674646433
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-03-30",
+          "n": 2845,
+          "mean_improvement": 0.003831453439831878
+        },
+        {
+          "date": "2024-03-31",
+          "n": 7635,
+          "mean_improvement": 0.003137558076591501
+        },
+        {
+          "date": "2024-04-01",
+          "n": 8081,
+          "mean_improvement": 0.0038431372088137197
+        },
+        {
+          "date": "2024-04-02",
+          "n": 7548,
+          "mean_improvement": 0.0038867567845952715
+        },
+        {
+          "date": "2024-04-03",
+          "n": 2878,
+          "mean_improvement": 0.0021833249012165445
+        }
+      ]
+    },
+    "full_w50_histgb_vs_train_prevalence": {
+      "mean_log_loss_improvement": 0.0034796326604183267,
+      "fraction_lower_individual_loss": 0.5334115293062407,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 93,
+          "min_matches_per_block": 3,
+          "max_matches_per_block": 576,
+          "mean_improvement": 0.0034796326604183267,
+          "percentile_95": [
+            0.0024992679858692585,
+            0.004442333351144073
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 32,
+          "min_matches_per_block": 43,
+          "max_matches_per_block": 1693,
+          "mean_improvement": 0.0034796326604183267,
+          "percentile_95": [
+            0.0025274963004369563,
+            0.004434639168127804
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 17,
+          "min_matches_per_block": 96,
+          "max_matches_per_block": 3182,
+          "mean_improvement": 0.0034796326604183267,
+          "percentile_95": [
+            0.0029166331899269675,
+            0.004089289493592678
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-03-30",
+          "n": 2845,
+          "mean_improvement": 0.003788947549305544
+        },
+        {
+          "date": "2024-03-31",
+          "n": 7635,
+          "mean_improvement": 0.0031237637440204185
+        },
+        {
+          "date": "2024-04-01",
+          "n": 8081,
+          "mean_improvement": 0.003840393501082429
+        },
+        {
+          "date": "2024-04-02",
+          "n": 7548,
+          "mean_improvement": 0.0038805451546586015
+        },
+        {
+          "date": "2024-04-03",
+          "n": 2878,
+          "mean_improvement": 0.0020535251058254444
+        }
+      ]
+    },
+    "full_w50_histgb_vs_coverage_w50_histgb": {
+      "mean_log_loss_improvement": 0.003353939026745819,
+      "fraction_lower_individual_loss": 0.5272708455514541,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 93,
+          "min_matches_per_block": 3,
+          "max_matches_per_block": 576,
+          "mean_improvement": 0.003353939026745819,
+          "percentile_95": [
+            0.002385008790206928,
+            0.0042961182586788715
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 32,
+          "min_matches_per_block": 43,
+          "max_matches_per_block": 1693,
+          "mean_improvement": 0.003353939026745819,
+          "percentile_95": [
+            0.0023827118256519583,
+            0.004340695858728251
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 17,
+          "min_matches_per_block": 96,
+          "max_matches_per_block": 3182,
+          "mean_improvement": 0.003353939026745819,
+          "percentile_95": [
+            0.002702196867417819,
+            0.003971187049473099
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-03-30",
+          "n": 2845,
+          "mean_improvement": 0.003809560891572065
+        },
+        {
+          "date": "2024-03-31",
+          "n": 7635,
+          "mean_improvement": 0.0035820591128261636
+        },
+        {
+          "date": "2024-04-01",
+          "n": 8081,
+          "mean_improvement": 0.002988978918682484
+        },
+        {
+          "date": "2024-04-02",
+          "n": 7548,
+          "mean_improvement": 0.003641220710533813
+        },
+        {
+          "date": "2024-04-03",
+          "n": 2878,
+          "mean_improvement": 0.0025696789229841554
+        }
+      ]
+    },
+    "full_w50_histgb_vs_win_rate_w20_logistic": {
+      "mean_log_loss_improvement": 0.0035237094208073034,
+      "fraction_lower_individual_loss": 0.5308586607789699,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 93,
+          "min_matches_per_block": 3,
+          "max_matches_per_block": 576,
+          "mean_improvement": 0.0035237094208073034,
+          "percentile_95": [
+            0.0025753427198439475,
+            0.00450511037222069
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 32,
+          "min_matches_per_block": 43,
+          "max_matches_per_block": 1693,
+          "mean_improvement": 0.0035237094208073034,
+          "percentile_95": [
+            0.002587838218918278,
+            0.00451091286160669
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 17,
+          "min_matches_per_block": 96,
+          "max_matches_per_block": 3182,
+          "mean_improvement": 0.0035237094208073034,
+          "percentile_95": [
+            0.003030695028143187,
+            0.00411186939880992
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-03-30",
+          "n": 2845,
+          "mean_improvement": 0.0036261630943803407
+        },
+        {
+          "date": "2024-03-31",
+          "n": 7635,
+          "mean_improvement": 0.003772095450864645
+        },
+        {
+          "date": "2024-04-01",
+          "n": 8081,
+          "mean_improvement": 0.0034745788382215836
+        },
+        {
+          "date": "2024-04-02",
+          "n": 7548,
+          "mean_improvement": 0.0035432674136339063
+        },
+        {
+          "date": "2024-04-03",
+          "n": 2878,
+          "mean_improvement": 0.0028501487770327713
+        }
+      ]
+    },
+    "full_w50_histgb_vs_full_w20_logistic": {
+      "mean_log_loss_improvement": 0.00022127883263396798,
+      "fraction_lower_individual_loss": 0.5118501397178046,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 93,
+          "min_matches_per_block": 3,
+          "max_matches_per_block": 576,
+          "mean_improvement": 0.00022127883263396798,
+          "percentile_95": [
+            -0.00033454333013611633,
+            0.0007950076375108926
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 32,
+          "min_matches_per_block": 43,
+          "max_matches_per_block": 1693,
+          "mean_improvement": 0.00022127883263396798,
+          "percentile_95": [
+            -0.00031813659478202567,
+            0.0007657097683419133
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 17,
+          "min_matches_per_block": 96,
+          "max_matches_per_block": 3182,
+          "mean_improvement": 0.00022127883263396798,
+          "percentile_95": [
+            -0.00029034503533940313,
+            0.0007540454070947649
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-03-30",
+          "n": 2845,
+          "mean_improvement": 0.0006336828394016138
+        },
+        {
+          "date": "2024-03-31",
+          "n": 7635,
+          "mean_improvement": 0.0010851661724887653
+        },
+        {
+          "date": "2024-04-01",
+          "n": 8081,
+          "mean_improvement": -0.0004238078980989567
+        },
+        {
+          "date": "2024-04-02",
+          "n": 7548,
+          "mean_improvement": 6.469731955285871e-05
+        },
+        {
+          "date": "2024-04-03",
+          "n": 2878,
+          "mean_improvement": -0.00025622155209721685
+        }
+      ]
+    }
+  },
+  "selection_reliability_bins": {
+    "full_w50_histgb": [
+      {
+        "lower": 0.3,
+        "upper": 0.35,
+        "n": 1,
+        "mean_prediction": 0.33696446604781216,
+        "observed_win_rate": 0.0
+      },
+      {
+        "lower": 0.35,
+        "upper": 0.4,
+        "n": 192,
+        "mean_prediction": 0.38856748920620404,
+        "observed_win_rate": 0.3333333333333333
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.45,
+        "n": 3122,
+        "mean_prediction": 0.4337450110793046,
+        "observed_win_rate": 0.43081358103779627
+      },
+      {
+        "lower": 0.45,
+        "upper": 0.5,
+        "n": 12287,
+        "mean_prediction": 0.4779375988799235,
+        "observed_win_rate": 0.4756246439326117
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.55,
+        "n": 11536,
+        "mean_prediction": 0.5211988806083033,
+        "observed_win_rate": 0.5213245492371706
+      },
+      {
+        "lower": 0.55,
+        "upper": 0.6,
+        "n": 1821,
+        "mean_prediction": 0.5626276953757132,
+        "observed_win_rate": 0.5793520043931906
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.65,
+        "n": 28,
+        "mean_prediction": 0.6092459722080215,
+        "observed_win_rate": 0.7857142857142857
+      }
+    ],
+    "full_w20_logistic": [
+      {
+        "lower": 0.3,
+        "upper": 0.35,
+        "n": 2,
+        "mean_prediction": 0.3207663297653198,
+        "observed_win_rate": 0.0
+      },
+      {
+        "lower": 0.35,
+        "upper": 0.4,
+        "n": 62,
+        "mean_prediction": 0.3853465424429986,
+        "observed_win_rate": 0.2903225806451613
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.45,
+        "n": 1472,
+        "mean_prediction": 0.43609300365104625,
+        "observed_win_rate": 0.4110054347826087
+      },
+      {
+        "lower": 0.45,
+        "upper": 0.5,
+        "n": 13636,
+        "mean_prediction": 0.48062966406415303,
+        "observed_win_rate": 0.47037254326782046
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.55,
+        "n": 12572,
+        "mean_prediction": 0.5190225273057832,
+        "observed_win_rate": 0.5231466751511294
+      },
+      {
+        "lower": 0.55,
+        "upper": 0.6,
+        "n": 1206,
+        "mean_prediction": 0.5627355033386604,
+        "observed_win_rate": 0.5845771144278606
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.65,
+        "n": 36,
+        "mean_prediction": 0.6109595431221856,
+        "observed_win_rate": 0.6666666666666666
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.75,
+        "n": 1,
+        "mean_prediction": 0.722555935382843,
+        "observed_win_rate": 1.0
+      }
+    ],
+    "coverage_w50_histgb": [
+      {
+        "lower": 0.35,
+        "upper": 0.4,
+        "n": 168,
+        "mean_prediction": 0.38787542302547284,
+        "observed_win_rate": 0.44047619047619047
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.45,
+        "n": 925,
+        "mean_prediction": 0.4361791079703783,
+        "observed_win_rate": 0.44756756756756755
+      },
+      {
+        "lower": 0.45,
+        "upper": 0.5,
+        "n": 15570,
+        "mean_prediction": 0.4882541954990239,
+        "observed_win_rate": 0.4913294797687861
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.55,
+        "n": 12174,
+        "mean_prediction": 0.5144440327533382,
+        "observed_win_rate": 0.50279283719402
+      },
+      {
+        "lower": 0.55,
+        "upper": 0.6,
+        "n": 150,
+        "mean_prediction": 0.5598091276859011,
+        "observed_win_rate": 0.5666666666666667
+      }
+    ],
+    "neutral": [
+      {
+        "lower": 0.5,
+        "upper": 0.55,
+        "n": 28987,
+        "mean_prediction": 0.5,
+        "observed_win_rate": 0.49484251561044607
+      }
+    ]
+  },
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "models_fitted": 0,
+  "calibration_metrics_computed": false,
+  "test_metrics_computed": false,
+  "limitations": [
+    "All estimates reuse model-selection data; not confirmatory.",
+    "Time-block resampling cannot eliminate dependence from recurring players or retrospective sampling; intervals are sensitivity diagnostics, not valid post-selection confidence intervals.",
+    "No cold-start stratification without player-level coverage metadata; team coverage differences do not identify absolute coverage.",
+    "No individual skill, causal influence, or Net Impact ablation assessed."
+  ]
+}

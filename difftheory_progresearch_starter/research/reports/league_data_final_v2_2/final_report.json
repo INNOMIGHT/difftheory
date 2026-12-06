@@ -1,0 +1,2730 @@
+{
+  "experiment": "V2_2_FROZEN_HELD_OUT_EVALUATION_NOT_CAUSAL_FAIRNESS",
+  "source_calibration_report_sha256": "1d56cf5931c6df84133610e7a03b6aef1d7a7cf7c15353a79adeb70cd7379e55",
+  "source_hashes": {
+    "model_report": "66ba510de945791bf6259cb66ef834b1cf87d70d722070de2735e231d19d1800",
+    "skill_report": "2b2063894a577c2e92199c2b19f218210caede9a3a882596dd5be801ff0c313e",
+    "team_report": "e937e5e5f17a3e96747910b1ebc524a89d02fcc2bf1a04bdaf5a770da02f561a",
+    "feature_report": "cb6afffaf1ed86f888778722cb4b14cf94e58c0c0d5f228d7ea5431d91a32aec",
+    "canonical_report": "f0fc52789a1aa0f8b648fbd00c279b1c999ffc6922a0b71ba715a9fd2e73c343"
+  },
+  "final_test_protocol": {
+    "primary_model": "coverage_role_performance",
+    "nonlinear_comparator": "full_w50_histgb",
+    "primary_endpoint": "test log loss",
+    "fixed_comparisons": [
+      "raw additive vs neutral",
+      "raw additive vs coverage_role",
+      "raw additive vs raw HistGB",
+      "calibrated additive vs calibrated HistGB",
+      "each calibrated vs its raw counterpart"
+    ],
+    "secondary_endpoints": [
+      "Brier",
+      "ROC AUC",
+      "half-credit tie accuracy",
+      "fixed 0.05 reliability bins",
+      "fixed cold-start buckets",
+      "fixed v2.0 imbalance bins and context cells",
+      "same-sample realized criteria and pooled/within-player associations as v2.0"
+    ],
+    "uncertainty": "paired 1/3/6-hour block bootstrap sensitivity, not independence-valid confidence intervals; no tuning on test",
+    "history_policy": "rolling earlier completed observations, including earlier held-out games; no base-model refit; do not use future results",
+    "calibration_policy": "fit both fixed monotone logit-sigmoid maps on calibration; report both raw and calibrated regardless of calibration fit metrics",
+    "scope": "not a causal or fairness validation; Net Impact separate pilot"
+  },
+  "test_matches": 44208,
+  "selection_replay_verified": true,
+  "calibration_replay_verified": true,
+  "elo_selection_replay_verified": true,
+  "models": {
+    "coverage_role_performance": {
+      "n": 44208,
+      "log_loss": 0.6888678121416094,
+      "brier": 0.2478692300524887,
+      "roc_auc": 0.5521492587987162,
+      "accuracy_ties_half": 0.5374592833876222,
+      "ties": 0,
+      "mean_probability": 0.4979236557336433,
+      "observed_blue_win_rate": 0.500294064422729
+    },
+    "coverage_role": {
+      "n": 44208,
+      "log_loss": 0.6931470577226744,
+      "brier": 0.24999993926036665,
+      "roc_auc": 0.5057265697234661,
+      "accuracy_ties_half": 0.5021036916395223,
+      "ties": 0,
+      "mean_probability": 0.49879566493524696,
+      "observed_blue_win_rate": 0.500294064422729
+    },
+    "full_w50_histgb": {
+      "n": 44208,
+      "log_loss": 0.6896974625031062,
+      "brier": 0.24827907243034758,
+      "roc_auc": 0.5489972897274042,
+      "accuracy_ties_half": 0.5345638798407528,
+      "ties": 0,
+      "mean_probability": 0.49161664228696905,
+      "observed_blue_win_rate": 0.500294064422729
+    },
+    "coverage_w50_histgb": {
+      "n": 44208,
+      "log_loss": 0.6951378412785596,
+      "brier": 0.25098558932584797,
+      "roc_auc": 0.5062260645449035,
+      "accuracy_ties_half": 0.5036192544335867,
+      "ties": 0,
+      "mean_probability": 0.4907776907733479,
+      "observed_blue_win_rate": 0.500294064422729
+    },
+    "neutral": {
+      "n": 44208,
+      "log_loss": 0.6931471805599454,
+      "brier": 0.25,
+      "roc_auc": 0.5,
+      "accuracy_ties_half": 0.5,
+      "ties": 44208,
+      "mean_probability": 0.5,
+      "observed_blue_win_rate": 0.500294064422729
+    },
+    "train_prevalence": {
+      "n": 44208,
+      "log_loss": 0.6931519407981297,
+      "brier": 0.2500023801121514,
+      "roc_auc": 0.5,
+      "accuracy_ties_half": 0.4997059355772711,
+      "ties": 0,
+      "mean_probability": 0.498723527560314,
+      "observed_blue_win_rate": 0.500294064422729
+    },
+    "coverage_role_performance_calibrated": {
+      "n": 44208,
+      "log_loss": 0.6888364837650346,
+      "brier": 0.24785385366191925,
+      "roc_auc": 0.5521492587987162,
+      "accuracy_ties_half": 0.5374819037278321,
+      "ties": 0,
+      "mean_probability": 0.49986730946429336,
+      "observed_blue_win_rate": 0.500294064422729
+    },
+    "full_w50_histgb_calibrated": {
+      "n": 44208,
+      "log_loss": 0.689625816730298,
+      "brier": 0.248242003760288,
+      "roc_auc": 0.5489972897274042,
+      "accuracy_ties_half": 0.5353555917480999,
+      "ties": 0,
+      "mean_probability": 0.4970330491254086,
+      "observed_blue_win_rate": 0.500294064422729
+    }
+  },
+  "paired_comparisons": {
+    "coverage_role_performance_vs_neutral": {
+      "mean_log_loss_improvement": 0.0042793684183359375,
+      "fraction_lower_individual_loss": 0.5374592833876222,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 132,
+          "min_matches_per_block": 16,
+          "max_matches_per_block": 598,
+          "mean_improvement": 0.0042793684183359375,
+          "percentile_95": [
+            0.0033596208570900355,
+            0.005177405465122854
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 44,
+          "min_matches_per_block": 168,
+          "max_matches_per_block": 1701,
+          "mean_improvement": 0.0042793684183359375,
+          "percentile_95": [
+            0.0034154945679509296,
+            0.005182609175453169
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 22,
+          "min_matches_per_block": 605,
+          "max_matches_per_block": 3172,
+          "mean_improvement": 0.0042793684183359375,
+          "percentile_95": [
+            0.0032768494958899798,
+            0.0053028846531132665
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-04-05",
+          "n": 5314,
+          "mean_improvement": 0.003591059784378514
+        },
+        {
+          "date": "2024-04-06",
+          "n": 8220,
+          "mean_improvement": 0.006542972809598545
+        },
+        {
+          "date": "2024-04-07",
+          "n": 8604,
+          "mean_improvement": 0.002744927740386861
+        },
+        {
+          "date": "2024-04-08",
+          "n": 7855,
+          "mean_improvement": 0.0043897042665622735
+        },
+        {
+          "date": "2024-04-09",
+          "n": 7634,
+          "mean_improvement": 0.004170697115046937
+        },
+        {
+          "date": "2024-04-10",
+          "n": 6581,
+          "mean_improvement": 0.004008297185884231
+        }
+      ]
+    },
+    "coverage_role_performance_vs_coverage_role": {
+      "mean_log_loss_improvement": 0.004279245581065091,
+      "fraction_lower_individual_loss": 0.5366449511400652,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 132,
+          "min_matches_per_block": 16,
+          "max_matches_per_block": 598,
+          "mean_improvement": 0.004279245581065091,
+          "percentile_95": [
+            0.0034121912672477168,
+            0.005129602954914199
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 44,
+          "min_matches_per_block": 168,
+          "max_matches_per_block": 1701,
+          "mean_improvement": 0.004279245581065091,
+          "percentile_95": [
+            0.003427090951689059,
+            0.005157447884054119
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 22,
+          "min_matches_per_block": 605,
+          "max_matches_per_block": 3172,
+          "mean_improvement": 0.004279245581065091,
+          "percentile_95": [
+            0.003308797669103939,
+            0.005292925819170726
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-04-05",
+          "n": 5314,
+          "mean_improvement": 0.0037428102842744534
+        },
+        {
+          "date": "2024-04-06",
+          "n": 8220,
+          "mean_improvement": 0.006456108653429415
+        },
+        {
+          "date": "2024-04-07",
+          "n": 8604,
+          "mean_improvement": 0.00279996035434391
+        },
+        {
+          "date": "2024-04-08",
+          "n": 7855,
+          "mean_improvement": 0.003948124340116707
+        },
+        {
+          "date": "2024-04-09",
+          "n": 7634,
+          "mean_improvement": 0.004405828509301482
+        },
+        {
+          "date": "2024-04-10",
+          "n": 6581,
+          "mean_improvement": 0.004175795661070061
+        }
+      ]
+    },
+    "coverage_role_performance_vs_full_w50_histgb": {
+      "mean_log_loss_improvement": 0.0008296503614967434,
+      "fraction_lower_individual_loss": 0.5109030039811798,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 132,
+          "min_matches_per_block": 16,
+          "max_matches_per_block": 598,
+          "mean_improvement": 0.0008296503614967434,
+          "percentile_95": [
+            0.0001579582738047829,
+            0.001499238477432075
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 44,
+          "min_matches_per_block": 168,
+          "max_matches_per_block": 1701,
+          "mean_improvement": 0.0008296503614967434,
+          "percentile_95": [
+            0.00018844189208332685,
+            0.0015008426861745517
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 22,
+          "min_matches_per_block": 605,
+          "max_matches_per_block": 3172,
+          "mean_improvement": 0.0008296503614967434,
+          "percentile_95": [
+            0.00014738530264530182,
+            0.001534047663674783
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-04-05",
+          "n": 5314,
+          "mean_improvement": 0.0006301279044076103
+        },
+        {
+          "date": "2024-04-06",
+          "n": 8220,
+          "mean_improvement": 0.0015235359687973706
+        },
+        {
+          "date": "2024-04-07",
+          "n": 8604,
+          "mean_improvement": 0.000534704465877574
+        },
+        {
+          "date": "2024-04-08",
+          "n": 7855,
+          "mean_improvement": 0.0006743849668747887
+        },
+        {
+          "date": "2024-04-09",
+          "n": 7634,
+          "mean_improvement": 0.0010647409974833188
+        },
+        {
+          "date": "2024-04-10",
+          "n": 6581,
+          "mean_improvement": 0.00042229052112320744
+        }
+      ]
+    },
+    "coverage_role_performance_calibrated_vs_full_w50_histgb_calibrated": {
+      "mean_log_loss_improvement": 0.0007893329652634238,
+      "fraction_lower_individual_loss": 0.5020358306188925,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 132,
+          "min_matches_per_block": 16,
+          "max_matches_per_block": 598,
+          "mean_improvement": 0.0007893329652634238,
+          "percentile_95": [
+            7.197619631846785e-05,
+            0.0014846699195476681
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 44,
+          "min_matches_per_block": 168,
+          "max_matches_per_block": 1701,
+          "mean_improvement": 0.0007893329652634238,
+          "percentile_95": [
+            7.997704747357476e-05,
+            0.001506355800143222
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 22,
+          "min_matches_per_block": 605,
+          "max_matches_per_block": 3172,
+          "mean_improvement": 0.0007893329652634238,
+          "percentile_95": [
+            8.27645727948176e-05,
+            0.0015071037550711732
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-04-05",
+          "n": 5314,
+          "mean_improvement": 0.0006219803202686643
+        },
+        {
+          "date": "2024-04-06",
+          "n": 8220,
+          "mean_improvement": 0.001017466785976969
+        },
+        {
+          "date": "2024-04-07",
+          "n": 8604,
+          "mean_improvement": 0.0007759021397129581
+        },
+        {
+          "date": "2024-04-08",
+          "n": 7855,
+          "mean_improvement": 0.000594038978493273
+        },
+        {
+          "date": "2024-04-09",
+          "n": 7634,
+          "mean_improvement": 0.0011199655606401332
+        },
+        {
+          "date": "2024-04-10",
+          "n": 6581,
+          "mean_improvement": 0.0005066397279509714
+        }
+      ]
+    },
+    "coverage_role_performance_calibrated_vs_coverage_role_performance": {
+      "mean_log_loss_improvement": 3.132837657484099e-05,
+      "fraction_lower_individual_loss": 0.4763165038002172,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 132,
+          "min_matches_per_block": 16,
+          "max_matches_per_block": 598,
+          "mean_improvement": 3.132837657484099e-05,
+          "percentile_95": [
+            -2.747802903996583e-05,
+            8.951755000741487e-05
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 44,
+          "min_matches_per_block": 168,
+          "max_matches_per_block": 1701,
+          "mean_improvement": 3.132837657484099e-05,
+          "percentile_95": [
+            -2.879626509472592e-05,
+            8.881347472776028e-05
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 22,
+          "min_matches_per_block": 605,
+          "max_matches_per_block": 3172,
+          "mean_improvement": 3.132837657484099e-05,
+          "percentile_95": [
+            -2.9944472517406845e-05,
+            9.5117347325714e-05
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-04-05",
+          "n": 5314,
+          "mean_improvement": 8.251169797501536e-05
+        },
+        {
+          "date": "2024-04-06",
+          "n": 8220,
+          "mean_improvement": -6.589625209649282e-05
+        },
+        {
+          "date": "2024-04-07",
+          "n": 8604,
+          "mean_improvement": 0.00011676845600902326
+        },
+        {
+          "date": "2024-04-08",
+          "n": 7855,
+          "mean_improvement": 1.943325065006241e-05
+        },
+        {
+          "date": "2024-04-09",
+          "n": 7634,
+          "mean_improvement": 3.444603732981547e-05
+        },
+        {
+          "date": "2024-04-10",
+          "n": 6581,
+          "mean_improvement": 1.0314522486069273e-05
+        }
+      ]
+    },
+    "full_w50_histgb_calibrated_vs_full_w50_histgb": {
+      "mean_log_loss_improvement": 7.164577280816029e-05,
+      "fraction_lower_individual_loss": 0.5268503438291712,
+      "block_sensitivity": [
+        {
+          "hours": 1,
+          "nonempty_blocks": 132,
+          "min_matches_per_block": 16,
+          "max_matches_per_block": 598,
+          "mean_improvement": 7.164577280816029e-05,
+          "percentile_95": [
+            -0.00011186692899842698,
+            0.0002570103532369128
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 3,
+          "nonempty_blocks": 44,
+          "min_matches_per_block": 168,
+          "max_matches_per_block": 1701,
+          "mean_improvement": 7.164577280816029e-05,
+          "percentile_95": [
+            -0.00013014820390511324,
+            0.0002728683800764294
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        },
+        {
+          "hours": 6,
+          "nonempty_blocks": 22,
+          "min_matches_per_block": 605,
+          "max_matches_per_block": 3172,
+          "mean_improvement": 7.164577280816029e-05,
+          "percentile_95": [
+            -0.00011918109983284269,
+            0.00027411102932356745
+          ],
+          "draws": 5000,
+          "warning": "Exploratory sensitivity only; selection and cross-block player dependence not accounted for."
+        }
+      ],
+      "utc_day_breakdown": [
+        {
+          "date": "2024-04-05",
+          "n": 5314,
+          "mean_improvement": 9.065928211396163e-05
+        },
+        {
+          "date": "2024-04-06",
+          "n": 8220,
+          "mean_improvement": 0.00044017293072390866
+        },
+        {
+          "date": "2024-04-07",
+          "n": 8604,
+          "mean_improvement": -0.00012442921782636102
+        },
+        {
+          "date": "2024-04-08",
+          "n": 7855,
+          "mean_improvement": 9.97792390315777e-05
+        },
+        {
+          "date": "2024-04-09",
+          "n": 7634,
+          "mean_improvement": -2.077852582699908e-05
+        },
+        {
+          "date": "2024-04-10",
+          "n": 6581,
+          "mean_improvement": -7.403468434169478e-05
+        }
+      ]
+    }
+  },
+  "reliability": {
+    "coverage_role_performance": {
+      "bins": [
+        {
+          "lower": 0.25,
+          "upper": 0.30000000000000004,
+          "n": 14,
+          "mean_prediction": 0.28487588793685054,
+          "observed_win_rate": 0.42857142857142855
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.35000000000000003,
+          "n": 131,
+          "mean_prediction": 0.3343579700297868,
+          "observed_win_rate": 0.33587786259541985
+        },
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 1034,
+          "mean_prediction": 0.3836493932465748,
+          "observed_win_rate": 0.379110251450677
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 5950,
+          "mean_prediction": 0.4309341219758466,
+          "observed_win_rate": 0.4327731092436975
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 15618,
+          "mean_prediction": 0.4772846530546904,
+          "observed_win_rate": 0.4824561403508772
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 15162,
+          "mean_prediction": 0.5226644850025786,
+          "observed_win_rate": 0.5271731961482654
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 5470,
+          "mean_prediction": 0.5687511594865654,
+          "observed_win_rate": 0.5648994515539305
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 768,
+          "mean_prediction": 0.616131076376328,
+          "observed_win_rate": 0.5768229166666666
+        },
+        {
+          "lower": 0.65,
+          "upper": 0.7000000000000001,
+          "n": 61,
+          "mean_prediction": 0.6645930447353401,
+          "observed_win_rate": 0.639344262295082
+        }
+      ],
+      "ece": 0.004971347767729619
+    },
+    "coverage_role": {
+      "bins": [
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 23708,
+          "mean_prediction": 0.4904718889021259,
+          "observed_win_rate": 0.49831280580394804
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 20500,
+          "mean_prediction": 0.5084220104080877,
+          "observed_win_rate": 0.5025853658536585
+        }
+      ],
+      "ece": 0.006911501793209291
+    },
+    "full_w50_histgb": {
+      "bins": [
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.35000000000000003,
+          "n": 10,
+          "mean_prediction": 0.3452354791029063,
+          "observed_win_rate": 0.3
+        },
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 658,
+          "mean_prediction": 0.3879539669785637,
+          "observed_win_rate": 0.4331306990881459
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 6210,
+          "mean_prediction": 0.432053663758582,
+          "observed_win_rate": 0.4314009661835749
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 18261,
+          "mean_prediction": 0.4772717500493639,
+          "observed_win_rate": 0.48436558786484857
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 16039,
+          "mean_prediction": 0.5215361084275126,
+          "observed_win_rate": 0.5353201571170273
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 2967,
+          "mean_prediction": 0.5637923737803489,
+          "observed_win_rate": 0.564206268958544
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 63,
+          "mean_prediction": 0.6104787538413262,
+          "observed_win_rate": 0.7142857142857143
+        }
+      ],
+      "ece": 0.008881258850011786
+    },
+    "coverage_w50_histgb": {
+      "bins": [
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 850,
+          "mean_prediction": 0.3890928899832913,
+          "observed_win_rate": 0.4647058823529412
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 6031,
+          "mean_prediction": 0.43372417881598985,
+          "observed_win_rate": 0.49129497595755267
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 16962,
+          "mean_prediction": 0.47836515476170094,
+          "observed_win_rate": 0.5005305978068624
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 19675,
+          "mean_prediction": 0.5210610905144754,
+          "observed_win_rate": 0.5041931385006353
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 690,
+          "mean_prediction": 0.5563390780331232,
+          "observed_win_rate": 0.5057971014492754
+        }
+      ],
+      "ece": 0.02610843480189455
+    },
+    "neutral": {
+      "bins": [
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 44208,
+          "mean_prediction": 0.5,
+          "observed_win_rate": 0.500294064422729
+        }
+      ],
+      "ece": 0.00029406442272894573
+    },
+    "train_prevalence": {
+      "bins": [
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 44208,
+          "mean_prediction": 0.498723527560314,
+          "observed_win_rate": 0.500294064422729
+        }
+      ],
+      "ece": 0.0015705368624149287
+    },
+    "coverage_role_performance_calibrated": {
+      "bins": [
+        {
+          "lower": 0.25,
+          "upper": 0.30000000000000004,
+          "n": 8,
+          "mean_prediction": 0.2890145808408573,
+          "observed_win_rate": 0.375
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.35000000000000003,
+          "n": 87,
+          "mean_prediction": 0.3345807076146856,
+          "observed_win_rate": 0.367816091954023
+        },
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 794,
+          "mean_prediction": 0.3840474186887264,
+          "observed_win_rate": 0.38287153652392947
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 5325,
+          "mean_prediction": 0.4315412234559787,
+          "observed_win_rate": 0.4268544600938967
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 15740,
+          "mean_prediction": 0.4775728775362776,
+          "observed_win_rate": 0.4792249047013977
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 16101,
+          "mean_prediction": 0.5225501621184697,
+          "observed_win_rate": 0.5257437426246817
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 5440,
+          "mean_prediction": 0.5684059335185052,
+          "observed_win_rate": 0.5674632352941177
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 665,
+          "mean_prediction": 0.6155456711082687,
+          "observed_win_rate": 0.5714285714285714
+        },
+        {
+          "lower": 0.65,
+          "upper": 0.7000000000000001,
+          "n": 48,
+          "mean_prediction": 0.6620689776705099,
+          "observed_win_rate": 0.625
+        }
+      ],
+      "ece": 0.003237835572703861
+    },
+    "full_w50_histgb_calibrated": {
+      "bins": [
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.35000000000000003,
+          "n": 43,
+          "mean_prediction": 0.3375761416150015,
+          "observed_win_rate": 0.37209302325581395
+        },
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 1119,
+          "mean_prediction": 0.3838098056454417,
+          "observed_win_rate": 0.4075067024128686
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 6325,
+          "mean_prediction": 0.43055291935412693,
+          "observed_win_rate": 0.44047430830039525
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 15115,
+          "mean_prediction": 0.4771963577728591,
+          "observed_win_rate": 0.48084684088653656
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 15483,
+          "mean_prediction": 0.5230383263168674,
+          "observed_win_rate": 0.5248336885616482
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 5706,
+          "mean_prediction": 0.567577122407635,
+          "observed_win_rate": 0.564143007360673
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 406,
+          "mean_prediction": 0.6126452903438616,
+          "observed_win_rate": 0.5886699507389163
+        },
+        {
+          "lower": 0.65,
+          "upper": 0.7000000000000001,
+          "n": 11,
+          "mean_prediction": 0.657861070555905,
+          "observed_win_rate": 0.6363636363636364
+        }
+      ],
+      "ece": 0.004598579544229931
+    }
+  },
+  "cold_start_buckets": [
+    {
+      "cold_players": [
+        0,
+        0
+      ],
+      "n": 9486,
+      "metrics": {
+        "coverage_role_performance": {
+          "n": 9486,
+          "log_loss": 0.6860650722441063,
+          "brier": 0.24648694063851317,
+          "roc_auc": 0.565206709324238,
+          "accuracy_ties_half": 0.5427999156651908,
+          "ties": 0,
+          "mean_probability": 0.4956447003881509,
+          "observed_blue_win_rate": 0.4850305713683323
+        },
+        "coverage_role": {
+          "n": 9486,
+          "log_loss": 0.6931140645601886,
+          "brier": 0.24998342246133792,
+          "roc_auc": 0.506911340754769,
+          "accuracy_ties_half": 0.5064305292009277,
+          "ties": 0,
+          "mean_probability": 0.4994273380237392,
+          "observed_blue_win_rate": 0.4850305713683323
+        },
+        "full_w50_histgb": {
+          "n": 9486,
+          "log_loss": 0.6873188891928164,
+          "brier": 0.24710018019168375,
+          "roc_auc": 0.5618323816837468,
+          "accuracy_ties_half": 0.540796963946869,
+          "ties": 0,
+          "mean_probability": 0.4837384814144937,
+          "observed_blue_win_rate": 0.4850305713683323
+        },
+        "coverage_w50_histgb": {
+          "n": 9486,
+          "log_loss": 0.6937545309646319,
+          "brier": 0.2502921856327853,
+          "roc_auc": 0.5134038103505156,
+          "accuracy_ties_half": 0.5166561248155176,
+          "ties": 0,
+          "mean_probability": 0.4832353920132498,
+          "observed_blue_win_rate": 0.4850305713683323
+        },
+        "neutral": {
+          "n": 9486,
+          "log_loss": 0.6931471805599453,
+          "brier": 0.25,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.5,
+          "ties": 9486,
+          "mean_probability": 0.5,
+          "observed_blue_win_rate": 0.4850305713683323
+        },
+        "train_prevalence": {
+          "n": 9486,
+          "log_loss": 0.6930740069159483,
+          "brier": 0.2499634132557169,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.5149694286316677,
+          "ties": 0,
+          "mean_probability": 0.4987235275603139,
+          "observed_blue_win_rate": 0.4850305713683323
+        },
+        "coverage_role_performance_calibrated": {
+          "n": 9486,
+          "log_loss": 0.6862053420839243,
+          "brier": 0.24655459364186663,
+          "roc_auc": 0.565206709324238,
+          "accuracy_ties_half": 0.5435378452456251,
+          "ties": 0,
+          "mean_probability": 0.4976919695442374,
+          "observed_blue_win_rate": 0.4850305713683323
+        },
+        "full_w50_histgb_calibrated": {
+          "n": 9486,
+          "log_loss": 0.6869677418455515,
+          "brier": 0.24692749071916434,
+          "roc_auc": 0.5618323816837468,
+          "accuracy_ties_half": 0.5420619860847565,
+          "ties": 0,
+          "mean_probability": 0.48763181067188854,
+          "observed_blue_win_rate": 0.4850305713683323
+        }
+      }
+    },
+    {
+      "cold_players": [
+        1,
+        2
+      ],
+      "n": 19380,
+      "metrics": {
+        "coverage_role_performance": {
+          "n": 19380,
+          "log_loss": 0.6894105382763029,
+          "brier": 0.2481320533976879,
+          "roc_auc": 0.5511695638127724,
+          "accuracy_ties_half": 0.5392156862745098,
+          "ties": 0,
+          "mean_probability": 0.49816435646948826,
+          "observed_blue_win_rate": 0.5052115583075335
+        },
+        "coverage_role": {
+          "n": 19380,
+          "log_loss": 0.6932190791181967,
+          "brier": 0.25003592485243425,
+          "roc_auc": 0.5051041583997613,
+          "accuracy_ties_half": 0.5012383900928793,
+          "ties": 0,
+          "mean_probability": 0.4984883098763903,
+          "observed_blue_win_rate": 0.5052115583075335
+        },
+        "full_w50_histgb": {
+          "n": 19380,
+          "log_loss": 0.6899536011589084,
+          "brier": 0.24840418032580294,
+          "roc_auc": 0.5485079500596782,
+          "accuracy_ties_half": 0.5336429308565531,
+          "ties": 0,
+          "mean_probability": 0.4925476595875073,
+          "observed_blue_win_rate": 0.5052115583075335
+        },
+        "coverage_w50_histgb": {
+          "n": 19380,
+          "log_loss": 0.6956148700337608,
+          "brier": 0.25122470708110195,
+          "roc_auc": 0.5023275060720247,
+          "accuracy_ties_half": 0.49876160990712076,
+          "ties": 0,
+          "mean_probability": 0.4926022885927963,
+          "observed_blue_win_rate": 0.5052115583075335
+        },
+        "neutral": {
+          "n": 19380,
+          "log_loss": 0.6931471805599453,
+          "brier": 0.25,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.5,
+          "ties": 19380,
+          "mean_probability": 0.5,
+          "observed_blue_win_rate": 0.5052115583075335
+        },
+        "train_prevalence": {
+          "n": 19380,
+          "log_loss": 0.6931770490343427,
+          "brier": 0.25001493420298404,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.49478844169246644,
+          "ties": 0,
+          "mean_probability": 0.4987235275603139,
+          "observed_blue_win_rate": 0.5052115583075335
+        },
+        "coverage_role_performance_calibrated": {
+          "n": 19380,
+          "log_loss": 0.6893104112456834,
+          "brier": 0.24808387353045766,
+          "roc_auc": 0.5511695638127724,
+          "accuracy_ties_half": 0.5383384932920536,
+          "ties": 0,
+          "mean_probability": 0.5000960389887137,
+          "observed_blue_win_rate": 0.5052115583075335
+        },
+        "full_w50_histgb_calibrated": {
+          "n": 19380,
+          "log_loss": 0.6898284402187399,
+          "brier": 0.248339939704209,
+          "roc_auc": 0.5485079500596782,
+          "accuracy_ties_half": 0.5368937048503611,
+          "ties": 0,
+          "mean_probability": 0.49814324367161245,
+          "observed_blue_win_rate": 0.5052115583075335
+        }
+      }
+    },
+    {
+      "cold_players": [
+        3,
+        4
+      ],
+      "n": 12312,
+      "metrics": {
+        "coverage_role_performance": {
+          "n": 12312,
+          "log_loss": 0.6902683717875605,
+          "brier": 0.24856777972130217,
+          "roc_auc": 0.5424039200533766,
+          "accuracy_ties_half": 0.5321637426900585,
+          "ties": 0,
+          "mean_probability": 0.4989644601584821,
+          "observed_blue_win_rate": 0.50682261208577
+        },
+        "coverage_role": {
+          "n": 12312,
+          "log_loss": 0.693191707886749,
+          "brier": 0.2500222880064083,
+          "roc_auc": 0.5039328538309517,
+          "accuracy_ties_half": 0.49650747238466536,
+          "ties": 0,
+          "mean_probability": 0.49882941676129566,
+          "observed_blue_win_rate": 0.50682261208577
+        },
+        "full_w50_histgb": {
+          "n": 12312,
+          "log_loss": 0.691104414992643,
+          "brier": 0.24897858340960924,
+          "roc_auc": 0.5393953909918584,
+          "accuracy_ties_half": 0.5307017543859649,
+          "ties": 0,
+          "mean_probability": 0.49516453164570223,
+          "observed_blue_win_rate": 0.50682261208577
+        },
+        "coverage_w50_histgb": {
+          "n": 12312,
+          "log_loss": 0.6958218276222096,
+          "brier": 0.25132613898650585,
+          "roc_auc": 0.5012478727492314,
+          "accuracy_ties_half": 0.4994314489928525,
+          "ties": 0,
+          "mean_probability": 0.4933459491165956,
+          "observed_blue_win_rate": 0.50682261208577
+        },
+        "neutral": {
+          "n": 12312,
+          "log_loss": 0.6931471805599453,
+          "brier": 0.25,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.5,
+          "ties": 12312,
+          "mean_probability": 0.5,
+          "observed_blue_win_rate": 0.50682261208577
+        },
+        "train_prevalence": {
+          "n": 12312,
+          "log_loss": 0.6931852749152008,
+          "brier": 0.2500190471344776,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.49317738791423,
+          "ties": 0,
+          "mean_probability": 0.4987235275603139,
+          "observed_blue_win_rate": 0.50682261208577
+        },
+        "coverage_role_performance_calibrated": {
+          "n": 12312,
+          "log_loss": 0.690165616772432,
+          "brier": 0.24851658411377506,
+          "roc_auc": 0.5424039200533766,
+          "accuracy_ties_half": 0.532732293697206,
+          "ties": 0,
+          "mean_probability": 0.500861375870406,
+          "observed_blue_win_rate": 0.50682261208577
+        },
+        "full_w50_histgb_calibrated": {
+          "n": 12312,
+          "log_loss": 0.6912335335674538,
+          "brier": 0.24904008156807675,
+          "roc_auc": 0.5393953909918584,
+          "accuracy_ties_half": 0.5283463287849253,
+          "ties": 0,
+          "mean_probability": 0.5012681208545743,
+          "observed_blue_win_rate": 0.50682261208577
+        }
+      }
+    },
+    {
+      "cold_players": [
+        5,
+        10
+      ],
+      "n": 3030,
+      "metrics": {
+        "coverage_role_performance": {
+          "n": 3030,
+          "log_loss": 0.688480045744382,
+          "brier": 0.24767726220713543,
+          "roc_auc": 0.5521057391607553,
+          "accuracy_ties_half": 0.531023102310231,
+          "ties": 0,
+          "mean_probability": 0.49928966433695937,
+          "observed_blue_win_rate": 0.4900990099009901
+        },
+        "coverage_role": {
+          "n": 3030,
+          "log_loss": 0.6926082675160848,
+          "brier": 0.24973067187424533,
+          "roc_auc": 0.5175574515380341,
+          "accuracy_ties_half": 0.5168316831683168,
+          "ties": 0,
+          "mean_probability": 0.49864679947019536,
+          "observed_blue_win_rate": 0.4900990099009901
+        },
+        "full_w50_histgb": {
+          "n": 3030,
+          "log_loss": 0.6897888091106258,
+          "brier": 0.24832725777205367,
+          "roc_auc": 0.5464439432076972,
+          "accuracy_ties_half": 0.5366336633663367,
+          "ties": 0,
+          "mean_probability": 0.4959095482167206,
+          "observed_blue_win_rate": 0.4900990099009901
+        },
+        "coverage_w50_histgb": {
+          "n": 3030,
+          "log_loss": 0.6936381793970753,
+          "brier": 0.25024323880226623,
+          "roc_auc": 0.5151630653896027,
+          "accuracy_ties_half": 0.5108910891089109,
+          "ties": 0,
+          "mean_probability": 0.4922843388180058,
+          "observed_blue_win_rate": 0.4900990099009901
+        },
+        "neutral": {
+          "n": 3030,
+          "log_loss": 0.6931471805599454,
+          "brier": 0.25,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.5,
+          "ties": 3030,
+          "mean_probability": 0.5,
+          "observed_blue_win_rate": 0.4900990099009901
+        },
+        "train_prevalence": {
+          "n": 3030,
+          "log_loss": 0.6930998858605674,
+          "brier": 0.24997635269991525,
+          "roc_auc": 0.5,
+          "accuracy_ties_half": 0.5099009900990099,
+          "ties": 0,
+          "mean_probability": 0.4987235275603139,
+          "observed_blue_win_rate": 0.4900990099009901
+        },
+        "coverage_role_performance_calibrated": {
+          "n": 3030,
+          "log_loss": 0.6886417675356472,
+          "brier": 0.2477573052047231,
+          "roc_auc": 0.5521057391607553,
+          "accuracy_ties_half": 0.5323432343234323,
+          "ties": 0,
+          "mean_probability": 0.5011754120076355,
+          "observed_blue_win_rate": 0.4900990099009901
+        },
+        "full_w50_histgb_calibrated": {
+          "n": 3030,
+          "log_loss": 0.6901187030179673,
+          "brier": 0.24848805595349396,
+          "roc_auc": 0.5464439432076972,
+          "accuracy_ties_half": 0.533003300330033,
+          "ties": 0,
+          "mean_probability": 0.5021559450116034,
+          "observed_blue_win_rate": 0.4900990099009901
+        }
+      }
+    }
+  ],
+  "team_context": {
+    "test_known_profiles": 354929,
+    "test_cold_player_observations": 87151,
+    "criterion_eligible_profiles": 354929,
+    "all_ten_have_history_matches": 9486,
+    "imbalance_bins": {
+      "all_test_matches": [
+        {
+          "lower": 0,
+          "upper": 0.25,
+          "n": 16311,
+          "mean_absolute_gap": 0.12136205168898875,
+          "blue_win_rate": 0.5077555024216787,
+          "stronger_side_accuracy_half_ties": 0.5092269020906137,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 16311,
+              "log_loss": 0.6927315723402427,
+              "brier": 0.24979223340540924,
+              "roc_auc": 0.5170847713984403,
+              "accuracy_ties_half": 0.5144994175709644,
+              "ties": 0,
+              "mean_probability": 0.4998621458856766,
+              "observed_blue_win_rate": 0.5077555024216787
+            },
+            "coverage_role": {
+              "n": 16311,
+              "log_loss": 0.6931579880064626,
+              "brier": 0.2500054313658646,
+              "roc_auc": 0.5056093148691945,
+              "accuracy_ties_half": 0.5025442952608669,
+              "ties": 0,
+              "mean_probability": 0.4987583624509827,
+              "observed_blue_win_rate": 0.5077555024216787
+            },
+            "coverage_w50_histgb": {
+              "n": 16311,
+              "log_loss": 0.6960442278988309,
+              "brier": 0.2514357303638739,
+              "roc_auc": 0.501111304472266,
+              "accuracy_ties_half": 0.5011342039114708,
+              "ties": 0,
+              "mean_probability": 0.49108488073479367,
+              "observed_blue_win_rate": 0.5077555024216787
+            },
+            "neutral": {
+              "n": 16311,
+              "log_loss": 0.6931471805599454,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 16311,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.5077555024216787
+            },
+            "train_prevalence": {
+              "n": 16311,
+              "log_loss": 0.6931900381607611,
+              "brier": 0.2500214287520836,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.4922444975783214,
+              "ties": 0,
+              "mean_probability": 0.4987235275603139,
+              "observed_blue_win_rate": 0.5077555024216787
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 16311,
+              "log_loss": 0.6926773009820456,
+              "brier": 0.24976511973433857,
+              "roc_auc": 0.5170847713984403,
+              "accuracy_ties_half": 0.5146833425295813,
+              "ties": 0,
+              "mean_probability": 0.5017293570475723,
+              "observed_blue_win_rate": 0.5077555024216787
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 16311,
+              "log_loss": 0.6929082285102728,
+              "brier": 0.2498733000877891,
+              "roc_auc": 0.5262154991825245,
+              "accuracy_ties_half": 0.5177487585065293,
+              "ties": 0,
+              "mean_probability": 0.499030252663978,
+              "observed_blue_win_rate": 0.5077555024216787
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 16311,
+              "log_loss": 0.6927861329088334,
+              "brier": 0.24981552336391183,
+              "roc_auc": 0.5262154991825245,
+              "accuracy_ties_half": 0.5179326834651462,
+              "ties": 0,
+              "mean_probability": 0.49328364442105205,
+              "observed_blue_win_rate": 0.5077555024216787
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5108446123269043,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5061242554457326,
+          "small_group_warning": false
+        },
+        {
+          "lower": 0.25,
+          "upper": 0.5,
+          "n": 12805,
+          "mean_absolute_gap": 0.3687121705501603,
+          "blue_win_rate": 0.4991019133151113,
+          "stronger_side_accuracy_half_ties": 0.5327606403748536,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 12805,
+              "log_loss": 0.6907740676899491,
+              "brier": 0.2488147979332208,
+              "roc_auc": 0.539567817758222,
+              "accuracy_ties_half": 0.5326825458805154,
+              "ties": 0,
+              "mean_probability": 0.499620134432268,
+              "observed_blue_win_rate": 0.4991019133151113
+            },
+            "coverage_role": {
+              "n": 12805,
+              "log_loss": 0.6933060689343588,
+              "brier": 0.2500793988295323,
+              "roc_auc": 0.5016599875380179,
+              "accuracy_ties_half": 0.5007418976962125,
+              "ties": 0,
+              "mean_probability": 0.498894307082801,
+              "observed_blue_win_rate": 0.4991019133151113
+            },
+            "coverage_w50_histgb": {
+              "n": 12805,
+              "log_loss": 0.6953060901041223,
+              "brier": 0.25107025927581966,
+              "roc_auc": 0.5042374617954768,
+              "accuracy_ties_half": 0.5004295197188598,
+              "ties": 0,
+              "mean_probability": 0.49110752481591485,
+              "observed_blue_win_rate": 0.4991019133151113
+            },
+            "neutral": {
+              "n": 12805,
+              "log_loss": 0.6931471805599451,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 12805,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.4991019133151113
+            },
+            "train_prevalence": {
+              "n": 12805,
+              "log_loss": 0.6931458537927744,
+              "brier": 0.24999933661608584,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5008980866848887,
+              "ties": 0,
+              "mean_probability": 0.4987235275603139,
+              "observed_blue_win_rate": 0.4991019133151113
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 12805,
+              "log_loss": 0.6907857024892196,
+              "brier": 0.24882053346383107,
+              "roc_auc": 0.539567817758222,
+              "accuracy_ties_half": 0.5325263568918391,
+              "ties": 0,
+              "mean_probability": 0.5014923940586172,
+              "observed_blue_win_rate": 0.4991019133151113
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 12805,
+              "log_loss": 0.6917020519091198,
+              "brier": 0.24927638991738413,
+              "roc_auc": 0.534125970918041,
+              "accuracy_ties_half": 0.5248730964467005,
+              "ties": 0,
+              "mean_probability": 0.4979473130779062,
+              "observed_blue_win_rate": 0.4991019133151113
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 12805,
+              "log_loss": 0.6914792104707094,
+              "brier": 0.24916708853509745,
+              "roc_auc": 0.534125970918041,
+              "accuracy_ties_half": 0.524092151503319,
+              "ties": 0,
+              "mean_probability": 0.4923806303538094,
+              "observed_blue_win_rate": 0.4991019133151113
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5333517909286385,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5186901194911526,
+          "small_group_warning": false
+        },
+        {
+          "lower": 0.5,
+          "upper": 1,
+          "n": 12124,
+          "mean_absolute_gap": 0.6950558902584736,
+          "blue_win_rate": 0.49851534147146154,
+          "stronger_side_accuracy_half_ties": 0.5587264929066315,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 12124,
+              "log_loss": 0.6854271969584117,
+              "brier": 0.24615372022093016,
+              "roc_auc": 0.5716082881239333,
+              "accuracy_ties_half": 0.5587264929066315,
+              "ties": 0,
+              "mean_probability": 0.4973304869971518,
+              "observed_blue_win_rate": 0.49851534147146154
+            },
+            "coverage_role": {
+              "n": 12124,
+              "log_loss": 0.6931097924951033,
+              "brier": 0.24998129438487116,
+              "roc_auc": 0.5071299505381588,
+              "accuracy_ties_half": 0.500659848234906,
+              "ties": 0,
+              "mean_probability": 0.49878733800985386,
+              "observed_blue_win_rate": 0.49851534147146154
+            },
+            "coverage_w50_histgb": {
+              "n": 12124,
+              "log_loss": 0.6946657255655057,
+              "brier": 0.2507500569448558,
+              "roc_auc": 0.5098007974415689,
+              "accuracy_ties_half": 0.50635103926097,
+              "ties": 0,
+              "mean_probability": 0.49033400968044766,
+              "observed_blue_win_rate": 0.49851534147146154
+            },
+            "neutral": {
+              "n": 12124,
+              "log_loss": 0.6931471805599453,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 12124,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.49851534147146154
+            },
+            "train_prevalence": {
+              "n": 12124,
+              "log_loss": 0.6931428588150984,
+              "brier": 0.2499978391305012,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5014846585285384,
+              "ties": 0,
+              "mean_probability": 0.49872352756031396,
+              "observed_blue_win_rate": 0.49851534147146154
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 12124,
+              "log_loss": 0.6854136560337785,
+              "brier": 0.24614683820837818,
+              "roc_auc": 0.5716082881239333,
+              "accuracy_ties_half": 0.5587264929066315,
+              "ties": 0,
+              "mean_probability": 0.49929313484650123,
+              "observed_blue_win_rate": 0.49851534147146154
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 12124,
+              "log_loss": 0.6859494033178767,
+              "brier": 0.24641047587684267,
+              "roc_auc": 0.5710701837838309,
+              "accuracy_ties_half": 0.5568294292312768,
+              "ties": 0,
+              "mean_probability": 0.495804523416406,
+              "observed_blue_win_rate": 0.49851534147146154
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 12124,
+              "log_loss": 0.6864131199653313,
+              "brier": 0.24664202246828282,
+              "roc_auc": 0.5710701837838309,
+              "accuracy_ties_half": 0.5553447707027384,
+              "ties": 0,
+              "mean_probability": 0.49059453248559476,
+              "observed_blue_win_rate": 0.49851534147146154
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5628587351477137,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.533161775164623,
+          "small_group_warning": false
+        },
+        {
+          "lower": 1,
+          "upper": null,
+          "n": 2968,
+          "mean_absolute_gap": 1.2538930109525057,
+          "blue_win_rate": 0.4716981132075472,
+          "stronger_side_accuracy_half_ties": 0.5973719676549866,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 2968,
+              "log_loss": 0.6734643834302506,
+              "brier": 0.24022931657390176,
+              "roc_auc": 0.6055758017492711,
+              "accuracy_ties_half": 0.5973719676549866,
+              "ties": 0,
+              "mean_probability": 0.4823742807860415,
+              "observed_blue_win_rate": 0.4716981132075472
+            },
+            "coverage_role": {
+              "n": 2968,
+              "log_loss": 0.6925531834620907,
+              "brier": 0.24970310265476206,
+              "roc_auc": 0.5179332179300292,
+              "accuracy_ties_half": 0.511455525606469,
+              "ties": 0,
+              "mean_probability": 0.4986091028614163,
+              "observed_blue_win_rate": 0.4716981132075472
+            },
+            "coverage_w50_histgb": {
+              "n": 2968,
+              "log_loss": 0.6913593481958404,
+              "brier": 0.24910861675392,
+              "roc_auc": 0.5269822795189504,
+              "accuracy_ties_half": 0.519878706199461,
+              "ties": 0,
+              "mean_probability": 0.48947886637783194,
+              "observed_blue_win_rate": 0.4716981132075472
+            },
+            "neutral": {
+              "n": 2968,
+              "log_loss": 0.6931471805599453,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 2968,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.4716981132075472
+            },
+            "train_prevalence": {
+              "n": 2968,
+              "log_loss": 0.6930059327064741,
+              "brier": 0.2499293762249259,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5283018867924528,
+              "ties": 0,
+              "mean_probability": 0.4987235275603139,
+              "observed_blue_win_rate": 0.4716981132075472
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 2968,
+              "log_loss": 0.6733011225870997,
+              "brier": 0.2401526608007391,
+              "roc_auc": 0.6055758017492711,
+              "accuracy_ties_half": 0.5973719676549866,
+              "ties": 0,
+              "mean_probability": 0.4849684640144731,
+              "observed_blue_win_rate": 0.4716981132075472
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 2968,
+              "log_loss": 0.677647119359749,
+              "brier": 0.24229593061992533,
+              "roc_auc": 0.5979521228134111,
+              "accuracy_ties_half": 0.589622641509434,
+              "ties": 0,
+              "mean_probability": 0.4871311316276345,
+              "observed_blue_win_rate": 0.4716981132075472
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 2968,
+              "log_loss": 0.678452443370695,
+              "brier": 0.2426913016558808,
+              "roc_auc": 0.5979521228134111,
+              "accuracy_ties_half": 0.5862533692722371,
+              "ties": 0,
+              "mean_probability": 0.48333453993755626,
+              "observed_blue_win_rate": 0.4716981132075472
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.6114725684749732,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5513059558422224,
+          "small_group_warning": false
+        }
+      ],
+      "all_ten_have_history": [
+        {
+          "lower": 0,
+          "upper": 0.25,
+          "n": 3022,
+          "mean_absolute_gap": 0.12186967982601815,
+          "blue_win_rate": 0.4884182660489742,
+          "stronger_side_accuracy_half_ties": 0.5069490403706155,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 3022,
+              "log_loss": 0.6931311090894883,
+              "brier": 0.24999184901178664,
+              "roc_auc": 0.5093531869988817,
+              "accuracy_ties_half": 0.5036399735274653,
+              "ties": 0,
+              "mean_probability": 0.49991553677875433,
+              "observed_blue_win_rate": 0.4884182660489742
+            },
+            "coverage_role": {
+              "n": 3022,
+              "log_loss": 0.6930796497668582,
+              "brier": 0.2499661868019284,
+              "roc_auc": 0.5088956727212809,
+              "accuracy_ties_half": 0.5119126406353408,
+              "ties": 0,
+              "mean_probability": 0.4994785159896315,
+              "observed_blue_win_rate": 0.4884182660489742
+            },
+            "coverage_w50_histgb": {
+              "n": 3022,
+              "log_loss": 0.6944773908181936,
+              "brier": 0.2506487212199113,
+              "roc_auc": 0.5090525598011478,
+              "accuracy_ties_half": 0.5089344804765056,
+              "ties": 0,
+              "mean_probability": 0.4836050539074043,
+              "observed_blue_win_rate": 0.4884182660489742
+            },
+            "neutral": {
+              "n": 3022,
+              "log_loss": 0.6931471805599453,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 3022,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.4884182660489742
+            },
+            "train_prevalence": {
+              "n": 3022,
+              "log_loss": 0.6930913041491022,
+              "brier": 0.24997206185350473,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5115817339510258,
+              "ties": 0,
+              "mean_probability": 0.49872352756031396,
+              "observed_blue_win_rate": 0.4884182660489742
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 3022,
+              "log_loss": 0.6932044986359083,
+              "brier": 0.25002854246191236,
+              "roc_auc": 0.5093531869988817,
+              "accuracy_ties_half": 0.5059563203176705,
+              "ties": 0,
+              "mean_probability": 0.5017803563465063,
+              "observed_blue_win_rate": 0.4884182660489742
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 3022,
+              "log_loss": 0.6927059134667471,
+              "brier": 0.24977542107912046,
+              "roc_auc": 0.5231693293647037,
+              "accuracy_ties_half": 0.5198544010589013,
+              "ties": 0,
+              "mean_probability": 0.48927701471833607,
+              "observed_blue_win_rate": 0.4884182660489742
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 3022,
+              "log_loss": 0.6923815623790481,
+              "brier": 0.24961553226546984,
+              "roc_auc": 0.5231693293647037,
+              "accuracy_ties_half": 0.5181998676373263,
+              "ties": 0,
+              "mean_probability": 0.48511422767642753,
+              "observed_blue_win_rate": 0.4884182660489742
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5109566176739424,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5047916193667971,
+          "small_group_warning": false
+        },
+        {
+          "lower": 0.25,
+          "upper": 0.5,
+          "n": 2547,
+          "mean_absolute_gap": 0.37048331621416275,
+          "blue_win_rate": 0.5013741656851197,
+          "stronger_side_accuracy_half_ties": 0.525323910482921,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 2547,
+              "log_loss": 0.6918198521981285,
+              "brier": 0.2493367903566041,
+              "roc_auc": 0.5317556527047275,
+              "accuracy_ties_half": 0.525323910482921,
+              "ties": 0,
+              "mean_probability": 0.4995910448933445,
+              "observed_blue_win_rate": 0.5013741656851197
+            },
+            "coverage_role": {
+              "n": 2547,
+              "log_loss": 0.6935872238161892,
+              "brier": 0.2502199959244012,
+              "roc_auc": 0.49411946059600803,
+              "accuracy_ties_half": 0.49352179034157834,
+              "ties": 0,
+              "mean_probability": 0.4994795891683127,
+              "observed_blue_win_rate": 0.5013741656851197
+            },
+            "coverage_w50_histgb": {
+              "n": 2547,
+              "log_loss": 0.6949704513849307,
+              "brier": 0.25089693344301256,
+              "roc_auc": 0.5110017326534262,
+              "accuracy_ties_half": 0.5072634471927758,
+              "ties": 0,
+              "mean_probability": 0.48312733427904947,
+              "observed_blue_win_rate": 0.5013741656851197
+            },
+            "neutral": {
+              "n": 2547,
+              "log_loss": 0.6931471805599454,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 2547,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.5013741656851197
+            },
+            "train_prevalence": {
+              "n": 2547,
+              "log_loss": 0.693157455688085,
+              "brier": 0.25000513755113846,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.4986258343148803,
+              "ties": 0,
+              "mean_probability": 0.498723527560314,
+              "observed_blue_win_rate": 0.5013741656851197
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 2547,
+              "log_loss": 0.6917634317915737,
+              "brier": 0.24930855479307998,
+              "roc_auc": 0.5317556527047275,
+              "accuracy_ties_half": 0.525323910482921,
+              "ties": 0,
+              "mean_probability": 0.5014648731193986,
+              "observed_blue_win_rate": 0.5013741656851197
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 2547,
+              "log_loss": 0.691565744655295,
+              "brier": 0.2492171846810715,
+              "roc_auc": 0.532951245229037,
+              "accuracy_ties_half": 0.5080486847271299,
+              "ties": 0,
+              "mean_probability": 0.48890379286635016,
+              "observed_blue_win_rate": 0.5013741656851197
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 2547,
+              "log_loss": 0.6916452724107146,
+              "brier": 0.24925535442721414,
+              "roc_auc": 0.532951245229037,
+              "accuracy_ties_half": 0.5060855908912446,
+              "ties": 0,
+              "mean_probability": 0.48480219296327615,
+              "observed_blue_win_rate": 0.5013741656851197
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5337669472702344,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5163584887368385,
+          "small_group_warning": false
+        },
+        {
+          "lower": 0.5,
+          "upper": 1,
+          "n": 2934,
+          "mean_absolute_gap": 0.7100397600577528,
+          "blue_win_rate": 0.4832992501704158,
+          "stronger_side_accuracy_half_ties": 0.5729379686434901,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 2934,
+              "log_loss": 0.6813634080471864,
+              "brier": 0.24413785553200235,
+              "roc_auc": 0.5876201569716164,
+              "accuracy_ties_half": 0.5729379686434901,
+              "ties": 0,
+              "mean_probability": 0.49465656338642533,
+              "observed_blue_win_rate": 0.4832992501704158
+            },
+            "coverage_role": {
+              "n": 2934,
+              "log_loss": 0.6930371106830336,
+              "brier": 0.24994492909704158,
+              "roc_auc": 0.5090468942469791,
+              "accuracy_ties_half": 0.505453306066803,
+              "ties": 0,
+              "mean_probability": 0.49947131830097197,
+              "observed_blue_win_rate": 0.4832992501704158
+            },
+            "coverage_w50_histgb": {
+              "n": 2934,
+              "log_loss": 0.6933954670986676,
+              "brier": 0.25011139996915294,
+              "roc_auc": 0.5185061739191921,
+              "accuracy_ties_half": 0.5276073619631901,
+              "ties": 0,
+              "mean_probability": 0.4831100909946677,
+              "observed_blue_win_rate": 0.4832992501704158
+            },
+            "neutral": {
+              "n": 2934,
+              "log_loss": 0.6931471805599454,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 2934,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.4832992501704158
+            },
+            "train_prevalence": {
+              "n": 2934,
+              "log_loss": 0.6930651669615698,
+              "brier": 0.2499589932881301,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5167007498295841,
+              "ties": 0,
+              "mean_probability": 0.4987235275603139,
+              "observed_blue_win_rate": 0.4832992501704158
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 2934,
+              "log_loss": 0.6816275946681437,
+              "brier": 0.24426716198437004,
+              "roc_auc": 0.5876201569716164,
+              "accuracy_ties_half": 0.5729379686434901,
+              "ties": 0,
+              "mean_probability": 0.496747113548584,
+              "observed_blue_win_rate": 0.4832992501704158
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 2934,
+              "log_loss": 0.6820077087921327,
+              "brier": 0.24445906425505354,
+              "roc_auc": 0.5921189493545109,
+              "accuracy_ties_half": 0.5712338104976141,
+              "ties": 0,
+              "mean_probability": 0.48754254223533383,
+              "observed_blue_win_rate": 0.4832992501704158
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 2934,
+              "log_loss": 0.6830184857632714,
+              "brier": 0.24495877611342237,
+              "roc_auc": 0.5921189493545109,
+              "accuracy_ties_half": 0.5712338104976141,
+              "ties": 0,
+              "mean_probability": 0.48366589117609665,
+              "observed_blue_win_rate": 0.4832992501704158
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5643049064064326,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5304708227244178,
+          "small_group_warning": false
+        },
+        {
+          "lower": 1,
+          "upper": null,
+          "n": 983,
+          "mean_absolute_gap": 1.2676583700276491,
+          "blue_win_rate": 0.43743641912512715,
+          "stronger_side_accuracy_half_ties": 0.6185147507629705,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 983,
+              "log_loss": 0.6634645583724115,
+              "brier": 0.2353392451822495,
+              "roc_auc": 0.6255351360444089,
+              "accuracy_ties_half": 0.6185147507629705,
+              "ties": 0,
+              "mean_probability": 0.475239193710563,
+              "observed_blue_win_rate": 0.43743641912512715
+            },
+            "coverage_role": {
+              "n": 983,
+              "log_loss": 0.6922235737727862,
+              "brier": 0.2495383289548871,
+              "roc_auc": 0.5242819294335337,
+              "accuracy_ties_half": 0.525940996948118,
+              "ties": 0,
+              "mean_probability": 0.4990033485918409,
+              "observed_blue_win_rate": 0.43743641912512715
+            },
+            "coverage_w50_histgb": {
+              "n": 983,
+              "log_loss": 0.689453474601229,
+              "brier": 0.24816876947831312,
+              "roc_auc": 0.5169267000294377,
+              "accuracy_ties_half": 0.5320447609359105,
+              "ties": 0,
+              "mean_probability": 0.48275292812046544,
+              "observed_blue_win_rate": 0.43743641912512715
+            },
+            "neutral": {
+              "n": 983,
+              "log_loss": 0.6931471805599454,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 983,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.43743641912512715
+            },
+            "train_prevalence": {
+              "n": 983,
+              "log_loss": 0.6928309958934891,
+              "brier": 0.2498419080084595,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5625635808748728,
+              "ties": 0,
+              "mean_probability": 0.49872352756031385,
+              "observed_blue_win_rate": 0.43743641912512715
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 983,
+              "log_loss": 0.6639502101738741,
+              "brier": 0.23556650828762046,
+              "roc_auc": 0.6255351360444089,
+              "accuracy_ties_half": 0.6185147507629705,
+              "ties": 0,
+              "mean_probability": 0.4781675719540597,
+              "observed_blue_win_rate": 0.43743641912512715
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 983,
+              "log_loss": 0.6722178630897636,
+              "brier": 0.2396071114484991,
+              "roc_auc": 0.6108499095840867,
+              "accuracy_ties_half": 0.6113936927772126,
+              "ties": 0,
+              "mean_probability": 0.4795446980728988,
+              "observed_blue_win_rate": 0.43743641912512715
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 983,
+              "log_loss": 0.6733806259552835,
+              "brier": 0.24017470391573403,
+              "roc_auc": 0.6108499095840867,
+              "accuracy_ties_half": 0.6093591047812817,
+              "ties": 0,
+              "mean_probability": 0.47696961187343934,
+              "observed_blue_win_rate": 0.43743641912512715
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.6134822662885968,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5486108851102733,
+          "small_group_warning": false
+        }
+      ],
+      "at_least_one_unknown": [
+        {
+          "lower": 0,
+          "upper": 0.25,
+          "n": 13289,
+          "mean_absolute_gap": 0.12124661394121972,
+          "blue_win_rate": 0.5121529084204982,
+          "stronger_side_accuracy_half_ties": 0.50974490179848,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 13289,
+              "log_loss": 0.6926407152361552,
+              "brier": 0.24974683959380017,
+              "roc_auc": 0.5188137795139429,
+              "accuracy_ties_half": 0.5169689216645346,
+              "ties": 0,
+              "mean_probability": 0.4998500044695518,
+              "observed_blue_win_rate": 0.5121529084204982
+            },
+            "coverage_role": {
+              "n": 13289,
+              "log_loss": 0.6931758026019988,
+              "brier": 0.25001435582009107,
+              "roc_auc": 0.5053038646385861,
+              "accuracy_ties_half": 0.5004138761381594,
+              "ties": 0,
+              "mean_probability": 0.49859459512508936,
+              "observed_blue_win_rate": 0.5121529084204982
+            },
+            "coverage_w50_histgb": {
+              "n": 13289,
+              "log_loss": 0.69640053624842,
+              "brier": 0.25161470106393075,
+              "roc_auc": 0.49801957233568533,
+              "accuracy_ties_half": 0.4993603732410264,
+              "ties": 0,
+              "mean_probability": 0.49278583917202534,
+              "observed_blue_win_rate": 0.5121529084204982
+            },
+            "neutral": {
+              "n": 13289,
+              "log_loss": 0.6931471805599454,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 13289,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.5121529084204982
+            },
+            "train_prevalence": {
+              "n": 13289,
+              "log_loss": 0.6932124908797942,
+              "brier": 0.25003265508721084,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.48784709157950185,
+              "ties": 0,
+              "mean_probability": 0.49872352756031385,
+              "observed_blue_win_rate": 0.5121529084204982
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 13289,
+              "log_loss": 0.6925574130062783,
+              "brier": 0.2497052157925275,
+              "roc_auc": 0.5188137795139429,
+              "accuracy_ties_half": 0.5166679208367823,
+              "ties": 0,
+              "mean_probability": 0.5017177594946053,
+              "observed_blue_win_rate": 0.5121529084204982
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 13289,
+              "log_loss": 0.6929542361904244,
+              "brier": 0.2498955583739052,
+              "roc_auc": 0.5256384846844404,
+              "accuracy_ties_half": 0.5172699224922869,
+              "ties": 0,
+              "mean_probability": 0.5012481987149774,
+              "observed_blue_win_rate": 0.5121529084204982
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 13289,
+              "log_loss": 0.6928781347254495,
+              "brier": 0.24986100256471638,
+              "roc_auc": 0.5256384846844404,
+              "accuracy_ties_half": 0.5178719241477914,
+              "ties": 0,
+              "mean_probability": 0.4951414198294542,
+              "observed_blue_win_rate": 0.5121529084204982
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5108191416249139,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5064273050529673,
+          "small_group_warning": false
+        },
+        {
+          "lower": 0.25,
+          "upper": 0.5,
+          "n": 10258,
+          "mean_absolute_gap": 0.36827240568310887,
+          "blue_win_rate": 0.4985377266523689,
+          "stronger_side_accuracy_half_ties": 0.5346071358939365,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 10258,
+              "log_loss": 0.6905144056561869,
+              "brier": 0.2486851903389181,
+              "roc_auc": 0.5415832776308258,
+              "accuracy_ties_half": 0.5345096510040943,
+              "ties": 0,
+              "mean_probability": 0.4996273571906652,
+              "observed_blue_win_rate": 0.4985377266523689
+            },
+            "coverage_role": {
+              "n": 10258,
+              "log_loss": 0.6932362598600731,
+              "brier": 0.2500444894124304,
+              "roc_auc": 0.503826861097308,
+              "accuracy_ties_half": 0.5025346071358939,
+              "ties": 0,
+              "mean_probability": 0.49874898504421666,
+              "observed_blue_win_rate": 0.4985377266523689
+            },
+            "coverage_w50_histgb": {
+              "n": 10258,
+              "log_loss": 0.6953894271891078,
+              "brier": 0.25111329504265134,
+              "roc_auc": 0.5025899575221497,
+              "accuracy_ties_half": 0.49873269643205304,
+              "ties": 0,
+              "mean_probability": 0.49308895836021144,
+              "observed_blue_win_rate": 0.4985377266523689
+            },
+            "neutral": {
+              "n": 10258,
+              "log_loss": 0.6931471805599454,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 10258,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.4985377266523689
+            },
+            "train_prevalence": {
+              "n": 10258,
+              "log_loss": 0.6931429731116128,
+              "brier": 0.24999789627863417,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5014622733476312,
+              "ties": 0,
+              "mean_probability": 0.498723527560314,
+              "observed_blue_win_rate": 0.4985377266523689
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 10258,
+              "log_loss": 0.6905429381557143,
+              "brier": 0.24869936068886553,
+              "roc_auc": 0.5415832776308258,
+              "accuracy_ties_half": 0.5343146812244102,
+              "ties": 0,
+              "mean_probability": 0.5014992273430967,
+              "observed_blue_win_rate": 0.4985377266523689
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 10258,
+              "log_loss": 0.6917358961843675,
+              "brier": 0.24929109022318333,
+              "roc_auc": 0.5348303432896371,
+              "accuracy_ties_half": 0.5290504971729382,
+              "ties": 0,
+              "mean_probability": 0.500192765015792,
+              "observed_blue_win_rate": 0.4985377266523689
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 10258,
+              "log_loss": 0.6914379782849819,
+              "brier": 0.2491451726424068,
+              "roc_auc": 0.5348303432896371,
+              "accuracy_ties_half": 0.5285630727237278,
+              "ties": 0,
+              "mean_probability": 0.49426231099659457,
+              "observed_blue_win_rate": 0.4985377266523689
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5332487100939686,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5192690494513046,
+          "small_group_warning": false
+        },
+        {
+          "lower": 0.5,
+          "upper": 1,
+          "n": 9190,
+          "mean_absolute_gap": 0.6902721390080835,
+          "blue_win_rate": 0.503373231773667,
+          "stronger_side_accuracy_half_ties": 0.5541893362350381,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 9190,
+              "log_loss": 0.6867246024715278,
+              "brier": 0.24679730531312977,
+              "roc_auc": 0.5658574236311699,
+              "accuracy_ties_half": 0.5541893362350381,
+              "ties": 0,
+              "mean_probability": 0.4981841640236884,
+              "observed_blue_win_rate": 0.503373231773667
+            },
+            "coverage_role": {
+              "n": 9190,
+              "log_loss": 0.6931329968951699,
+              "brier": 0.24999290436903784,
+              "roc_auc": 0.5069182284485094,
+              "accuracy_ties_half": 0.49912948857453754,
+              "ties": 0,
+              "mean_probability": 0.49856897041745557,
+              "observed_blue_win_rate": 0.503373231773667
+            },
+            "coverage_w50_histgb": {
+              "n": 9190,
+              "log_loss": 0.6950712683665613,
+              "brier": 0.25095395461261555,
+              "roc_auc": 0.506238483433764,
+              "accuracy_ties_half": 0.49956474428726877,
+              "ties": 0,
+              "mean_probability": 0.49264031843170764,
+              "observed_blue_win_rate": 0.503373231773667
+            },
+            "neutral": {
+              "n": 9190,
+              "log_loss": 0.6931471805599454,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 9190,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.503373231773667
+            },
+            "train_prevalence": {
+              "n": 9190,
+              "log_loss": 0.6931676627213285,
+              "brier": 0.25001024105667274,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.49662676822633295,
+              "ties": 0,
+              "mean_probability": 0.49872352756031396,
+              "observed_blue_win_rate": 0.503373231773667
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 9190,
+              "log_loss": 0.6866223942325568,
+              "brier": 0.24674694376237602,
+              "roc_auc": 0.5658574236311699,
+              "accuracy_ties_half": 0.5541893362350381,
+              "ties": 0,
+              "mean_probability": 0.5001059777722997,
+              "observed_blue_win_rate": 0.503373231773667
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 9190,
+              "log_loss": 0.6872078289695126,
+              "brier": 0.24703348367861958,
+              "roc_auc": 0.5646853057424541,
+              "accuracy_ties_half": 0.5522306855277476,
+              "ties": 0,
+              "mean_probability": 0.4984422440676863,
+              "observed_blue_win_rate": 0.503373231773667
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 9190,
+              "log_loss": 0.6874968911023109,
+              "brier": 0.24717941580943198,
+              "roc_auc": 0.5646853057424541,
+              "accuracy_ties_half": 0.5502720348204571,
+              "ties": 0,
+              "mean_probability": 0.49280657096242464,
+              "observed_blue_win_rate": 0.503373231773667
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.5623970304172368,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5340208888163709,
+          "small_group_warning": false
+        },
+        {
+          "lower": 1,
+          "upper": null,
+          "n": 1985,
+          "mean_absolute_gap": 1.2470762109671827,
+          "blue_win_rate": 0.48866498740554154,
+          "stronger_side_accuracy_half_ties": 0.5869017632241813,
+          "zero_gap_matches": 0,
+          "metrics": {
+            "coverage_role_performance": {
+              "n": 1985,
+              "log_loss": 0.6784164378543592,
+              "brier": 0.24265094890538497,
+              "roc_auc": 0.5947641054288761,
+              "accuracy_ties_half": 0.5869017632241813,
+              "ties": 0,
+              "mean_probability": 0.4859076765518829,
+              "observed_blue_win_rate": 0.48866498740554154
+            },
+            "coverage_role": {
+              "n": 1985,
+              "log_loss": 0.6927164108296404,
+              "brier": 0.24978470091520388,
+              "roc_auc": 0.5148250469757758,
+              "accuracy_ties_half": 0.5042821158690176,
+              "ties": 0,
+              "mean_probability": 0.49841386681456123,
+              "observed_blue_win_rate": 0.48866498740554154
+            },
+            "coverage_w50_histgb": {
+              "n": 1985,
+              "log_loss": 0.6923031636837514,
+              "brier": 0.24957404238209205,
+              "roc_auc": 0.5257366309481489,
+              "accuracy_ties_half": 0.5138539042821159,
+              "ties": 0,
+              "mean_probability": 0.4928096458775756,
+              "observed_blue_win_rate": 0.48866498740554154
+            },
+            "neutral": {
+              "n": 1985,
+              "log_loss": 0.6931471805599453,
+              "brier": 0.25,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5,
+              "ties": 1985,
+              "mean_probability": 0.5,
+              "observed_blue_win_rate": 0.48866498740554154
+            },
+            "train_prevalence": {
+              "n": 1985,
+              "log_loss": 0.6930925638838868,
+              "brier": 0.2499726917195286,
+              "roc_auc": 0.5,
+              "accuracy_ties_half": 0.5113350125944585,
+              "ties": 0,
+              "mean_probability": 0.49872352756031385,
+              "observed_blue_win_rate": 0.48866498740554154
+            },
+            "coverage_role_performance_calibrated": {
+              "n": 1985,
+              "log_loss": 0.677931826316168,
+              "brier": 0.24242378821655552,
+              "roc_auc": 0.5947641054288761,
+              "accuracy_ties_half": 0.5869017632241813,
+              "ties": 0,
+              "mean_probability": 0.48833636169476846,
+              "observed_blue_win_rate": 0.48866498740554154
+            },
+            "full_w50_histgb_calibrated": {
+              "n": 1985,
+              "log_loss": 0.6803357636486134,
+              "brier": 0.24362747180154337,
+              "roc_auc": 0.5902315778782184,
+              "accuracy_ties_half": 0.5788413098236775,
+              "ties": 0,
+              "mean_probability": 0.49088804053660445,
+              "observed_blue_win_rate": 0.48866498740554154
+            },
+            "v1_7_full_w50_histgb": {
+              "n": 1985,
+              "log_loss": 0.6809640788968156,
+              "brier": 0.2439375563554094,
+              "roc_auc": 0.5902315778782184,
+              "accuracy_ties_half": 0.5748110831234257,
+              "ties": 0,
+              "mean_probability": 0.4864865420972675,
+              "observed_blue_win_rate": 0.48866498740554154
+            }
+          },
+          "coverage_role_performance_mean_probability_for_higher_rated_side": 0.6104773377692847,
+          "v1_7_full_w50_histgb_mean_probability_for_higher_rated_side": 0.5526405928847947,
+          "small_group_warning": false
+        }
+      ]
+    },
+    "individual_criterion_benchmarks": {
+      "performance_logit_component": {
+        "gold_pm": {
+          "n": 354929,
+          "spearman": 0.17747936559590538
+        },
+        "xp_pm": {
+          "n": 354929,
+          "spearman": 0.10340471342618911
+        },
+        "damage_pm": {
+          "n": 354929,
+          "spearman": 0.14279010183162308
+        },
+        "vision_pm": {
+          "n": 354929,
+          "spearman": 0.1678901068512573
+        },
+        "survival_pm": {
+          "n": 354929,
+          "spearman": 0.03140466207089842
+        },
+        "equal_weight_composite": {
+          "n": 354929,
+          "spearman": 0.18329397170001305
+        }
+      },
+      "elo": {
+        "gold_pm": {
+          "n": 354929,
+          "spearman": 0.01656095928641294
+        },
+        "xp_pm": {
+          "n": 354929,
+          "spearman": 0.003095552512380608
+        },
+        "damage_pm": {
+          "n": 354929,
+          "spearman": -0.00422096307077881
+        },
+        "vision_pm": {
+          "n": 354929,
+          "spearman": 0.06013700173626562
+        },
+        "survival_pm": {
+          "n": 354929,
+          "spearman": 0.0016449138954653098
+        },
+        "equal_weight_composite": {
+          "n": 354929,
+          "spearman": 0.02274859034845395
+        }
+      },
+      "historical_win_proxy": {
+        "gold_pm": {
+          "n": 354929,
+          "spearman": 0.01245140913907942
+        },
+        "xp_pm": {
+          "n": 354929,
+          "spearman": 0.005641834978765312
+        },
+        "damage_pm": {
+          "n": 354929,
+          "spearman": 0.0042172753293439605
+        },
+        "vision_pm": {
+          "n": 354929,
+          "spearman": 0.0314856553538387
+        },
+        "survival_pm": {
+          "n": 354929,
+          "spearman": -0.0023228595636661073
+        },
+        "equal_weight_composite": {
+          "n": 354929,
+          "spearman": 0.015068673091318518
+        }
+      }
+    },
+    "team_context_associations": {
+      "win": {
+        "pooled": {
+          "n": 354929,
+          "players": 193372,
+          "coefficients": {
+            "own_score": 0.017693829805473543,
+            "ally_mean_score": 0.06563282490888757,
+            "opponent_mean_score": -0.08842632550349097,
+            "own_log_history": 0.0010489254923887123,
+            "ally_known_fraction": 0.03792743392408915,
+            "opponent_known_fraction": -0.04417928016994489,
+            "blue_side": 0.002484544701278133
+          },
+          "r_squared_descriptive": 0.00936452947097366,
+          "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+        },
+        "within_player_min_5": {
+          "n": 91156,
+          "players": 7257,
+          "coefficients": {
+            "own_score": 0.007501898635504492,
+            "ally_mean_score": 0.04939808336944048,
+            "opponent_mean_score": -0.10094654159670396,
+            "own_log_history": -0.04987171562244903,
+            "ally_known_fraction": 0.031061154270347557,
+            "opponent_known_fraction": -0.04239698352368951,
+            "blue_side": -0.007123162344380682
+          },
+          "r_squared_descriptive": 0.008878820411659993,
+          "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+        }
+      },
+      "realized_composite": {
+        "pooled": {
+          "n": 354929,
+          "players": 193372,
+          "coefficients": {
+            "own_score": 0.12347095009967846,
+            "ally_mean_score": 0.04814511476882235,
+            "opponent_mean_score": -0.016392351761600255,
+            "own_log_history": 0.0016726260191748477,
+            "ally_known_fraction": 0.014515586082801322,
+            "opponent_known_fraction": -0.027107406082129276,
+            "blue_side": -0.001575780703687923
+          },
+          "r_squared_descriptive": 0.04260335311862429,
+          "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+        },
+        "within_player_min_5": {
+          "n": 91156,
+          "players": 7257,
+          "coefficients": {
+            "own_score": -0.13181610880041397,
+            "ally_mean_score": -0.012355660920142151,
+            "opponent_mean_score": -0.09479791113057563,
+            "own_log_history": -0.06911518989884953,
+            "ally_known_fraction": 0.014163144938471714,
+            "opponent_known_fraction": 0.0037582488792443154,
+            "blue_side": -0.007925663747795403
+          },
+          "r_squared_descriptive": 0.013722306919249694,
+          "warning": "No inferential standard errors; correlated observations and unmeasured confounding."
+        }
+      }
+    },
+    "own_context_cells": [
+      {
+        "own_range": [
+          null,
+          -0.5
+        ],
+        "context_range": [
+          null,
+          -0.25
+        ],
+        "n": 35407,
+        "mean_win": 0.43211794277967636,
+        "mean_realized_composite": -0.1978349357904525,
+        "mean_ally_known_fraction": 0.826411444064733,
+        "mean_opponent_known_fraction": 0.7929900867060186,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          null,
+          -0.5
+        ],
+        "context_range": [
+          -0.25,
+          0.25
+        ],
+        "n": 37108,
+        "mean_win": 0.4845855341166325,
+        "mean_realized_composite": -0.15039880230676436,
+        "mean_ally_known_fraction": 0.7807076641155546,
+        "mean_opponent_known_fraction": 0.7786137760051741,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          null,
+          -0.5
+        ],
+        "context_range": [
+          0.25,
+          null
+        ],
+        "n": 36837,
+        "mean_win": 0.5371772945679616,
+        "mean_realized_composite": -0.15410662500990321,
+        "mean_ally_known_fraction": 0.7954095067459348,
+        "mean_opponent_known_fraction": 0.8136330320058637,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          -0.5,
+          0.5
+        ],
+        "context_range": [
+          null,
+          -0.25
+        ],
+        "n": 46190,
+        "mean_win": 0.45670058454210866,
+        "mean_realized_composite": -0.026046841264783342,
+        "mean_ally_known_fraction": 0.8275709027928123,
+        "mean_opponent_known_fraction": 0.8106906256765535,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          -0.5,
+          0.5
+        ],
+        "context_range": [
+          -0.25,
+          0.25
+        ],
+        "n": 50898,
+        "mean_win": 0.5025541278635702,
+        "mean_realized_composite": 0.005550783741659918,
+        "mean_ally_known_fraction": 0.7901440135172305,
+        "mean_opponent_known_fraction": 0.7881095524382097,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          -0.5,
+          0.5
+        ],
+        "context_range": [
+          0.25,
+          null
+        ],
+        "n": 46671,
+        "mean_win": 0.5484347881982388,
+        "mean_realized_composite": 0.018880724509991457,
+        "mean_ally_known_fraction": 0.8185489918793255,
+        "mean_opponent_known_fraction": 0.8209466263846928,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          0.5,
+          null
+        ],
+        "context_range": [
+          null,
+          -0.25
+        ],
+        "n": 34151,
+        "mean_win": 0.4759157857749407,
+        "mean_realized_composite": 0.11308441247193853,
+        "mean_ally_known_fraction": 0.8632250885772013,
+        "mean_opponent_known_fraction": 0.8495505256068636,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          0.5,
+          null
+        ],
+        "context_range": [
+          -0.25,
+          0.25
+        ],
+        "n": 35150,
+        "mean_win": 0.5151635846372689,
+        "mean_realized_composite": 0.12590111941506962,
+        "mean_ally_known_fraction": 0.8266714082503556,
+        "mean_opponent_known_fraction": 0.8249559032716927,
+        "small_group_warning": false
+      },
+      {
+        "own_range": [
+          0.5,
+          null
+        ],
+        "context_range": [
+          0.25,
+          null
+        ],
+        "n": 32517,
+        "mean_win": 0.5634283605498662,
+        "mean_realized_composite": 0.1475036491587206,
+        "mean_ally_known_fraction": 0.8609650336746932,
+        "mean_opponent_known_fraction": 0.8516037764861458,
+        "small_group_warning": false
+      }
+    ]
+  },
+  "predictive_models_refitted": 0,
+  "calibrators_refitted": 0,
+  "descriptive_regressions_attempted": 4,
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "test_metrics_computed": true,
+  "validated_skill_scores": false,
+  "causal_team_influence_established": false,
+  "matchmaking_fairness_validated": false,
+  "limitations": [
+    "Chronological held-out evaluation, not independent players or random sample. Rolling history includes earlier completed held-out matches.",
+    "Block bootstrap intervals are dependence sensitivity only; no multiplicity adjustment or equivalence test.",
+    "Elo advances through eligible calibration and earlier completed test games with fixed update rules, no fitted parameters. Purged matches excluded.",
+    "Role-relative realized criteria are not skill ground truth. Team context and within-player regressions are descriptive, not causal. Unknown player scores are neutral placeholders.",
+    "Net Impact is separate retrospective pilot; no joint evaluation. No further tuning using these test results."
+  ]
+}

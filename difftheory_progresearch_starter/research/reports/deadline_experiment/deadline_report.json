@@ -28,9 +28,9 @@
         "full_log_loss": 0.6931982780702495,
         "net_log_loss_improvement": -5.109751030418774e-05,
         "signed_group_improvement": {
-          "individual": -0.0030644437738143594,
+          "individual": -0.003064443773814362,
           "teammates": 0.005986917142269807,
-          "opponents": -0.002973570878759647
+          "opponents": -0.0029735708787596506
         },
         "percent_of_improvement": null,
         "note": "Fixed-model masking attribution on focal observations. Not causal; group sizes differ; percentages withheld for nonpositive total or negative components."
@@ -106,9 +106,9 @@
         "full_log_loss": 0.7273462257897979,
         "net_log_loss_improvement": -0.03419904522985262,
         "signed_group_improvement": {
-          "individual": -0.026647773486308996,
-          "teammates": -0.0044438434528062815,
-          "opponents": -0.0031074282907373268
+          "individual": -0.026647773486308993,
+          "teammates": -0.004443843452806283,
+          "opponents": -0.0031074282907373302
         },
         "percent_of_improvement": null,
         "note": "Fixed-model masking attribution on focal observations. Not causal; group sizes differ; percentages withheld for nonpositive total or negative components."

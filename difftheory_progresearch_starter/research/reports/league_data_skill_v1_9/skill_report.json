@@ -1,0 +1,207 @@
+{
+  "experiment": "V1_9_ADDITIVE_PLAYER_RATING_PROXY_NOT_VALIDATED_SKILL",
+  "source_model_report_sha256": "66ba510de945791bf6259cb66ef834b1cf87d70d722070de2735e231d19d1800",
+  "source_feature_report_sha256": "cb6afffaf1ed86f888778722cb4b14cf94e58c0c0d5f228d7ea5431d91a32aec",
+  "source_canonical_report_sha256": "f0fc52789a1aa0f8b648fbd00c279b1c999ffc6922a0b71ba715a9fd2e73c343",
+  "source_player_features_sha256": "c60d41ebbfbbaf0303127881953b6ad8c05c5cfbcf000c71adbe2b96c0c8feee",
+  "source_canonical_sha256": "fe6a54c67327bf04cc0dd0022d8d0d3dca53eed1c40127a4906084c53d60b53e",
+  "train_matches": 200161,
+  "selection_matches": 28987,
+  "calibration_matches_reserved": 14618,
+  "test_matches_reserved": 44208,
+  "models": {
+    "neutral": {
+      "n": 28987,
+      "log_loss": 0.6931471805599452,
+      "brier": 0.25,
+      "roc_auc": 0.5,
+      "accuracy_ties_half": 0.5,
+      "ties": 28987,
+      "mean_probability": 0.5,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "train_prevalence": {
+      "n": 28987,
+      "log_loss": 0.6931241057304076,
+      "brier": 0.24998846260852647,
+      "roc_auc": 0.5,
+      "accuracy_ties_half": 0.505157484389554,
+      "ties": 0,
+      "mean_probability": 0.49872352756031385,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "elo_fixed": {
+      "n": 28987,
+      "log_loss": 0.6957868446031394,
+      "brier": 0.25131092002172706,
+      "roc_auc": 0.4985458428158493,
+      "accuracy_ties_half": 0.5003967295684272,
+      "ties": 0,
+      "mean_probability": 0.4982387050465715,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "coverage_role": {
+      "n": 28987,
+      "log_loss": 0.6929871555155422,
+      "brier": 0.24991999612677854,
+      "roc_auc": 0.5096727519309825,
+      "accuracy_ties_half": 0.5091247800738262,
+      "ties": 0,
+      "mean_probability": 0.4987874095654134,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "coverage_role_win": {
+      "n": 28987,
+      "log_loss": 0.6930702863166,
+      "brier": 0.24996154911169804,
+      "roc_auc": 0.5076502722406206,
+      "accuracy_ties_half": 0.5057439541863594,
+      "ties": 0,
+      "mean_probability": 0.4988186649056612,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "coverage_role_elo": {
+      "n": 28987,
+      "log_loss": 0.6931201658107438,
+      "brier": 0.2499863902124955,
+      "roc_auc": 0.508470562008256,
+      "accuracy_ties_half": 0.5065029150998723,
+      "ties": 0,
+      "mean_probability": 0.498864932125311,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "coverage_role_performance": {
+      "n": 28987,
+      "log_loss": 0.689645182991523,
+      "brier": 0.24826183075549887,
+      "roc_auc": 0.5459061087989712,
+      "accuracy_ties_half": 0.5327905612860938,
+      "ties": 0,
+      "mean_probability": 0.49838951960197075,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "combined": {
+      "n": 28987,
+      "log_loss": 0.6898721298416435,
+      "brier": 0.24837104997657758,
+      "roc_auc": 0.5458974151833531,
+      "accuracy_ties_half": 0.529340738951944,
+      "ties": 0,
+      "mean_probability": 0.49852517945202757,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "v1_7_full_w50_histgb": {
+      "n": 28987,
+      "log_loss": 0.6896444730699895,
+      "brier": 0.24825556491528694,
+      "roc_auc": 0.5464593674498615,
+      "accuracy_ties_half": 0.5326525683927278,
+      "ties": 0,
+      "mean_probability": 0.49524501782244573,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "v1_7_full_w20_logistic": {
+      "n": 28987,
+      "log_loss": 0.6898657519026234,
+      "brier": 0.24836562774605103,
+      "roc_auc": 0.5466027978245127,
+      "accuracy_ties_half": 0.5327215648394108,
+      "ties": 0,
+      "mean_probability": 0.49839084239992554,
+      "observed_blue_win_rate": 0.49484251561044607
+    },
+    "v1_7_coverage_w50_histgb": {
+      "n": 28987,
+      "log_loss": 0.6929984120967354,
+      "brier": 0.24992546363184764,
+      "roc_auc": 0.5114933312064922,
+      "accuracy_ties_half": 0.5081933280436057,
+      "ties": 0,
+      "mean_probability": 0.4973801909046368,
+      "observed_blue_win_rate": 0.49484251561044607
+    }
+  },
+  "future_realized_role_relative_proxy_correlations": {
+    "gold_pm": {
+      "n": 222953,
+      "spearman": 0.17156662060791344
+    },
+    "xp_pm": {
+      "n": 222953,
+      "spearman": 0.09706755439143104
+    },
+    "damage_pm": {
+      "n": 222953,
+      "spearman": 0.13724374506095421
+    },
+    "vision_pm": {
+      "n": 222953,
+      "spearman": 0.16916790318387584
+    },
+    "survival_pm": {
+      "n": 222953,
+      "spearman": 0.029511705260493324
+    },
+    "equal_weight_composite": {
+      "n": 222953,
+      "spearman": 0.1781721909639899
+    }
+  },
+  "weights": {
+    "cs_pm": 0.2539797811198094,
+    "gold_pm": 0.29022028377489817,
+    "xp_pm": -0.2991869245930667,
+    "kill_participation": 0.38415828475789326,
+    "kills_pm": 0.05826588210026144,
+    "deaths_pm": -0.3110310392979525,
+    "assists_pm": -0.11480124166076507,
+    "damage_pm": 0.5809336737318527,
+    "vision_pm": 0.19927694627143647,
+    "wards_placed_pm": 0.007059240646911928,
+    "wards_killed_pm": -0.02204226839298535,
+    "cc_pm": 0.1707251717697894,
+    "heal_pm": 0.06698589920185201,
+    "shield_pm": 0.1392121330564559,
+    "turrets_pm": -0.16004015704136754,
+    "dragons_pm": -0.0879588409149965,
+    "barons_pm": -0.11061745604576481
+  },
+  "score_scale": 0.36258601704610277,
+  "selection_rating_quantiles_known": {
+    "p05": 1.4474266966889502,
+    "p25": 3.3481531993148375,
+    "p50": 5.341849639878319,
+    "p75": 7.543388977502275,
+    "p95": 9.625233560107473
+  },
+  "selection_unknown_profiles": 66917,
+  "repeat_profile_pairs": 89558,
+  "adjacent_score_spearman_descriptive": 0.9516093449202917,
+  "files": [
+    {
+      "name": "selection_player_ratings_LOCAL_ONLY.parquet",
+      "sha256": "e52eedbc0f9c9c97e596a58f11613e100c2ab8e2652d7bc05d99ea64673fdf45"
+    },
+    {
+      "name": "selection_predictions_LOCAL_ONLY.parquet",
+      "sha256": "d2d3c729cddb9a32ec6fdb2e76a971a31f177e6cb568911b46f925cab23585ba"
+    },
+    {
+      "name": "rating_models_LOCAL_ONLY.joblib",
+      "sha256": "74ae14c2feec2d8b798993370afb012fb8ad09bc11d34005f1f8e4477e4e63a7"
+    }
+  ],
+  "models_fitted": 5,
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "calibration_or_test_outcomes_read": false,
+  "validated_skill_scores": false,
+  "limitations": [
+    "Role-mixture adjustment uses historical role fractions, not actual role-specific per-game normalization.",
+    "Rating is a performance-derived additive outcome-model component, not independently measured skill or causal individual contribution.",
+    "Known profiles shrink toward neutral with n/(n+5); 1\u201310 is an illustrative normal-CDF display scale, not a rank percentile or calibrated skill probability.",
+    "Elo uses eligible completed development matches only; purged matches are excluded, unlike some rolling features. Updates at equal timestamps are not visible at prediction time.",
+    "Selection outcomes reused for model comparisons; repeated histories and players correlate observations. Adjacent score correlation is not independent reliability.",
+    "Realized target-game role and stats are used only for retrospective criterion correlations, not predictions. These outcomes are themselves affected by team context; no independent rank ground truth, Net Impact or fairness inference."
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "experiment": "SEPARATE_NET_IMPACT_RETROSPECTIVE_PILOT_NOT_CONFIRMATORY_ABLATION",
+  "cache_version": "difftheory-1.3.1-impact-exact",
+  "cache_validation": {
+    "files": 355,
+    "passed_original_validator": 340,
+    "all_ten_scores_valid": 340,
+    "missing_valid_roster": 15
+  },
+  "database_matches_read": 6216,
+  "invalid_or_ineligible_matches": 286,
+  "pilot_csv_warning": null,
+  "results": {
+    "valid_ranked_targets": 5930,
+    "targets_with_any_cached_history": 607,
+    "minimum_cached_games_per_player_distribution": {
+      "0": 5928,
+      "17": 2
+    },
+    "primary_all_ten_at_least_one": {
+      "matches": 2,
+      "observed_blue_win_rate": 0.5,
+      "mean_known_players": 10,
+      "mean_cached_player_games": 192.5,
+      "metrics": {
+        "neutral": {
+          "correct": 0,
+          "wrong": 0,
+          "ties": 2,
+          "accuracy_ties_half": 0.5
+        },
+        "coverage_count": {
+          "correct": 1,
+          "wrong": 0,
+          "ties": 1,
+          "accuracy_ties_half": 0.75
+        },
+        "historical_win": {
+          "correct": 1,
+          "wrong": 1,
+          "ties": 0,
+          "accuracy_ties_half": 0.5
+        },
+        "unweighted_combat": {
+          "correct": 2,
+          "wrong": 0,
+          "ties": 0,
+          "accuracy_ties_half": 1.0
+        },
+        "conventional_vote": {
+          "correct": 1,
+          "wrong": 0,
+          "ties": 1,
+          "accuracy_ties_half": 0.75
+        },
+        "net_impact": {
+          "correct": 2,
+          "wrong": 0,
+          "ties": 0,
+          "accuracy_ties_half": 1.0
+        },
+        "combined_vote": {
+          "correct": 2,
+          "wrong": 0,
+          "ties": 0,
+          "accuracy_ties_half": 1.0
+        }
+      },
+      "warning": "Descriptive retrospective rules; not fitted or independent. No inferential claim."
+    },
+    "sensitivity_all_ten": {
+      "3": {
+        "matches": 2,
+        "observed_blue_win_rate": 0.5,
+        "mean_known_players": 10,
+        "mean_cached_player_games": 192.5,
+        "metrics": {
+          "neutral": {
+            "correct": 0,
+            "wrong": 0,
+            "ties": 2,
+            "accuracy_ties_half": 0.5
+          },
+          "coverage_count": {
+            "correct": 1,
+            "wrong": 0,
+            "ties": 1,
+            "accuracy_ties_half": 0.75
+          },
+          "historical_win": {
+            "correct": 1,
+            "wrong": 1,
+            "ties": 0,
+            "accuracy_ties_half": 0.5
+          },
+          "unweighted_combat": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          },
+          "conventional_vote": {
+            "correct": 1,
+            "wrong": 0,
+            "ties": 1,
+            "accuracy_ties_half": 0.75
+          },
+          "net_impact": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          },
+          "combined_vote": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          }
+        },
+        "warning": "Descriptive retrospective rules; not fitted or independent. No inferential claim."
+      },
+      "5": {
+        "matches": 2,
+        "observed_blue_win_rate": 0.5,
+        "mean_known_players": 10,
+        "mean_cached_player_games": 192.5,
+        "metrics": {
+          "neutral": {
+            "correct": 0,
+            "wrong": 0,
+            "ties": 2,
+            "accuracy_ties_half": 0.5
+          },
+          "coverage_count": {
+            "correct": 1,
+            "wrong": 0,
+            "ties": 1,
+            "accuracy_ties_half": 0.75
+          },
+          "historical_win": {
+            "correct": 1,
+            "wrong": 1,
+            "ties": 0,
+            "accuracy_ties_half": 0.5
+          },
+          "unweighted_combat": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          },
+          "conventional_vote": {
+            "correct": 1,
+            "wrong": 0,
+            "ties": 1,
+            "accuracy_ties_half": 0.75
+          },
+          "net_impact": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          },
+          "combined_vote": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          }
+        },
+        "warning": "Descriptive retrospective rules; not fitted or independent. No inferential claim."
+      },
+      "10": {
+        "matches": 2,
+        "observed_blue_win_rate": 0.5,
+        "mean_known_players": 10,
+        "mean_cached_player_games": 192.5,
+        "metrics": {
+          "neutral": {
+            "correct": 0,
+            "wrong": 0,
+            "ties": 2,
+            "accuracy_ties_half": 0.5
+          },
+          "coverage_count": {
+            "correct": 1,
+            "wrong": 0,
+            "ties": 1,
+            "accuracy_ties_half": 0.75
+          },
+          "historical_win": {
+            "correct": 1,
+            "wrong": 1,
+            "ties": 0,
+            "accuracy_ties_half": 0.5
+          },
+          "unweighted_combat": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          },
+          "conventional_vote": {
+            "correct": 1,
+            "wrong": 0,
+            "ties": 1,
+            "accuracy_ties_half": 0.75
+          },
+          "net_impact": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          },
+          "combined_vote": {
+            "correct": 2,
+            "wrong": 0,
+            "ties": 0,
+            "accuracy_ties_half": 1.0
+          }
+        },
+        "warning": "Descriptive retrospective rules; not fitted or independent. No inferential claim."
+      },
+      "20": {
+        "matches": 0,
+        "metrics": {},
+        "warning": "Empty subgroup"
+      }
+    },
+    "secondary_at_least_one_known_per_team": {
+      "matches": 26,
+      "observed_blue_win_rate": 0.5384615384615384,
+      "mean_known_players": 3.1923076923076925,
+      "mean_cached_player_games": 31.076923076923077,
+      "metrics": {
+        "neutral": {
+          "correct": 0,
+          "wrong": 0,
+          "ties": 26,
+          "accuracy_ties_half": 0.5
+        },
+        "coverage_count": {
+          "correct": 15,
+          "wrong": 7,
+          "ties": 4,
+          "accuracy_ties_half": 0.6538461538461539
+        },
+        "historical_win": {
+          "correct": 20,
+          "wrong": 4,
+          "ties": 2,
+          "accuracy_ties_half": 0.8076923076923077
+        },
+        "unweighted_combat": {
+          "correct": 18,
+          "wrong": 8,
+          "ties": 0,
+          "accuracy_ties_half": 0.6923076923076923
+        },
+        "conventional_vote": {
+          "correct": 14,
+          "wrong": 0,
+          "ties": 12,
+          "accuracy_ties_half": 0.7692307692307693
+        },
+        "net_impact": {
+          "correct": 16,
+          "wrong": 10,
+          "ties": 0,
+          "accuracy_ties_half": 0.6153846153846154
+        },
+        "combined_vote": {
+          "correct": 16,
+          "wrong": 8,
+          "ties": 2,
+          "accuracy_ties_half": 0.6538461538461539
+        }
+      },
+      "warning": "Descriptive retrospective rules; not fitted or independent. No inferential claim."
+    },
+    "pilot_targets_found": 18,
+    "original_pilot_complete_twenty": {
+      "matches": 0,
+      "metrics": {},
+      "warning": "Empty subgroup"
+    }
+  },
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "models_fitted": 0,
+  "league_data_calibration_or_test_read": false,
+  "limitations": [
+    "Separate 2024-2026 retrospective database, not LeagueData. Cached histories were selected for earlier pilot targets and may encode future availability.",
+    "Histories use up to 20 most recent valid stored same-platform games strictly completed before the target; cached subset only, identical for conventional and impact values.",
+    "Fixed hard classification rules with half-credit ties; no probabilities or trained skill model. Equal-vote combination can abstain.",
+    "Partial coverage secondary subset averages only known players. Coverage and team composition may confound comparisons.",
+    "No independence, causal attribution, or statistical inference; original target pilot already inspected. Cache validation cannot reverify original timelines.",
+    "If scores are rejected by adapter, no scores are reconstructed or imputed."
+  ]
+}

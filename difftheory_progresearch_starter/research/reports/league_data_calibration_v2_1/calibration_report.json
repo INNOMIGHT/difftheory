@@ -1,0 +1,402 @@
+{
+  "experiment": "V2_1_RESERVED_CALIBRATION_NOT_FINAL_TEST",
+  "calibration_matches": 14618,
+  "test_matches_reserved": 44208,
+  "source_hashes": {
+    "model_report": "66ba510de945791bf6259cb66ef834b1cf87d70d722070de2735e231d19d1800",
+    "skill_report": "2b2063894a577c2e92199c2b19f218210caede9a3a882596dd5be801ff0c313e",
+    "team_report": "e937e5e5f17a3e96747910b1ebc524a89d02fcc2bf1a04bdaf5a770da02f561a",
+    "feature_report": "cb6afffaf1ed86f888778722cb4b14cf94e58c0c0d5f228d7ea5431d91a32aec",
+    "canonical_report": "f0fc52789a1aa0f8b648fbd00c279b1c999ffc6922a0b71ba715a9fd2e73c343"
+  },
+  "fixed_split_cutoffs": {
+    "train_cutoff_ms": 1711820903471,
+    "test_cutoff_ms": 1712321827426
+  },
+  "calibration_cutoff_ms": 1712156566844,
+  "selection_replay_verified": true,
+  "calibrators": {
+    "coverage_role_performance": {
+      "intercept": 0.007448619946375248,
+      "slope": 0.9512316478024812,
+      "clip_epsilon": 1e-06
+    },
+    "full_w50_histgb": {
+      "intercept": 0.02834804459862888,
+      "slope": 1.1955965566406292,
+      "clip_epsilon": 1e-06
+    }
+  },
+  "calibration_fit_sample_metrics": {
+    "coverage_role_performance": {
+      "n": 14618,
+      "log_loss": 0.6888258802458797,
+      "brier": 0.24784976545193166,
+      "roc_auc": 0.5518126726447492,
+      "accuracy_ties_half": 0.5361198522369681,
+      "ties": 0,
+      "mean_probability": 0.4979178777457856,
+      "observed_blue_win_rate": 0.4998631823778903
+    },
+    "coverage_role": {
+      "n": 14618,
+      "log_loss": 0.6930345213587198,
+      "brier": 0.24994367853130073,
+      "roc_auc": 0.5083611035314505,
+      "accuracy_ties_half": 0.5054042960733343,
+      "ties": 0,
+      "mean_probability": 0.498809158053129,
+      "observed_blue_win_rate": 0.4998631823778903
+    },
+    "full_w50_histgb": {
+      "n": 14618,
+      "log_loss": 0.6892748455231572,
+      "brier": 0.24806967717584544,
+      "roc_auc": 0.5511246721987862,
+      "accuracy_ties_half": 0.5404980161444795,
+      "ties": 0,
+      "mean_probability": 0.4939863167222464,
+      "observed_blue_win_rate": 0.4998631823778903
+    },
+    "coverage_w50_histgb": {
+      "n": 14618,
+      "log_loss": 0.6935639688369525,
+      "brier": 0.25020430956261897,
+      "roc_auc": 0.5102825217655438,
+      "accuracy_ties_half": 0.5067040634833767,
+      "ties": 0,
+      "mean_probability": 0.4965338496850106,
+      "observed_blue_win_rate": 0.4998631823778903
+    },
+    "neutral": {
+      "n": 14618,
+      "log_loss": 0.6931471805599451,
+      "brier": 0.25,
+      "roc_auc": 0.5,
+      "accuracy_ties_half": 0.5,
+      "ties": 14618,
+      "mean_probability": 0.5,
+      "observed_blue_win_rate": 0.4998631823778903
+    },
+    "train_prevalence": {
+      "n": 14618,
+      "log_loss": 0.6931497407571302,
+      "brier": 0.25000128009404143,
+      "roc_auc": 0.5,
+      "accuracy_ties_half": 0.5001368176221097,
+      "ties": 0,
+      "mean_probability": 0.4987235275603138,
+      "observed_blue_win_rate": 0.4998631823778903
+    },
+    "coverage_role_performance_calibrated": {
+      "n": 14618,
+      "log_loss": 0.6888070102365477,
+      "brier": 0.24784102589981993,
+      "roc_auc": 0.5518126726447492,
+      "accuracy_ties_half": 0.5370775755917362,
+      "ties": 0,
+      "mean_probability": 0.4998631823663849,
+      "observed_blue_win_rate": 0.4998631823778903
+    },
+    "full_w50_histgb_calibrated": {
+      "n": 14618,
+      "log_loss": 0.6890979995037966,
+      "brier": 0.24798182766275345,
+      "roc_auc": 0.5511246721987862,
+      "accuracy_ties_half": 0.5386509782459981,
+      "ties": 0,
+      "mean_probability": 0.49986318217775066,
+      "observed_blue_win_rate": 0.4998631823778903
+    }
+  },
+  "calibration_fit_sample_reliability": {
+    "coverage_role_performance": {
+      "bins": [
+        {
+          "lower": 0.25,
+          "upper": 0.30000000000000004,
+          "n": 2,
+          "mean_prediction": 0.2837264590905693,
+          "observed_win_rate": 0.0
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.35000000000000003,
+          "n": 41,
+          "mean_prediction": 0.3344397551524445,
+          "observed_win_rate": 0.4878048780487805
+        },
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 295,
+          "mean_prediction": 0.38274367000720627,
+          "observed_win_rate": 0.37966101694915255
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 1970,
+          "mean_prediction": 0.4315214235816523,
+          "observed_win_rate": 0.45025380710659896
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 5228,
+          "mean_prediction": 0.4769555832782143,
+          "observed_win_rate": 0.4751338944146901
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 5055,
+          "mean_prediction": 0.5224717233870746,
+          "observed_win_rate": 0.5190900098911968
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 1773,
+          "mean_prediction": 0.5690172308142294,
+          "observed_win_rate": 0.5679639029892837
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 231,
+          "mean_prediction": 0.6164157475932271,
+          "observed_win_rate": 0.670995670995671
+        },
+        {
+          "lower": 0.65,
+          "upper": 0.7000000000000001,
+          "n": 20,
+          "mean_prediction": 0.6637872835651893,
+          "observed_win_rate": 0.85
+        },
+        {
+          "lower": 0.7000000000000001,
+          "upper": 0.75,
+          "n": 3,
+          "mean_prediction": 0.7079274004491655,
+          "observed_win_rate": 0.3333333333333333
+        }
+      ],
+      "ece": 0.0061984882557809115
+    },
+    "full_w50_histgb": {
+      "bins": [
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 115,
+          "mean_prediction": 0.38679991694696664,
+          "observed_win_rate": 0.3739130434782609
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 1743,
+          "mean_prediction": 0.4333418481141379,
+          "observed_win_rate": 0.4268502581755594
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 6214,
+          "mean_prediction": 0.47773136044663306,
+          "observed_win_rate": 0.4750563244287094
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 5620,
+          "mean_prediction": 0.5215532745168487,
+          "observed_win_rate": 0.5389679715302491
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 910,
+          "mean_prediction": 0.5624566680870933,
+          "observed_win_rate": 0.5802197802197803
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 16,
+          "mean_prediction": 0.6067188484144692,
+          "observed_win_rate": 0.6875
+        }
+      ],
+      "ece": 0.009901972445522302
+    },
+    "coverage_role_performance_calibrated": {
+      "bins": [
+        {
+          "lower": 0.25,
+          "upper": 0.30000000000000004,
+          "n": 2,
+          "mean_prediction": 0.29453816597813864,
+          "observed_win_rate": 0.0
+        },
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.35000000000000003,
+          "n": 27,
+          "mean_prediction": 0.3376224653103707,
+          "observed_win_rate": 0.48148148148148145
+        },
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 221,
+          "mean_prediction": 0.38244466639107816,
+          "observed_win_rate": 0.40271493212669685
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 1718,
+          "mean_prediction": 0.43190293114337763,
+          "observed_win_rate": 0.44644935972060534
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 5332,
+          "mean_prediction": 0.4772274519513484,
+          "observed_win_rate": 0.4705551387846962
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 5327,
+          "mean_prediction": 0.5224259654796173,
+          "observed_win_rate": 0.5203679369250985
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 1777,
+          "mean_prediction": 0.5685829410896944,
+          "observed_win_rate": 0.5655599324704558
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 195,
+          "mean_prediction": 0.6162962610824483,
+          "observed_win_rate": 0.7076923076923077
+        },
+        {
+          "lower": 0.65,
+          "upper": 0.7000000000000001,
+          "n": 18,
+          "mean_prediction": 0.6647083814289394,
+          "observed_win_rate": 0.7222222222222222
+        },
+        {
+          "lower": 0.7000000000000001,
+          "upper": 0.75,
+          "n": 1,
+          "mean_prediction": 0.7113099520306263,
+          "observed_win_rate": 1.0
+        }
+      ],
+      "ece": 0.007183042091523768
+    },
+    "full_w50_histgb_calibrated": {
+      "bins": [
+        {
+          "lower": 0.30000000000000004,
+          "upper": 0.35000000000000003,
+          "n": 8,
+          "mean_prediction": 0.34277220799749764,
+          "observed_win_rate": 0.625
+        },
+        {
+          "lower": 0.35000000000000003,
+          "upper": 0.4,
+          "n": 217,
+          "mean_prediction": 0.3850338150621428,
+          "observed_win_rate": 0.39631336405529954
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.45,
+          "n": 1813,
+          "mean_prediction": 0.43150027380020833,
+          "observed_win_rate": 0.43132928847214563
+        },
+        {
+          "lower": 0.45,
+          "upper": 0.5,
+          "n": 5145,
+          "mean_prediction": 0.47758378332683765,
+          "observed_win_rate": 0.47327502429543244
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.55,
+          "n": 5478,
+          "mean_prediction": 0.5234289831337723,
+          "observed_win_rate": 0.5264695144213216
+        },
+        {
+          "lower": 0.55,
+          "upper": 0.6000000000000001,
+          "n": 1852,
+          "mean_prediction": 0.5667014970263767,
+          "observed_win_rate": 0.5653347732181425
+        },
+        {
+          "lower": 0.6000000000000001,
+          "upper": 0.65,
+          "n": 105,
+          "mean_prediction": 0.6128740745322161,
+          "observed_win_rate": 0.6476190476190476
+        }
+      ],
+      "ece": 0.003421772550557861
+    }
+  },
+  "final_test_protocol": {
+    "primary_model": "coverage_role_performance",
+    "nonlinear_comparator": "full_w50_histgb",
+    "primary_endpoint": "test log loss",
+    "fixed_comparisons": [
+      "raw additive vs neutral",
+      "raw additive vs coverage_role",
+      "raw additive vs raw HistGB",
+      "calibrated additive vs calibrated HistGB",
+      "each calibrated vs its raw counterpart"
+    ],
+    "secondary_endpoints": [
+      "Brier",
+      "ROC AUC",
+      "half-credit tie accuracy",
+      "fixed 0.05 reliability bins",
+      "fixed cold-start buckets",
+      "fixed v2.0 imbalance bins and context cells",
+      "same-sample realized criteria and pooled/within-player associations as v2.0"
+    ],
+    "uncertainty": "paired 1/3/6-hour block bootstrap sensitivity, not independence-valid confidence intervals; no tuning on test",
+    "history_policy": "rolling earlier completed observations, including earlier held-out games; no base-model refit; do not use future results",
+    "calibration_policy": "fit both fixed monotone logit-sigmoid maps on calibration; report both raw and calibrated regardless of calibration fit metrics",
+    "scope": "not a causal or fairness validation; Net Impact separate pilot"
+  },
+  "base_models_refitted": 0,
+  "calibrators_fitted": 2,
+  "api_calls": 0,
+  "postgres_writes": 0,
+  "test_outcomes_read": false,
+  "test_metrics_computed": false,
+  "limitations": [
+    "Calibration metrics reuse the data used to fit the maps; not independent evaluation.",
+    "Monotonic calibration changes probability scale, not player ratings or skill weights.",
+    "Feature files contain rolling historical information; only eligible calibration outcomes used for new fitting.",
+    "No final test outcomes or causal fairness claims."
+  ]
+}

@@ -11,6 +11,7 @@ src/progression_research/cli.py
 src/progression_research/cohort.py
 src/progression_research/conventional_baseline.py
 src/progression_research/db.py
+src/progression_research/deadline_experiment.py
 src/progression_research/exploration.py
 src/progression_research/features.py
 src/progression_research/historical_impact.py
@@ -32,6 +33,7 @@ src/progression_research/difftheory_impact/critical_moment_analyzer.py
 src/progression_research/difftheory_impact/impact_summary.py
 src/progression_research/difftheory_impact/positive_moment_analyzer.py
 tests/test_conventional_baseline.py
+tests/test_deadline_experiment.py
 tests/test_exploration.py
 tests/test_historical_impact.py
 tests/test_impact_audit.py
