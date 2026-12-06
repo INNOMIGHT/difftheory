@@ -1,0 +1,315 @@
+{
+  "generated_at_utc": "2026-11-01T06:58:31.190634+00:00",
+  "experiment": "AUXILIARY_FUTURE_WIN_MAJORITY__NOT_RANK_PROGRESSION",
+  "requested_splits": 20,
+  "completed_splits": 20,
+  "seed_start": 42,
+  "attempts": [
+    {
+      "seed": 42,
+      "status": "evaluated"
+    },
+    {
+      "seed": 43,
+      "status": "evaluated"
+    },
+    {
+      "seed": 44,
+      "status": "evaluated"
+    },
+    {
+      "seed": 45,
+      "status": "evaluated"
+    },
+    {
+      "seed": 46,
+      "status": "evaluated"
+    },
+    {
+      "seed": 47,
+      "status": "evaluated"
+    },
+    {
+      "seed": 48,
+      "status": "evaluated"
+    },
+    {
+      "seed": 49,
+      "status": "evaluated"
+    },
+    {
+      "seed": 50,
+      "status": "evaluated"
+    },
+    {
+      "seed": 51,
+      "status": "evaluated"
+    },
+    {
+      "seed": 52,
+      "status": "evaluated"
+    },
+    {
+      "seed": 53,
+      "status": "evaluated"
+    },
+    {
+      "seed": 54,
+      "status": "evaluated"
+    },
+    {
+      "seed": 55,
+      "status": "evaluated"
+    },
+    {
+      "seed": 56,
+      "status": "evaluated"
+    },
+    {
+      "seed": 57,
+      "status": "evaluated"
+    },
+    {
+      "seed": 58,
+      "status": "evaluated"
+    },
+    {
+      "seed": 59,
+      "status": "evaluated"
+    },
+    {
+      "seed": 60,
+      "status": "evaluated"
+    },
+    {
+      "seed": 61,
+      "status": "evaluated"
+    }
+  ],
+  "model_summary": {
+    "dummy_prior": {
+      "roc_auc": {
+        "n": 20,
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "p10": 0.5,
+        "p90": 0.5
+      },
+      "balanced_accuracy": {
+        "n": 20,
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "p10": 0.5,
+        "p90": 0.5
+      },
+      "f1": {
+        "n": 20,
+        "median": 0.6046511627906976,
+        "min": 0.0,
+        "max": 0.8235294117647058,
+        "p10": 0.0,
+        "p90": 0.7260638297872342
+      },
+      "brier_score": {
+        "n": 20,
+        "median": 0.2584353741496599,
+        "min": 0.24580498866213152,
+        "max": 0.28555555555555556,
+        "p10": 0.2498380813245678,
+        "p90": 0.2692410373786628
+      }
+    },
+    "logistic_win_history": {
+      "roc_auc": {
+        "n": 20,
+        "median": 0.4710569036226931,
+        "min": 0.3236607142857143,
+        "max": 0.6216931216931217,
+        "p10": 0.4061085972850679,
+        "p90": 0.518910346619325
+      },
+      "balanced_accuracy": {
+        "n": 20,
+        "median": 0.4886877828054299,
+        "min": 0.38009049773755654,
+        "max": 0.6196172248803828,
+        "p10": 0.39883928571428573,
+        "p90": 0.5876212023270846
+      },
+      "f1": {
+        "n": 20,
+        "median": 0.4540441176470588,
+        "min": 0.25,
+        "max": 0.6666666666666666,
+        "p10": 0.27045454545454545,
+        "p90": 0.5521072796934866
+      },
+      "brier_score": {
+        "n": 20,
+        "median": 0.2510406743343331,
+        "min": 0.24971180480152277,
+        "max": 0.2714199700670457,
+        "p10": 0.2500428541354553,
+        "p90": 0.2585160777518175
+      }
+    },
+    "logistic_static": {
+      "roc_auc": {
+        "n": 20,
+        "median": 0.39313472904804175,
+        "min": 0.24434389140271492,
+        "max": 0.5791855203619909,
+        "p10": 0.276923076923077,
+        "p90": 0.5220238095238097
+      },
+      "balanced_accuracy": {
+        "n": 20,
+        "median": 0.4314393037303254,
+        "min": 0.24208144796380093,
+        "max": 0.5882352941176471,
+        "p10": 0.35441176470588237,
+        "p90": 0.56375
+      },
+      "f1": {
+        "n": 20,
+        "median": 0.42424242424242425,
+        "min": 0.0,
+        "max": 0.65,
+        "p10": 0.18833333333333335,
+        "p90": 0.6034146341463414
+      },
+      "brier_score": {
+        "n": 20,
+        "median": 0.3434069746775149,
+        "min": 0.2715608481324429,
+        "max": 0.43602823040009986,
+        "p10": 0.28017262033663076,
+        "p90": 0.4073589676435803
+      }
+    },
+    "logistic_longitudinal": {
+      "roc_auc": {
+        "n": 20,
+        "median": 0.5370015948963317,
+        "min": 0.3212669683257919,
+        "max": 0.7828054298642535,
+        "p10": 0.3662456140350877,
+        "p90": 0.6281946539299481
+      },
+      "balanced_accuracy": {
+        "n": 20,
+        "median": 0.5098793363499246,
+        "min": 0.33333333333333337,
+        "max": 0.6587301587301587,
+        "p10": 0.3685033233020849,
+        "p90": 0.6055178481649071
+      },
+      "f1": {
+        "n": 20,
+        "median": 0.49247311827956985,
+        "min": 0.2857142857142857,
+        "max": 0.7804878048780488,
+        "p10": 0.29962962962962963,
+        "p90": 0.6744186046511629
+      },
+      "brier_score": {
+        "n": 20,
+        "median": 0.3168055254651047,
+        "min": 0.24228055537354332,
+        "max": 0.4933289072032514,
+        "p10": 0.27139186879726956,
+        "p90": 0.4189732162916287
+      }
+    },
+    "random_forest_longitudinal": {
+      "roc_auc": {
+        "n": 20,
+        "median": 0.4457013574660633,
+        "min": 0.3444976076555024,
+        "max": 0.6561085972850679,
+        "p10": 0.3824976076555024,
+        "p90": 0.5476561085972851
+      },
+      "balanced_accuracy": {
+        "n": 20,
+        "median": 0.4684178051051116,
+        "min": 0.3705357142857143,
+        "max": 0.5535714285714286,
+        "p10": 0.3973205741626794,
+        "p90": 0.5226244343891403
+      },
+      "f1": {
+        "n": 20,
+        "median": 0.5,
+        "min": 0.16,
+        "max": 0.6976744186046512,
+        "p10": 0.3454285714285715,
+        "p90": 0.6350877192982456
+      },
+      "brier_score": {
+        "n": 20,
+        "median": 0.2708585957795505,
+        "min": 0.2533329018012519,
+        "max": 0.36287928555479865,
+        "p10": 0.2578056054224672,
+        "p90": 0.3103448400495162
+      }
+    },
+    "hist_gradient_boosting_longitudinal": {
+      "roc_auc": {
+        "n": 20,
+        "median": 0.45351707116413004,
+        "min": 0.3862433862433863,
+        "max": 0.7239819004524888,
+        "p10": 0.3935330922947022,
+        "p90": 0.5399725274725274
+      },
+      "balanced_accuracy": {
+        "n": 20,
+        "median": 0.48190045248868785,
+        "min": 0.36160714285714285,
+        "max": 0.5848214285714286,
+        "p10": 0.3984582668793195,
+        "p90": 0.5508823529411765
+      },
+      "f1": {
+        "n": 20,
+        "median": 0.49852216748768474,
+        "min": 0.2962962962962963,
+        "max": 0.6976744186046512,
+        "p10": 0.3463768115942029,
+        "p90": 0.6489000628535513
+      },
+      "brier_score": {
+        "n": 20,
+        "median": 0.3179302023550227,
+        "min": 0.2795540157758251,
+        "max": 0.4133338709691214,
+        "p10": 0.28235621338798794,
+        "p90": 0.3720505760150651
+      }
+    }
+  },
+  "paired_comparison": {
+    "longitudinal_minus_static_logistic_auc": {
+      "n": 20,
+      "median": 0.13059386433999437,
+      "min": -0.08499999999999996,
+      "max": 0.3749999999999999,
+      "p10": -0.012454212454212495,
+      "p90": 0.20678733031674226
+    },
+    "longitudinal_auc_greater_than_static_splits": 17,
+    "longitudinal_auc_equal_to_static_splits": 0,
+    "longitudinal_auc_less_than_static_splits": 3
+  },
+  "limitations": [
+    "This is a descriptive stability check over correlated random splits, NOT a confidence interval, significance test or nested CV.",
+    "Same-player 30/30 windows overlap heavily within a split.",
+    "Ranked match history may be incomplete; labels use next 30 STORED ranked matches, NOT verified consecutive matches.",
+    "The match-graph sampled cohort is biased and small. No rank or skill progression labels are used.",
+    "Models and hyperparameters were fixed before computing these summaries; do not tune on this evaluation."
+  ]
+}

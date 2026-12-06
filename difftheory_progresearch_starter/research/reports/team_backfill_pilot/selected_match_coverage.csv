@@ -1,0 +1,4 @@
+match_id,start_at,focal_research_player_id,focal_past_stored,teammate_min_past_stored,opponent_min_past_stored,all_teammates_ge_min,all_ten_ge_min,all_ten_ge_target
+EUW1_7871474437,2026-05-31T02:16:16.212000+00:00,8,20,1,20,0,0,0
+EUW1_7909797126,2026-07-05T18:30:33.750000+00:00,1,87,20,20,1,1,1
+EUW1_7977971810,2026-09-09T05:49:34.629000+00:00,2,44,20,20,1,1,1

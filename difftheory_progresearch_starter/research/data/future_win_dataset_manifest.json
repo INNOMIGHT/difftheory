@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-10-29T11:37:32.450200+00:00",
+  "experiment": "AUXILIARY_FUTURE_WIN_MAJORITY__NOT_RANK_PROGRESSION",
+  "label": "win_at_least_16_of_next_30_STORED_ranked_games",
+  "observation_window": 30,
+  "future_window": 30,
+  "stride": 10,
+  "unique_players": 21,
+  "candidate_labeled_windows": 105,
+  "positive_windows": 56,
+  "negative_windows": 49,
+  "skipped": {},
+  "rank_progression_labels": 0,
+  "ranked_match_history_completeness_verified": false,
+  "warning": "Labels describe the next 30 STORED games, not necessarily the next 30 actual games. No historical rank label is inferred. Overlapping windows and shared matches are not independent observations."
+}

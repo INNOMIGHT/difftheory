@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "config": {
+    "sample_matches": 3,
+    "history": 20,
+    "min_history": 20,
+    "seed": 42,
+    "focal_player_id": null
+  },
+  "anchors": [
+    {
+      "match_id": "EUW1_7871474437",
+      "start_at": "2026-05-31T02:16:16.212000+00:00",
+      "platform": "EUW1",
+      "region": "europe",
+      "focal_research_player_id": 8,
+      "focal_puuid": "H46E2tAJ5vzZQ04zBVpeQkhDbH6O7u5oYxJjDYgOb2MckjxASZU311h7vFQN2C5wTW6y0fP0FbKINg",
+      "participants": [
+        {
+          "puuid": "_xjHm5_hdESSA6tt81yV5KLj3JKzA9X3l0MO1nKblY6M1w-PD0qjSkoG4O5SgwekR-W8CRQwxEGSQQ",
+          "team_id": 100
+        },
+        {
+          "puuid": "dlqMOsFrU7rVRRTMQg__vLhssQbegEKc3xBUGt3Mbzv_Opu7qlpf5OhP_KQrK_LKKhIXWFsjis0cvw",
+          "team_id": 100
+        },
+        {
+          "puuid": "nEFe2b0Nv7bOg11okzXl-yIrIpFQIwMZEnWNj1jtEfX-1eZ1eGfr-jdODJErfwTgiq3QPBsz9tmAVw",
+          "team_id": 100
+        },
+        {
+          "puuid": "H46E2tAJ5vzZQ04zBVpeQkhDbH6O7u5oYxJjDYgOb2MckjxASZU311h7vFQN2C5wTW6y0fP0FbKINg",
+          "team_id": 100
+        },
+        {
+          "puuid": "XgOMp-OgopgypyuFDn7om14cGBAgoDEkKB745_mK-IWcbB0khIfGUJX-dsSWSmgOimO2gbGgs__cGA",
+          "team_id": 100
+        },
+        {
+          "puuid": "-kbuvmT6M2UH8HHxNZgaQcKUPHQKCLbQJZoDhlt8jynJp-1yfRqjb3gFplqvLQmv2G-DVZh9nORdcg",
+          "team_id": 200
+        },
+        {
+          "puuid": "D-1NotYlNXWdHIcvRRRHjZfC_D1lk5lRwMMQZ9EEF96kjtALckTmlRik2LuD2HrdpOQ4UBEjzh1OhQ",
+          "team_id": 200
+        },
+        {
+          "puuid": "f4YvWEodb7jsbj9t34hrraSGxw2sMZLaM51gO0_bv2MDpv1ClzFbLPCMhQVzByelJ9tStEi8I5hfxw",
+          "team_id": 200
+        },
+        {
+          "puuid": "iWHWW9Gr-APQfm9SoK8sWcieZ4jE8f9en0ECKJXPWZFsXXpYQC9tf8iOwFs9NQ4HPFl-co72Ff2zeQ",
+          "team_id": 200
+        },
+        {
+          "puuid": "WeDq47ZDWubiKPQ7G5ghOFXXultHW9xIuTGEbWW8LmabweGFFnO3r4bKBlNUqydvFQolftTv02WaFQ",
+          "team_id": 200
+        }
+      ]
+    },
+    {
+      "match_id": "EUW1_7909797126",
+      "start_at": "2026-07-05T18:30:33.750000+00:00",
+      "platform": "EUW1",
+      "region": "europe",
+      "focal_research_player_id": 1,
+      "focal_puuid": "Sj4KXs7EcIrXcU0T-JMaWvJ2z18G-93TC68dvh3I_qAg6rppAoJuqZ9RoeHuSkhHwuRFZa3ZG9XiAw",
+      "participants": [
+        {
+          "puuid": "FUl9V22eZWA_YdkbHySv8hwJgDYGf5T9ll9pPljQBFGGUI-3V0l_ljY_zhwb9x4aHYFpOR0rtTKNDA",
+          "team_id": 100
+        },
+        {
+          "puuid": "uZcxZHIkPlw4gJ0UAcBMK1qw3REUTAE2hFsJE8lW0dpJA2owOYHWJ7gkRaGWb45VIKj-8DH823GJdg",
+          "team_id": 100
+        },
+        {
+          "puuid": "SwtzaOizOz0LBkfI7NlJcNSII6uARhPiD_zx10_ByfY6pojHdlvD9jmpwGBTQ2zQS-8sRvynIx5A7Q",
+          "team_id": 100
+        },
+        {
+          "puuid": "J3cTn8M78IUeC0Yf5ZG7yyhk0qTTM8WEftSU21y35oNKWjg8BJqWZYfakwN-LIEwfucBDdFbshyFYQ",
+          "team_id": 100
+        },
+        {
+          "puuid": "v4HRVt7X2pkG-w9aa6heUIXKmFl-BwZEkQGRvYQghVhMStcHF8NcqUzRK5bRsb_e48LMtrDGMPg5Rw",
+          "team_id": 100
+        },
+        {
+          "puuid": "Up4RDFSNdUvjwGxzxw6HJYWyyqhlleCOynNDnfxvXEI5ieTdjZGvKN4MKEXQc404Q8LV2g_GKHJOKQ",
+          "team_id": 200
+        },
+        {
+          "puuid": "yLbbOQC2ZzabjMFSh9Spjui4Qn2b4uCetKSrwlE-iPjEhM0m3sawWMQfskLRnm4pd2XIP0Rln01eZw",
+          "team_id": 200
+        },
+        {
+          "puuid": "zo17X5nUTc1sbzWYo7D0tIHI0y4Dr5r2i7iNhT3qUgODAA-EnWCewM2RlI0m1BRIlGiNHVmnMdZpZw",
+          "team_id": 200
+        },
+        {
+          "puuid": "22OuJbpk21Zvsh8GKmp-f8e8TpK-vAeypAz9FzBpkeARNkb7AByd5f-3CQCAqGo80Y4S_G0Ji0rlRw",
+          "team_id": 200
+        },
+        {
+          "puuid": "Sj4KXs7EcIrXcU0T-JMaWvJ2z18G-93TC68dvh3I_qAg6rppAoJuqZ9RoeHuSkhHwuRFZa3ZG9XiAw",
+          "team_id": 200
+        }
+      ]
+    },
+    {
+      "match_id": "EUW1_7977971810",
+      "start_at": "2026-09-09T05:49:34.629000+00:00",
+      "platform": "EUW1",
+      "region": "europe",
+      "focal_research_player_id": 2,
+      "focal_puuid": "mkgEUdp2oFYFzjdLHbk9W2OdXcIwlSK0KqeSMPuQP04dFqjg8WJsVQJ5L19AreBK6w6lFs_HNxqROw",
+      "participants": [
+        {
+          "puuid": "Dah59WMkd6FOJXOFsOhS2nwpORSRk79yF7sM3M3aF_trLsrPqeiXa9ZG2-nVcvYDwtZuBgYLyuTmfA",
+          "team_id": 100
+        },
+        {
+          "puuid": "-JwMEn62lVuoQgBvGOBhC1XoMpzfX1Cox4yvXKWUKODTOry2ASmWlN96-clMZdowISlhFjc9Uxzv9Q",
+          "team_id": 100
+        },
+        {
+          "puuid": "_f0xbvGNcBSl8k8j3_ucS1zxAKd4AR_8_wXd9l4DFkX2V2OqbgOD6sjrV5sxvMS7q3rGpy1yLrub5w",
+          "team_id": 100
+        },
+        {
+          "puuid": "mkgEUdp2oFYFzjdLHbk9W2OdXcIwlSK0KqeSMPuQP04dFqjg8WJsVQJ5L19AreBK6w6lFs_HNxqROw",
+          "team_id": 100
+        },
+        {
+          "puuid": "DjkNO12LevBDlJOBtafOAmvpcHe07Fyr__3kc8Z8gdxXk5LRNgnMQSOhcb-Y9nz-x8e4ZM-bDswHfA",
+          "team_id": 100
+        },
+        {
+          "puuid": "jq9xEWO6kl9kGkRKhAq0_L02rlDqSbmD5zi1oM2Hwsd8McspR335n9x5e-MuFAukmM5clfPHh_SBNQ",
+          "team_id": 200
+        },
+        {
+          "puuid": "e4UkljYaalaIp7ieSMmU0x7TsZGscXGkVvcbYJlASWjuJIcWaKe6ZyuSh-O5wpfmCjAu6U2oqzhUyw",
+          "team_id": 200
+        },
+        {
+          "puuid": "NehGunBzxd2RMgaIjYdP5hk5nv90PM_UkvJOPDcPyrKshXSWXHbczFwq5OCHEdy2RXKDcOhTvY4AJw",
+          "team_id": 200
+        },
+        {
+          "puuid": "hto8mJRkJab81T8guS5KlWj6M2NrlYG8UtgpMkkMRx8BcOLrCf0ixpLTeNzK7HLondkJYZS6Orcxow",
+          "team_id": 200
+        },
+        {
+          "puuid": "b5_HjDTY9d0VXofsNsHKMqz2R5K8LfZ4PJMzNi4XA1PPkSCt2qw-XsGdQp7o5vKdnEmZTa0yulMNrA",
+          "team_id": 200
+        }
+      ]
+    }
+  ],
+  "lists": {
+    "EUW1_7871474437::_xjHm5_hdESSA6tt81yV5KLj3JKzA9X3l0MO1nKblY6M1w-PD0qjSkoG4O5SgwekR-W8CRQwxEGSQQ": {
+      "ids": [
+        "EUW1_7820002667",
+        "EUW1_7815971229",
+        "EUW1_7815937792",
+        "EUW1_7815912512",
+        "EUW1_7814917591",
+        "EUW1_7814902435",
+        "EUW1_7812428648",
+        "EUW1_7811394352",
+        "EUW1_7811196221",
+        "EUW1_7808396343",
+        "EUW1_7808373144",
+        "EUW1_7806289722",
+        "EUW1_7806229317",
+        "EUW1_7806167293",
+        "EUW1_7806163942",
+        "EUW1_7805339593",
+        "EUW1_7805308184",
+        "EUW1_7802909011",
+        "EUW1_7802880741",
+        "EUW1_7802860959"
+      ],
+      "next_start": 20,
+      "complete": true,
+      "excluded": {}
+    },
+    "EUW1_7871474437::dlqMOsFrU7rVRRTMQg__vLhssQbegEKc3xBUGt3Mbzv_Opu7qlpf5OhP_KQrK_LKKhIXWFsjis0cvw": {
+      "ids": [],
+      "next_start": 0,
+      "complete": true,
+      "excluded": {}
+    },
+    "EUW1_7871474437::nEFe2b0Nv7bOg11okzXl-yIrIpFQIwMZEnWNj1jtEfX-1eZ1eGfr-jdODJErfwTgiq3QPBsz9tmAVw": {
+      "ids": [
+        "EUW1_7871466071",
+        "EUW1_7871147003",
+        "EUW1_7870812624",
+        "EUW1_7870777078",
+        "EUW1_7870408240",
+        "EUW1_7870402892",
+        "EUW1_7870385300",
+        "EUW1_7870247987",
+        "EUW1_7869634115",
+        "EUW1_7869315523",
+        "EUW1_7869308887",
+        "EUW1_7869020287",
+        "EUW1_7868939413",
+        "EUW1_7868247606",
+        "EUW1_7868227930",
+        "EUW1_7868022285",
+        "EUW1_7867372820",
+        "EUW1_7867335229",
+        "EUW1_7867031879",
+        "EUW1_7867000759"
+      ],
+      "next_start": 20,
+      "complete": true,
+      "excluded": {}
+    },
+    "EUW1_7871474437::H46E2tAJ5vzZQ04zBVpeQkhDbH6O7u5oYxJjDYgOb2MckjxASZU311h7vFQN2C5wTW6y0fP0FbKINg": {
+      "ids": [
+        "EUW1_7871467487",
+        "EUW1_7871449234",
+        "EUW1_7871437038",
+        "EUW1_7871410071",
+        "EUW1_7871390745",
+        "EUW1_7871341346",
+        "EUW1_7867692310",
+        "EUW1_7867652677",
+        "EUW1_7867613337",
+        "EUW1_7866927449",
+        "EUW1_7866866044",
+        "EUW1_7865765371",
+        "EUW1_7865735797",
+        "EUW1_7865679191",
+        "EUW1_7860409853",
+        "EUW1_7860256296",
+        "EUW1_7859418879",
+        "EUW1_7859365997",
+        "EUW1_7859319636",
+        "EUW1_7859271766"
+      ],
+      "next_start": 20,
+      "complete": true,
+      "excluded": {}
+    },
+    "EUW1_7871474437::XgOMp-OgopgypyuFDn7om14cGBAgoDEkKB745_mK-IWcbB0khIfGUJX-dsSWSmgOimO2gbGgs__cGA": {
+      "ids": [
+        "EUW1_7871466785",
+        "EUW1_7871453026",
+        "EUW1_7870557180",
+        "EUW1_7870535868",
+        "EUW1_7870527291",
+        "EUW1_7870504314",
+        "EUW1_7870501136",
+        "EUW1_7870472403",
+        "EUW1_7870455835",
+        "EUW1_7870385928",
+        "EUW1_7870374253",
+        "EUW1_7870362699",
+        "EUW1_7870343260",
+        "EUW1_7870312883",
+        "EUW1_7870276362",
+        "EUW1_7870243243",
+        "EUW1_7870236003",
+        "EUW1_7870186581",
+        "EUW1_7870126076",
+        "EUW1_7870065905"
+      ],
+      "next_start": 20,
+      "complete": true,
+      "excluded": {}
+    },
+    "EUW1_7871474437::-kbuvmT6M2UH8HHxNZgaQcKUPHQKCLbQJZoDhlt8jynJp-1yfRqjb3gFplqvLQmv2G-DVZh9nORdcg": {
+      "ids": [
+        "EUW1_7871468477",
+        "EUW1_7871464724",
+        "EUW1_7871450546",
+        "EUW1_7871420921",
+        "EUW1_7871392597",
+        "EUW1_7871350494",
+        "EUW1_7871305468",
+        "EUW1_7871233034",
+        "EUW1_7871170039",
+        "EUW1_7870496163",
+        "EUW1_7870489235",
+        "EUW1_7870482583",
+        "EUW1_7870464702",
+        "EUW1_7870417192",
+        "EUW1_7870411328",
+        "EUW1_7870413603",
+        "EUW1_7870410661",
+        "EUW1_7870410458",
+        "EUW1_7870399845",
+        "EUW1_7870385376"
+      ],
+      "next_start": 20,
+      "complete": true,
+      "excluded": {}
+    }
+  }
+}

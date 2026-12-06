@@ -1,0 +1,29 @@
+{
+  "experiment": "V1_3_CONVENTIONAL_PREMATCH_BASELINE_NOT_SKILL",
+  "unique_target_matches": 19,
+  "player_profiles": 190,
+  "complete_player_profiles": 190,
+  "fully_covered_target_matches": 19,
+  "unique_historical_matches_used": 3577,
+  "low_role_experience_profiles": 35,
+  "duration_quality_pass_profiles": 189,
+  "focal_contexts": 19,
+  "separate_team_label_rows": 38,
+  "history": 20,
+  "role_prior_pseudo_games": 10.0,
+  "duration_coverage_threshold": 0.8,
+  "api_calls": 0,
+  "db_writes": 0,
+  "skill_scores": 0,
+  "good_bad_team_labels": 0,
+  "historical_completeness_verified": false,
+  "independent_outcome_samples": false,
+  "training_readiness": "NOT_READY",
+  "limitations": [
+    "Stored histories may omit earlier matches.",
+    "Many matches and players share histories and outcomes are not independent.",
+    "History-based descriptive win rate is not calibrated individual skill.",
+    "Role/champion differences are descriptive, not rank/opponent-adjusted.",
+    "No valid skill/team causal percentage or fair matchmaking conclusion is yet possible."
+  ]
+}

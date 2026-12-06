@@ -1,0 +1,66 @@
+{
+  "experiment": "EXPLORATORY_HISTORICAL_IMPACT_FEATURE_AUDIT_NOT_SKILL_ESTIMATION",
+  "method_version": "difftheory-1.3.1-impact-exact",
+  "target_matches": [
+    "EUW1_7909797126",
+    "EUW1_7977971810"
+  ],
+  "target_match_count": 2,
+  "participant_profiles": 20,
+  "complete_profiles": 20,
+  "profiles_with_missing_duration_normalization": 10,
+  "profiles_with_fewer_than_5_same_role_games": 6,
+  "historical_player_match_observations_unique": 400,
+  "historical_player_match_observations_with_win": 204,
+  "historical_player_match_observations_with_loss": 196,
+  "mean_net_impact_in_historical_wins": 20.31863,
+  "mean_net_impact_in_historical_losses": -10.94898,
+  "descriptive_team_previews": [
+    {
+      "target_match_id": "EUW1_7909797126",
+      "team_id": "100",
+      "player_count": 5,
+      "completed_profiles": 5,
+      "descriptive_average_historical_net_impact": 2.37,
+      "descriptive_average_historical_win_rate": 0.44
+    },
+    {
+      "target_match_id": "EUW1_7909797126",
+      "team_id": "200",
+      "player_count": 5,
+      "completed_profiles": 5,
+      "descriptive_average_historical_net_impact": 5.76,
+      "descriptive_average_historical_win_rate": 0.56
+    },
+    {
+      "target_match_id": "EUW1_7977971810",
+      "team_id": "100",
+      "player_count": 5,
+      "completed_profiles": 5,
+      "descriptive_average_historical_net_impact": 7.49,
+      "descriptive_average_historical_win_rate": 0.51
+    },
+    {
+      "target_match_id": "EUW1_7977971810",
+      "team_id": "200",
+      "player_count": 5,
+      "completed_profiles": 5,
+      "descriptive_average_historical_net_impact": 4.37,
+      "descriptive_average_historical_win_rate": 0.53
+    }
+  ],
+  "duration_issue_participant_instances": 16,
+  "api_requests": 0,
+  "skill_scores_calibrated": false,
+  "team_quality_labels_generated": false,
+  "historical_completeness_verified": false,
+  "interpretation": [
+    "Pre-match history only; target-match outcomes and timelines were not used.",
+    "Net Impact is a contextual post-match heuristic, not a validated individual skill scale.",
+    "Historical win/loss impact differences describe same-game outcome association, not future prediction.",
+    "Repeated players and shared historical matches make participant rows nonindependent.",
+    "Two target matches are insufficient to fit or validate a meaningful player-strength model.",
+    "Duration-issue instances may include repeated appearances of the same historical match.",
+    "Role comparisons require rank-, role-, patch-, and ideally champion-aware reference baselines."
+  ]
+}

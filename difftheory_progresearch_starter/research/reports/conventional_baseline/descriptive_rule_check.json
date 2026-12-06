@@ -1,0 +1,22 @@
+{
+  "experiment": "V1_3_SIGN_RULE_DESCRIPTIVE_NOT_HOLDOUT",
+  "target_matches": 19,
+  "rules": {
+    "past_win_rate": {
+      "correct": 12,
+      "non_tied_evaluable": 19,
+      "ties": 0,
+      "missing": 0,
+      "descriptive_hit_rate": 0.631578947368421
+    },
+    "role_shrunken_past_win_rate": {
+      "correct": 8,
+      "non_tied_evaluable": 13,
+      "ties": 0,
+      "missing": 6,
+      "descriptive_hit_rate": 0.6153846153846154
+    }
+  },
+  "trained_parameters": 0,
+  "interpretation": "In-sample exploratory check only. Overlapping people/history, small biased sample. Not calibrated or causal."
+}

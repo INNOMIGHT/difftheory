@@ -1,0 +1,205 @@
+{
+  "experiment": "V1_4_EXPLORATORY_FIXED_AND_ONLINE_RATING_NOT_VALIDATED_SKILL",
+  "target_matches": 19,
+  "models": {
+    "smoothed_win_rate": {
+      "focal_evaluation": {
+        "n": 19,
+        "correct_non_tied": 12,
+        "non_tied": 19,
+        "ties": 0,
+        "accuracy_non_tied": 0.631578947368421,
+        "log_loss": 0.6931982780702495,
+        "brier": 0.2500083095509653,
+        "roc_auc": 0.5
+      },
+      "neutral_baseline": {
+        "n": 19,
+        "correct_non_tied": 0,
+        "non_tied": 0,
+        "ties": 19,
+        "accuracy_non_tied": null,
+        "log_loss": 0.6931471805599453,
+        "brier": 0.25,
+        "roc_auc": 0.5
+      },
+      "attribution": {
+        "neutral_log_loss": 0.6931471805599453,
+        "full_log_loss": 0.6931982780702495,
+        "net_log_loss_improvement": -5.109751030418774e-05,
+        "signed_group_improvement": {
+          "individual": -0.0030644437738143594,
+          "teammates": 0.005986917142269807,
+          "opponents": -0.002973570878759647
+        },
+        "percent_of_improvement": null,
+        "note": "Fixed-model masking attribution on focal observations. Not causal; group sizes differ; percentages withheld for nonpositive total or negative components."
+      },
+      "relative_assignment_threshold_sensitivity": {
+        "0.25": {
+          "counts": {
+            "favourable": 3,
+            "neutral": 10,
+            "unfavourable": 6,
+            "uncertain": 0
+          },
+          "percent_of_all": {
+            "favourable": 15.789473684210526,
+            "neutral": 52.63157894736842,
+            "unfavourable": 31.57894736842105,
+            "uncertain": 0.0
+          }
+        },
+        "0.5": {
+          "counts": {
+            "favourable": 2,
+            "neutral": 16,
+            "unfavourable": 1,
+            "uncertain": 0
+          },
+          "percent_of_all": {
+            "favourable": 10.526315789473685,
+            "neutral": 84.21052631578948,
+            "unfavourable": 5.2631578947368425,
+            "uncertain": 0.0
+          }
+        },
+        "1.0": {
+          "counts": {
+            "favourable": 0,
+            "neutral": 18,
+            "unfavourable": 1,
+            "uncertain": 0
+          },
+          "percent_of_all": {
+            "favourable": 0.0,
+            "neutral": 94.73684210526316,
+            "unfavourable": 5.2631578947368425,
+            "uncertain": 0.0
+          }
+        }
+      }
+    },
+    "online_team_rating": {
+      "focal_evaluation": {
+        "n": 18,
+        "correct_non_tied": 7,
+        "non_tied": 18,
+        "ties": 0,
+        "accuracy_non_tied": 0.3888888888888889,
+        "log_loss": 0.7273462257897979,
+        "brier": 0.2668027599417896,
+        "roc_auc": 0.375
+      },
+      "neutral_baseline": {
+        "n": 18,
+        "correct_non_tied": 0,
+        "non_tied": 0,
+        "ties": 18,
+        "accuracy_non_tied": null,
+        "log_loss": 0.6931471805599453,
+        "brier": 0.25,
+        "roc_auc": 0.5
+      },
+      "attribution": {
+        "neutral_log_loss": 0.6931471805599453,
+        "full_log_loss": 0.7273462257897979,
+        "net_log_loss_improvement": -0.03419904522985262,
+        "signed_group_improvement": {
+          "individual": -0.026647773486308996,
+          "teammates": -0.0044438434528062815,
+          "opponents": -0.0031074282907373268
+        },
+        "percent_of_improvement": null,
+        "note": "Fixed-model masking attribution on focal observations. Not causal; group sizes differ; percentages withheld for nonpositive total or negative components."
+      },
+      "relative_assignment_threshold_sensitivity": {
+        "0.25": {
+          "counts": {
+            "favourable": 5,
+            "neutral": 8,
+            "unfavourable": 5,
+            "uncertain": 0
+          },
+          "percent_of_all": {
+            "favourable": 27.77777777777778,
+            "neutral": 44.44444444444444,
+            "unfavourable": 27.77777777777778,
+            "uncertain": 0.0
+          }
+        },
+        "0.5": {
+          "counts": {
+            "favourable": 2,
+            "neutral": 15,
+            "unfavourable": 1,
+            "uncertain": 0
+          },
+          "percent_of_all": {
+            "favourable": 11.11111111111111,
+            "neutral": 83.33333333333333,
+            "unfavourable": 5.555555555555555,
+            "uncertain": 0.0
+          }
+        },
+        "1.0": {
+          "counts": {
+            "favourable": 2,
+            "neutral": 15,
+            "unfavourable": 1,
+            "uncertain": 0
+          },
+          "percent_of_all": {
+            "favourable": 11.11111111111111,
+            "neutral": 83.33333333333333,
+            "unfavourable": 5.555555555555555,
+            "uncertain": 0.0
+          }
+        }
+      }
+    }
+  },
+  "chronological_cached_match_experiment": {
+    "valid_cached_games": 5930,
+    "excluded_anchor_games": 18,
+    "training_games_completed_before_cutoff": 4726,
+    "cutoff": "2026-10-05T20:00:53.246000+00:00",
+    "frozen_temporal_test": {
+      "n": 1183,
+      "correct_non_tied": 425,
+      "non_tied": 830,
+      "ties": 353,
+      "accuracy_non_tied": 0.5120481927710844,
+      "log_loss": 0.6934643627263222,
+      "brier": 0.2501583339567287,
+      "roc_auc": 0.505602661586081
+    },
+    "frozen_neutral_test": {
+      "n": 1183,
+      "correct_non_tied": 0,
+      "non_tied": 0,
+      "ties": 1183,
+      "accuracy_non_tied": null,
+      "log_loss": 0.6931471805599453,
+      "brier": 0.25,
+      "roc_auc": 0.5
+    },
+    "frozen_test_all_ten_have_5_prior_training_games": {
+      "n": 0
+    },
+    "frozen_test_all_ten_have_20_prior_training_games": {
+      "n": 0
+    },
+    "warning": "Cached matches are selected retrospectively around a small cohort, histories incomplete, shared players and games; temporal test is not population-representative or player-disjoint. Rating uses all observed prior games, unlike fixed 20-game proxy."
+  },
+  "api_calls": 0,
+  "database_writes": 0,
+  "limitations": [
+    "1\u201310 transform is an uncalibrated display index, not verified individual ability.",
+    "Assignment compares four teammates with four same-role opponents, excluding the focal role; no historical MMR, random-assignment benchmark or real-world generalization.",
+    "Thresholds are sensitivity parameters, not discovered fairness boundaries. Assigned roles come from completed-match metadata, so role-based comparisons are retrospective rather than deployable pre-game forecasts.",
+    "Attribution is signed predictive log-loss improvement under fixed group masking, not causal.",
+    "Net Impact not incorporated because only two target matches have complete impact profiles.",
+    "No independence or statistical significance claimed; small selected anchor sample."
+  ]
+}

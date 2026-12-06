@@ -1,0 +1,30 @@
+{
+  "experiment": "PREMATCH_TEAM_HISTORY_BACKFILL__NOT_SKILL_SCORING",
+  "generated_at_utc": "2026-11-02T19:01:11.163358+00:00",
+  "config": {
+    "sample_matches": 3,
+    "history": 20,
+    "min_history": 20,
+    "seed": 42,
+    "focal_player_id": null
+  },
+  "total_participant_anchor_pairs": 30,
+  "match_lists_completed": 30,
+  "match_lists_remaining": 0,
+  "api_operations_used_this_run": 23,
+  "match_list_calls_this_run": 1,
+  "match_detail_calls_this_run": 22,
+  "new_match_payloads_stored_this_run": 22,
+  "excluded_match_ids_in_checkpoint": 0,
+  "coverage": {
+    "anchors_selected": 3,
+    "focal_with_all_four_teammates_ge_min": 2,
+    "focal_with_all_ten_ge_min": 2,
+    "focal_with_all_ten_ge_target": 2
+  },
+  "last_error": null,
+  "cached_match_history_completeness_verified": false,
+  "skill_scores_calibrated": false,
+  "good_bad_team_labels_generated": false,
+  "note": "Coverage uses matches strictly BEFORE each anchor; availability alone is not a validated skill or team-quality score. API operation count may not include internal retry HTTP calls."
+}

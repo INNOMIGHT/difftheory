@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-01T18:49:06.045807+00:00",
+  "experiment": "PREMATCH_TEAM_HISTORY_AVAILABILITY__NOT_SKILL_SCORING",
+  "unique_stored_matches_examined": 2264,
+  "registered_cohort_players": 21,
+  "focal_match_observations": 2121,
+  "min_history": 20,
+  "target_history": 50,
+  "focal_with_min_history": 1701,
+  "focal_with_all_four_teammates_min": 0,
+  "focal_with_all_ten_min": 0,
+  "focal_with_all_ten_target": 0,
+  "historical_completeness_verified": false,
+  "skill_scores_calibrated": false,
+  "team_good_bad_labels_generated": false,
+  "warning": "Stored game history is sparse and may be incomplete. 'Good team' cannot be defined from these coverage counts."
+}
