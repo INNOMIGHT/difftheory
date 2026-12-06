@@ -1,0 +1,2 @@
+[console_scripts]
+progression = progression_research.cli:main

@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: difftheory-progression-research
+Version: 0.1.0
+Summary: Independent, reproducible research collection for future LoL rank progression
+Requires-Python: >=3.11
+Requires-Dist: SQLAlchemy<3.0,>=2.0
+Requires-Dist: psycopg[binary]<4.0,>=3.1
+Requires-Dist: httpx<1.0,>=0.27
+Requires-Dist: python-dotenv<2.0,>=1.0
+Provides-Extra: ml-core
+Requires-Dist: numpy>=1.26; extra == "ml-core"
+Requires-Dist: pandas>=2.2; extra == "ml-core"
+Requires-Dist: scikit-learn>=1.5; extra == "ml-core"
+Requires-Dist: joblib>=1.4; extra == "ml-core"
+Provides-Extra: ml
+Requires-Dist: numpy>=1.26; extra == "ml"
+Requires-Dist: pandas>=2.2; extra == "ml"
+Requires-Dist: scikit-learn>=1.5; extra == "ml"
+Requires-Dist: xgboost>=2.1; extra == "ml"
+Requires-Dist: shap>=0.46; extra == "ml"
+Requires-Dist: pyarrow>=17; extra == "ml"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"

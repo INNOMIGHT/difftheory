@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: progression_research
+      POSTGRES_USER: progression
+      POSTGRES_PASSWORD: progression_local
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - progression_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U progression -d progression_research"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  progression_pgdata:
